@@ -1,0 +1,688 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumbs": {
+      "type": "main-breadcrumbs",
+      "disabled": true,
+      "settings": {
+        "full-width-enabled": true,
+        "text_color": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 12,
+        "margin-bottom": 12
+      }
+    },
+    "image_with_text_mDRTe3": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_TNGt3D": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "",
+            "subheading_disable_on_mobile": false
+          }
+        },
+        "heading_mQ76dz": {
+          "type": "heading",
+          "settings": {
+            "heading": "SOVEREIGN COPPER PROFESSIONAL",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_UqKGR3": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Dietary Supplement 4-in-1 Health Support</p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_9JFpUD": {
+          "type": "button",
+          "settings": {
+            "button_select": "primary",
+            "button_label": "Contact Us",
+            "button_link": "shopify://pages/contactus",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "subheading_TNGt3D",
+        "heading_mQ76dz",
+        "text_UqKGR3",
+        "button_9JFpUD"
+      ],
+      "custom_css": [
+        "h2 {font-size: 60px; color: #c00000;}",
+        "p {font-size: 34px;}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "text_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": false,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "#23272a",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_image": "shopify://shop_images/copper11.png",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "brand": "{{ product.vendor }}",
+            "size_text": 180,
+            "size_text_mobile": 160
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "settings": {}
+        },
+        "feature_tags_44iTGm": {
+          "type": "feature_tags",
+          "settings": {
+            "metafield": "custom.feature_tags",
+            "limit": 4,
+            "text_color": "rgba(0,0,0,0)",
+            "border_color": "rgba(0,0,0,0)"
+          }
+        },
+        "separator_Qt7zAY": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": false,
+            "color-background": "#000000",
+            "margin-top": 8,
+            "margin-bottom": 8
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_tax_included": true,
+            "show_shipping_policy": true,
+            "size_text": 160,
+            "size_text_mobile": 140
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "color_swatch_names": "",
+            "variant_picture_swatch_names": "",
+            "thumb_size": 60,
+            "radius": "default",
+            "border_radius": 0,
+            "dropdown_swatch_names": "",
+            "margin-top": 28,
+            "margin-bottom": 16
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true,
+            "show_qty_selector": true,
+            "text_color": "rgba(0,0,0,0)",
+            "background_color": "rgba(0,0,0,0)"
+          }
+        },
+        "promo_67ttgj": {
+          "type": "promo",
+          "disabled": true,
+          "settings": {
+            "content": "<p> Use code \"SILVER\" for 10% OFF!</p>",
+            "text_alignment": "center",
+            "color-body-text": "#23272a",
+            "background_color": "#f6f2ea"
+          }
+        },
+        "payments_badge_EFynmG": {
+          "type": "payments_badge",
+          "disabled": true,
+          "settings": {
+            "content": "",
+            "desktop_text_horizontal_position": "center",
+            "badge_type": "payment_icons",
+            "color-body-text": "rgba(0,0,0,0)",
+            "background_color": "rgba(0,0,0,0)"
+          }
+        },
+        "separator_DwMham": {
+          "type": "separator",
+          "disabled": true,
+          "settings": {
+            "show-separator-line": false,
+            "color-background": "#000000",
+            "margin-top": 8,
+            "margin-bottom": 8
+          }
+        },
+        "e23830b4-3ca6-452f-a7d1-cb245a3e9282": {
+          "type": "bulletpoints",
+          "settings": {
+            "metafield": "custom.features",
+            "default_text": ""
+          }
+        },
+        "00841757-ace4-48f5-8edb-08c8c579a24f": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": true,
+            "color-background": "#e0dedb",
+            "margin-top": 0,
+            "margin-bottom": 0
+          }
+        },
+        "feature_icons_kzNLpr": {
+          "type": "feature_icons",
+          "settings": {
+            "metafield": "",
+            "layout_select": "column",
+            "show_icons_label": true,
+            "items_per_row_desktop": 2,
+            "icon_size_desktop": 48,
+            "size_text": 100,
+            "items_per_row": 2,
+            "icon_size_mobile": 40,
+            "size_text_mobile": 100
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "is_open": true,
+            "icon": "none"
+          }
+        },
+        "separator_Xzi46M": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": true,
+            "color-background": "#e0dedb",
+            "margin-top": 0,
+            "margin-bottom": 0
+          }
+        },
+        "collapsible_tab_UkQeBH": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "HOW IT WORKS",
+            "content": "{{ product.metafields.custom.how_it_works | metafield_tag }}",
+            "metafield_variables": "",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "separator_fyEbVc": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": true,
+            "color-background": "#e0dedb",
+            "margin-top": 0,
+            "margin-bottom": 0
+          }
+        },
+        "collapsible_tab_3PUWCt": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "HOW TO USE",
+            "content": "<p>{{ product.metafields.custom.how_to_use | metafield_tag }}</p>",
+            "metafield_variables": "",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "a8e9c281-a34c-4fe4-94a1-ea9a3880dc33": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": true,
+            "color-background": "#e0dedb",
+            "margin-top": 0,
+            "margin-bottom": 0
+          }
+        },
+        "2ce0b4b1-3440-40cd-92c2-15d46e61dfca": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": true,
+            "color-background": "#e0dedb",
+            "margin-top": 0,
+            "margin-bottom": 0
+          }
+        },
+        "78809992-2318-4893-9402-6cfd49f50b6a": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": true,
+            "color-background": "#e0dedb",
+            "margin-top": 0,
+            "margin-bottom": 0
+          }
+        },
+        "d162f900-ee92-4311-b27d-d5f312fa73f2": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping & Delivery",
+            "content": "{{ product.metafields.custom.shipping_delivery | metafield_tag }}",
+            "metafield_variables": "",
+            "page": "",
+            "icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "rating",
+        "feature_tags_44iTGm",
+        "separator_Qt7zAY",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "promo_67ttgj",
+        "payments_badge_EFynmG",
+        "separator_DwMham",
+        "e23830b4-3ca6-452f-a7d1-cb245a3e9282",
+        "00841757-ace4-48f5-8edb-08c8c579a24f",
+        "feature_icons_kzNLpr",
+        "description",
+        "separator_Xzi46M",
+        "collapsible_tab_UkQeBH",
+        "separator_fyEbVc",
+        "collapsible_tab_3PUWCt",
+        "a8e9c281-a34c-4fe4-94a1-ea9a3880dc33",
+        "2ce0b4b1-3440-40cd-92c2-15d46e61dfca",
+        "78809992-2318-4893-9402-6cfd49f50b6a",
+        "d162f900-ee92-4311-b27d-d5f312fa73f2"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".wt-collapse__trigger__title {font-size: 25px;}"
+      ],
+      "settings": {
+        "enable_sticky_buy_button": true,
+        "full-width-enabled": false,
+        "desktop-media-size": "normal",
+        "desktop-layout": "carousel-vertical",
+        "desktop-image-ratio": "original",
+        "enable_video_looping": false,
+        "enable-preselected-variant": true,
+        "enable-image-zoom": true,
+        "mobile-image": "small",
+        "text_color": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 4,
+        "margin-bottom": 28
+      }
+    },
+    "rich_text_RzLNRr": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_qaigxW": {
+          "type": "heading",
+          "settings": {
+            "heading": "Pro-Strength Health Support",
+            "disable_on_mobile": false,
+            "size_heading": 180,
+            "size_heading_mobile": 180
+          }
+        }
+      },
+      "block_order": [
+        "heading_qaigxW"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#e9edf0",
+        "margin-top": 20,
+        "margin-bottom": 0
+      }
+    },
+    "image_banner_Fe7NCH": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "heading": "",
+        "full-width-enabled": false,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "desktop_image": "shopify://shop_images/copper22.png",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_vertical_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "color-heading": "transparent",
+        "section-color-overlay": "transparent",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "transparent",
+        "text-container-color": "transparent",
+        "color-overlay-opacity": 100,
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "image_banner_jNWm6g": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "heading": "",
+        "full-width-enabled": false,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "desktop_image": "shopify://shop_images/copper33.png",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_vertical_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "color-heading": "transparent",
+        "section-color-overlay": "transparent",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "transparent",
+        "text-container-color": "transparent",
+        "color-overlay-opacity": 100,
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "image_banner_M7qnqk": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "heading": "",
+        "full-width-enabled": false,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "desktop_image": "shopify://shop_images/copper44.png",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_vertical_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "color-heading": "transparent",
+        "section-color-overlay": "transparent",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "transparent",
+        "text-container-color": "transparent",
+        "color-overlay-opacity": 100,
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "image_banner_QGKU4C": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "heading": "",
+        "full-width-enabled": false,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "desktop_image": "shopify://shop_images/copper55.png",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_vertical_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "color-heading": "transparent",
+        "section-color-overlay": "transparent",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "transparent",
+        "text-container-color": "transparent",
+        "color-overlay-opacity": 100,
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "benefits_product_bjRf3L": {
+      "type": "benefits-product",
+      "blocks": {
+        "benefit_9WKkL6": {
+          "type": "benefit",
+          "settings": {
+            "image": "shopify://shop_images/SS_Dots.svg",
+            "item_heading": "Reduces Topical Pain",
+            "text": "<p>Argentyn 23 Professional Silver First Aid Gel quickly takes the sting out of skin irritations.</p>"
+          }
+        },
+        "benefit_An6Px8": {
+          "type": "benefit",
+          "settings": {
+            "image": "shopify://shop_images/SS_Trust.svg",
+            "item_heading": "Fights Minor Skin Infection",
+            "text": "<p>Helps the body keep minor skin infection at bay, allowing minor wounds to heal quickly.</p>"
+          }
+        },
+        "benefit_q6EctB": {
+          "type": "benefit",
+          "settings": {
+            "image": "shopify://shop_images/SS_Effective.svg",
+            "item_heading": "Calms Skin Inflammation",
+            "text": "<p>Reducing the swelling, redness, and heat that often accompany minor skin wounds.</p>"
+          }
+        },
+        "benefit_w3TKQP": {
+          "type": "benefit",
+          "settings": {
+            "image": "shopify://shop_images/SS_Ease_Inflammation.svg",
+            "item_heading": "Promotes Healing of the Skin",
+            "text": "<p>Calms skin inflammation and fights minor infection so skin recovers from minor wounds.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "benefit_9WKkL6",
+        "benefit_An6Px8",
+        "benefit_q6EctB",
+        "benefit_w3TKQP"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "name": "t:sections.benefits_product.name",
+      "settings": {
+        "heading": "",
+        "full-width-enabled": false,
+        "mobile_image": "shopify://shop_images/Silver11.png",
+        "desktop_image": "shopify://shop_images/Silver11.png",
+        "desktop_width": 60,
+        "desktop_max_width": 680,
+        "button_label": "",
+        "button_link": "",
+        "quick_buy_product": "",
+        "button_select": "primary",
+        "size_heading": 100,
+        "size_heading_mobile": 100,
+        "color-body-heading": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "featured_collection_jTk9jw": {
+      "type": "featured-collection",
+      "disabled": true,
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "title": "",
+        "disable_on_mobile": false,
+        "hide_empty_section": false,
+        "collection": "",
+        "product_list": [
+          "argentyn-23-professional-immune-support-23ppm",
+          "bio-active-copper-hydrosol-twist-top",
+          "bio-active-silver-hydrosol-fine-mist-spray"
+        ],
+        "products_to_show": 3,
+        "enable_stack_products": false,
+        "show_view_all": false,
+        "button_select": "primary",
+        "number_of_column_desktop": 3,
+        "spacing_desktop": "24",
+        "make_products_full_width": false,
+        "number_of_column_mobile": 2,
+        "spacing_mobile": "16",
+        "text_alignment": "left",
+        "image_ratio": "square",
+        "show_video": false,
+        "show_secondary_image": false,
+        "show_vendor": true,
+        "show_product_rating": true,
+        "enable_quick_add_button": false,
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 40
+      }
+    },
+    "image_with_text_Mhgert": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_K4aAgb": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "Professional",
+            "subheading_disable_on_mobile": false
+          }
+        },
+        "heading_PJh8bG": {
+          "type": "heading",
+          "settings": {
+            "heading": "Silver First Aid Gel",
+            "disable_on_mobile": false,
+            "size_heading": 270,
+            "size_heading_mobile": 240
+          }
+        },
+        "text_wgVhii": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Homeopathic medicine relies upon naturally occurring substances, including those from the mineral kingdom. These stimulate the natural healing processes of the body. Argentum Metallicum is officially approved by the Homeopathic Pharmacopoeia Convention of the United States (HPCUS) for all types of indications from minor wounds and burns to sunburn and diaper rash.</p><p>Suggested Selling Price<br/>MSRP: $18.99 – $28.99<br/><em>1 oz (29mL) – 2oz (59mL)</em></p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "subheading_K4aAgb",
+        "heading_PJh8bG",
+        "text_wgVhii"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "h2 {color: #000000;}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "image_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": false,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 200,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_image": "shopify://shop_images/silver22_0afdf532-93b3-4b73-b333-e0726ac9a7ba.png",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "rich_text_PqU8bk": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_bJ6KP9": {
+          "type": "heading",
+          "settings": {
+            "heading": "Inquire about wholesale",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_WacMdW": {
+          "type": "text",
+          "settings": {
+            "text": "<p>If you would like to inquire about any of our products or have other questions, please contact our customer care team at <strong>(888) 328-8840 </strong>or complete the contact form. We will touch base with you as soon as possible!</p>",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_bJ6KP9",
+        "text_WacMdW"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 0
+      }
+    },
+    "custom_liquid_TnH3jY": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div\n  class=\"hubspot-form-wrapper\"\n  style=\"padding: 30px;\"\n>\n<script charset=\"utf-8\" type=\"text/javascript\" src=\"//js.hsforms.net/forms/embed/v2.js\"></script>\n<script>\n  hbspt.forms.create({\n    region: \"na1\",\n    portalId: \"44152720\",\n    formId: \"cc5bdba8-9240-40ce-943b-625ed57d2f8b\"\n  });\n</script>\n</div>"
+      }
+    }
+  },
+  "order": [
+    "breadcrumbs",
+    "image_with_text_mDRTe3",
+    "main",
+    "rich_text_RzLNRr",
+    "image_banner_Fe7NCH",
+    "image_banner_jNWm6g",
+    "image_banner_M7qnqk",
+    "image_banner_QGKU4C",
+    "benefits_product_bjRf3L",
+    "featured_collection_jTk9jw",
+    "image_with_text_Mhgert",
+    "rich_text_PqU8bk",
+    "custom_liquid_TnH3jY"
+  ]
+}

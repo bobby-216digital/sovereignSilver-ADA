@@ -1,0 +1,1196 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "rich_text_with_image_T9aE3i": {
+      "type": "rich-text-with-image",
+      "blocks": {
+        "text_JJPAfx": {
+          "type": "text",
+          "settings": {
+            "text": "A new era in health and wellness is here. \nAnd this time, we make the rules.",
+            "font_uppercase": "none",
+            "disable_on_mobile": false,
+            "size_heading": 270,
+            "size_heading_mobile": 180,
+            "line_height": 1.1,
+            "button_link1": "",
+            "button_link2": "",
+            "button_link3": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_JJPAfx"
+      ],
+      "custom_css": [],
+      "settings": {
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "#000000",
+        "background_color": "#f7f7f7",
+        "margin-top": 76,
+        "margin-bottom": 76
+      }
+    },
+    "1645137069750a4751": {
+      "type": "grid-view",
+      "blocks": {
+        "1645137069a9c97a90-1": {
+          "type": "image",
+          "settings": {
+            "heading": "Immune support",
+            "heading_disable_on_mobile": false,
+            "size_heading": 150,
+            "size_heading_mobile": 120,
+            "text": "",
+            "text_disable_on_mobile": false,
+            "button_select": "secondary",
+            "button_label": "BUY NOW",
+            "button_disable_on_mobile": false,
+            "button_link": "shopify://collections/immune-support",
+            "button_link_in_new_window": false,
+            "color-body-text": "#ffffff",
+            "color-overlay": "rgba(0,0,0,0)",
+            "color-overlay-opacity": 0,
+            "desktop_image": "shopify://shop_images/Product_Card_Silver_576x760_1c8a958a-7af9-49b8-9ccd-9bca6a62fb10.jpg",
+            "desktop_text_vertical_position": "bottom",
+            "desktop_text_horizontal_position": "center",
+            "mobile_text_vertical_position": "bottom",
+            "mobile_text_horizontal_position": "center"
+          }
+        },
+        "dd981072-2de5-4a9b-a045-b39d179adb7a": {
+          "type": "image",
+          "settings": {
+            "heading": "Body & wellness",
+            "heading_disable_on_mobile": false,
+            "size_heading": 150,
+            "size_heading_mobile": 120,
+            "text": "",
+            "text_disable_on_mobile": false,
+            "button_select": "secondary",
+            "button_label": "BUY NOW",
+            "button_disable_on_mobile": false,
+            "button_link": "shopify://products/daily-wellness-twist-top",
+            "button_link_in_new_window": false,
+            "color-body-text": "#ffffff",
+            "color-overlay": "rgba(0,0,0,0)",
+            "color-overlay-opacity": 0,
+            "desktop_image": "shopify://shop_images/Product_Card_Copper_576x760_b88ec1e9-654a-4423-a358-b25e6a3c53f1.jpg",
+            "desktop_text_vertical_position": "bottom",
+            "desktop_text_horizontal_position": "center",
+            "mobile_text_vertical_position": "bottom",
+            "mobile_text_horizontal_position": "center"
+          }
+        },
+        "1645137069a9c97a90-0": {
+          "type": "image",
+          "settings": {
+            "heading": "Sinus Relief ​",
+            "heading_disable_on_mobile": false,
+            "size_heading": 150,
+            "size_heading_mobile": 120,
+            "text": "",
+            "text_disable_on_mobile": false,
+            "button_select": "secondary",
+            "button_label": "BUY NOW",
+            "button_disable_on_mobile": false,
+            "button_link": "shopify://products/sinus-relief-nasal-spray",
+            "button_link_in_new_window": false,
+            "color-body-text": "#ffffff",
+            "color-overlay": "#151515",
+            "color-overlay-opacity": 0,
+            "desktop_image": "shopify://shop_images/Product_Card_Sinus_Relief_576x760_0dd7c4c0-7125-44b8-9747-21cdd5aae997.jpg",
+            "desktop_text_vertical_position": "bottom",
+            "desktop_text_horizontal_position": "center",
+            "mobile_text_vertical_position": "bottom",
+            "mobile_text_horizontal_position": "center"
+          }
+        }
+      },
+      "block_order": [
+        "1645137069a9c97a90-1",
+        "dd981072-2de5-4a9b-a045-b39d179adb7a",
+        "1645137069a9c97a90-0"
+      ],
+      "custom_css": [
+        ".hero__button--gap {padding-top: 20px; padding-bottom: 45px;}",
+        "h2 {margin-bottom: 0px;}",
+        "@media only screen and (max-width: 390px) {.hero__button--gap {padding-top: 15px; padding-bottom: 0px; }}",
+        "@media screen and (min-width: 1024px) and (max-width: 1540px) {.hero__text {margin-bottom: -10px; } .hero__button--gap {padding-top: 20px; padding-bottom: 10px; }}"
+      ],
+      "settings": {
+        "title": "",
+        "swipe_on_mobile": false,
+        "full-width-enabled": true,
+        "image_ratio": "adapt",
+        "color-body-text": "#23272a",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "image_with_text_Hwi3pX": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_BBpJNw": {
+          "type": "heading",
+          "settings": {
+            "heading": "Setting the standard for colloidal silver since 1999",
+            "disable_on_mobile": false,
+            "size_heading": 210,
+            "size_heading_mobile": 160
+          }
+        },
+        "subheading_inm7Ye": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "subheading": "Silver has been trusted for over 2,400 years to safeguard human health. Today, it plays a vital role in achieving a strong and resilient immune system.",
+            "subheading_disable_on_mobile": false
+          }
+        },
+        "text_rAJ9Jx": {
+          "type": "text",
+          "settings": {
+            "text": "<p><br/>Safe – Use daily, no accumulation*<br/><br/>Pure – made with only 2 ingredients for uncompromising purity<br/><br/>Effective* – fast-acting formula </p>",
+            "text_style": "subtitle",
+            "disable_on_mobile": false
+          }
+        },
+        "button_PayJrm": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_select": "primary",
+            "button_label": "Button label",
+            "button_link": "/",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_BBpJNw",
+        "subheading_inm7Ye",
+        "text_rAJ9Jx",
+        "button_PayJrm"
+      ],
+      "custom_css": [],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "image_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": true,
+        "slide_height": "fixed_height",
+        "desktop_fixed_height": 960,
+        "mobile_fixed_height": 540,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "#fbfbfb",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_image": "shopify://shop_images/Seal_Black_4x-padded.png",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_image": "shopify://shop_images/Number1_Selling_Silver_Brand_800x800_Mobile_cc2e9aaa-4b12-4a06-8c3f-8f1ca5d9928a.png",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "brands_wTkKJT": {
+      "type": "brands",
+      "blocks": {
+        "image_KrmgLC": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/amazon_e4854295-f69a-4d8c-b1ce-7fe24d872f5e.svg",
+            "link": "https://www.amazon.com/stores/page/68EBCCEF-EE76-447A-9518-C89A3B1564F7/?_encoding=UTF8&pd_rd_plhdr=t&pd_rd_i=B000OA6Z6O&ref_=sbx_be_s_sparkle_ssd_cta&store_ref=SBV_A03252783CKY7G07O8QIQ-A01938872L20IDVUUWCL7&lp_asins=B000OA6Z6O&pd_rd_w=dywhz&content-id=amzn1.sym.9f2b2b9e-47e9-4764-a4dc-2be2f6fca36d%3Aamzn1.sym.9f2b2b9e-47e9-4764-a4dc-2be2f6fca36d&pf_rd_p=9f2b2b9e-47e9-4764-a4dc-2be2f6fca36d&pf_rd_r=HS6JSN1T1NDPFPQ838DF&pd_rd_wg=S28vk&pd_rd_r=5c601f67-bef5-4cfe-8f4e-d59111e09464"
+          }
+        },
+        "image_YpVPaW": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/vitamin_shoppe_ac8759a5-843e-42d0-953b-5937ed358425.svg",
+            "link": ""
+          }
+        },
+        "image_gqVHmL": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/Sprouts_Farmers_Market.svg",
+            "link": ""
+          }
+        },
+        "image_cFWwhn": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/cvs.svg",
+            "link": ""
+          }
+        },
+        "image_NaD6xA": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/FreshThyme_primary_logo_transparent.png",
+            "link": ""
+          }
+        },
+        "image_Hc74pH": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/ng_logo.png",
+            "link": ""
+          }
+        },
+        "image_HjHxM9": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/earth_fare.png",
+            "link": ""
+          }
+        },
+        "image_gfzLQR": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/kroger_f93c2c98-a68e-44ed-9fd6-f8c0e56dcdf4.svg",
+            "link": ""
+          }
+        },
+        "image_XzRze8": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/fredmeyer.svg",
+            "link": ""
+          }
+        },
+        "image_kMx9th": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/harris_teeter.svg",
+            "link": ""
+          }
+        },
+        "image_Bbfmq4": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/King_soopers.svg",
+            "link": ""
+          }
+        },
+        "image_d6zNjr": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/Mothers_California_Market.svg",
+            "link": ""
+          }
+        },
+        "image_V8iHxB": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/erewhon.svg",
+            "link": ""
+          }
+        },
+        "image_9qKfpF": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/iHerb.svg",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_KrmgLC",
+        "image_YpVPaW",
+        "image_gqVHmL",
+        "image_cFWwhn",
+        "image_NaD6xA",
+        "image_Hc74pH",
+        "image_HjHxM9",
+        "image_gfzLQR",
+        "image_XzRze8",
+        "image_kMx9th",
+        "image_Bbfmq4",
+        "image_d6zNjr",
+        "image_V8iHxB",
+        "image_9qKfpF"
+      ],
+      "custom_css": [
+        "h2 {padding-top: 40px; font-size: 1em; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: var(--font-base-weight);}"
+      ],
+      "name": "t:sections.brands.settings.presets.name",
+      "settings": {
+        "heading": "available at",
+        "animation": "marquee",
+        "animation_speed": "150",
+        "show_play_pause_button": true,
+        "color-body-text": "#717171",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 52,
+        "margin-bottom": 20
+      }
+    },
+    "image_with_text_7wmGkb": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_Rdx3MJ": {
+          "type": "heading",
+          "settings": {
+            "heading": "high bioavailability  |  fast-acting  |  clinically-refined",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_W7qDMx": {
+          "type": "text",
+          "settings": {
+            "text": "<p>It’s your body, you know it best. Take control of your health and make the decisions that make you feel most like yourself. </p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_Rdx3MJ",
+        "text_W7qDMx"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "h2 {color: #737c16; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: var(--font-base-weight); font-size: 15px;}",
+        "p {font-size: 28px;}",
+        "@media only screen and (max-width: 500px) {h2 {font-size: 1.5em; } p {font-size: 1em; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "text_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": true,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 52,
+        "margin-bottom": 20
+      }
+    },
+    "image_with_text_PUHGaJ": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_T3PpTQ": {
+          "type": "heading",
+          "settings": {
+            "heading": "2 ingredients  |  99.999% pure silver + pharmaceutical-grade purified water",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_ceDc87": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Only the essentials, nothing extra. Boost your body’s natural immunity, don’t overwhelm it. </p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_T3PpTQ",
+        "text_ceDc87"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "h2 {color: #779ba8; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: var(--font-base-weight); font-size: 15px;}",
+        "p {font-size: 28px;}",
+        "@media only screen and (max-width: 500px) {h2 {font-size: 1.5em; } p {font-size: 1em; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "image_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": true,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_image": "shopify://shop_images/Nature_Knows_Best-800x800_Static.jpg",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 52,
+        "margin-bottom": 0
+      }
+    },
+    "image_with_text_N4cVdR": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_JKmKEf": {
+          "type": "heading",
+          "settings": {
+            "heading": "root causes, not symptoms  |  natural  |  side-effect-free*",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_fCRDem": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Solve the problem, don’t just solve symptoms. Health sovereignty isn’t a quick fix, it’s a lifelong process to live, look, feel, and be better. </p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_JKmKEf",
+        "text_fCRDem"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "h2 {color: #b9843a; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: var(--font-base-weight); font-size: 15px;}",
+        "p {font-size: 28px;}",
+        "@media only screen and (max-width: 500px) {h2 {font-size: 1.5em; } p {font-size: 1em; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "text_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": true,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_image": "shopify://shop_images/Break_Free_From_Pharma-800x800_Static.jpg",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 52,
+        "margin-bottom": 20
+      }
+    },
+    "pagefly_section_Ycednj": {
+      "type": "pagefly-section",
+      "disabled": true,
+      "name": "PageFly Section",
+      "settings": {
+        "section_id": "pf-6c243170"
+      }
+    },
+    "pagefly_section_fyrTm3": {
+      "type": "pagefly-section",
+      "disabled": true,
+      "name": "PageFly Section",
+      "settings": {
+        "section_id": "pf-f9ae3698"
+      }
+    },
+    "pagefly_section_Qc6kjK": {
+      "type": "pagefly-section",
+      "disabled": true,
+      "name": "PageFly Section",
+      "settings": {
+        "section_id": "pf-ae3698c7"
+      }
+    },
+    "video_section_CM4JwB": {
+      "type": "video-section",
+      "blocks": {
+        "heading_rccBxb": {
+          "type": "heading",
+          "settings": {
+            "heading": "high bioavailability | fast-acting | ultra-refined",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_abMTf7": {
+          "type": "text",
+          "settings": {
+            "text": "<p>It’s your body, you know it best. Take control of your health and make the decisions that make you feel most like yourself.</p>",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_rccBxb",
+        "text_abMTf7"
+      ],
+      "custom_css": [
+        ".hero__title {color: #42633e; text-transform: lowercase; font-size: 20px; font-family: inter;}",
+        ".hero__text {font-size: 24px;}"
+      ],
+      "name": "t:sections.video.settings.presets.name",
+      "settings": {
+        "heading": "",
+        "full-width-enabled": true,
+        "content_position": "over_image",
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 640,
+        "mobile_fixed_height": 460,
+        "show_play_pause_button": true,
+        "video_hosted": "shopify://files/videos/your_body_your_business (2160p).mp4",
+        "video_hosted_mobile": "shopify://files/videos/your_body_your_business (2160p).mp4",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "layout_mobile": "both",
+        "layout": "hero_first",
+        "color-heading-text": "#42633e",
+        "section-color-overlay": "#fbfbfb",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "#262626",
+        "color-overlay": "#fbfbfb",
+        "color-overlay-opacity": 100,
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_vertical_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "video_section_ezCj9n": {
+      "type": "video-section",
+      "blocks": {
+        "heading_grK3Fk": {
+          "type": "heading",
+          "settings": {
+            "heading": "2 ingredients | 99.999% pure silver + pharmaceutical-grade purified water",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_6QGqnq": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The protective power of silver has been trusted and revered by humans for 2,400 years. Today it supercharges your everyday wellness.</p>",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_grK3Fk",
+        "text_6QGqnq"
+      ],
+      "custom_css": [
+        ".hero__title {color: #445a63; text-transform: lowercase; font-size: 20px; font-family: inter;}",
+        ".hero__text {font-size: 24px;}"
+      ],
+      "name": "t:sections.video.settings.presets.name",
+      "settings": {
+        "heading": "",
+        "full-width-enabled": true,
+        "content_position": "over_image",
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 640,
+        "mobile_fixed_height": 460,
+        "show_play_pause_button": true,
+        "video_hosted": "shopify://files/videos/nature_knows_best_v1 (2160p).mp4",
+        "video_hosted_mobile": "shopify://files/videos/nature_knows_best_v1 (2160p).mp4",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "layout_mobile": "both",
+        "layout": "video_first",
+        "color-heading-text": "#42633e",
+        "section-color-overlay": "#fbfbfb",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "#262626",
+        "color-overlay": "#fbfbfb",
+        "color-overlay-opacity": 100,
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_vertical_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "video_section_9YYBQd": {
+      "type": "video-section",
+      "blocks": {
+        "heading_UkHj7G": {
+          "type": "heading",
+          "settings": {
+            "heading": "root causes, not symptoms | natural | trusted",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_TcEJBX": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Solve the problem, don’t just address the symptom. Health sovereignty isn’t a quick fix, it’s a lifelong journey to live, look, feel, and be better.</p>",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_UkHj7G",
+        "text_TcEJBX"
+      ],
+      "custom_css": [
+        ".hero__title {color: #654c29; text-transform: lowercase; font-size: 20px; font-family: inter;}",
+        ".hero__text {font-size: 24px;}"
+      ],
+      "name": "t:sections.video.settings.presets.name",
+      "settings": {
+        "heading": "",
+        "full-width-enabled": true,
+        "content_position": "over_image",
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 640,
+        "mobile_fixed_height": 460,
+        "show_play_pause_button": true,
+        "video_hosted": "shopify://files/videos/break_free_v1 (2160p).mp4",
+        "video_hosted_mobile": "shopify://files/videos/break_free_v1 (2160p).mp4",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "layout_mobile": "both",
+        "layout": "hero_first",
+        "color-heading-text": "#42633e",
+        "section-color-overlay": "#fbfbfb",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "#262626",
+        "color-overlay": "#fbfbfb",
+        "color-overlay-opacity": 100,
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_vertical_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "video_reels_i6Tyhg": {
+      "type": "video-reels",
+      "blocks": {
+        "product_k4eV9B": {
+          "type": "product",
+          "settings": {
+            "video_hosted": "shopify://files/videos/Sovereign Silver Reel- Draft 2 (1).mp4",
+            "featured_product": "immune-support-liquid-drops"
+          }
+        },
+        "product_Vrm3Ca": {
+          "type": "product",
+          "settings": {
+            "video_hosted": "shopify://files/videos/Andi_UPDATED Reel.mp4",
+            "featured_product": "immune-support-liquid-drops"
+          }
+        },
+        "product_GhgQKY": {
+          "type": "product",
+          "settings": {
+            "video_hosted": "shopify://files/videos/Annika_v2.mov",
+            "featured_product": "immune-support-liquid-drops"
+          }
+        },
+        "product_Pp4hra": {
+          "type": "product",
+          "settings": {
+            "video_hosted": "shopify://files/videos/Dr Joel_SS reel_67648E.MP4",
+            "featured_product": "immune-support-liquid-drops"
+          }
+        },
+        "product_fhUBrT": {
+          "type": "product",
+          "settings": {
+            "video_hosted": "shopify://files/videos/Charity_UPDATED FINAL REEL.mov",
+            "featured_product": "immune-support-liquid-drops"
+          }
+        },
+        "product_Hftxm4": {
+          "type": "product",
+          "settings": {
+            "video_hosted": "shopify://files/videos/Cali_FINAL.mov",
+            "featured_product": "immune-support-liquid-drops"
+          }
+        },
+        "product_Ur6rLE": {
+          "type": "product",
+          "settings": {
+            "video_hosted": "shopify://files/videos/Top Food Wellness Trends.mp4",
+            "featured_product": "immune-support-liquid-drops"
+          }
+        },
+        "product_bEBNHG": {
+          "type": "product",
+          "settings": {
+            "video_hosted": "shopify://files/videos/Nicole x Sovereign Silver March 26.mp4",
+            "featured_product": "immune-support-liquid-drops"
+          }
+        },
+        "product_KTRgQg": {
+          "type": "product",
+          "disabled": true,
+          "settings": {
+            "video_hosted": "shopify://files/videos/imjustwasim.mp4",
+            "featured_product": "immune-support-twist-top"
+          }
+        },
+        "product_HYpg6D": {
+          "type": "product",
+          "disabled": true,
+          "settings": {
+            "video_hosted": "shopify://files/videos/guthealthbyc.mp4",
+            "featured_product": "immune-support-twist-top"
+          }
+        },
+        "product_8LEDRj": {
+          "type": "product",
+          "disabled": true,
+          "settings": {
+            "video_hosted": "shopify://files/videos/anacheri.mp4",
+            "featured_product": "immune-support-fine-mist-spray"
+          }
+        }
+      },
+      "block_order": [
+        "product_k4eV9B",
+        "product_Vrm3Ca",
+        "product_GhgQKY",
+        "product_Pp4hra",
+        "product_fhUBrT",
+        "product_Hftxm4",
+        "product_Ur6rLE",
+        "product_bEBNHG",
+        "product_KTRgQg",
+        "product_HYpg6D",
+        "product_8LEDRj"
+      ],
+      "custom_css": [
+        ".price {display: none;}",
+        "video {border-radius: 16px;}",
+        ".wt-dot__brand {color: black;}",
+        ".shoppable-product-card {border-radius: 16px;}"
+      ],
+      "settings": {
+        "heading": "",
+        "quick-add-enabled": true,
+        "hide-brand-name": false,
+        "video_button": true,
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 60,
+        "margin-bottom": 56
+      }
+    },
+    "custom_liquid_6kQ4f9": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"box\">\n<p class=\"jtm\">Join The Movement</p>\n<p class=\"ryh\">#RuleYourHealth</p>\n</div>"
+      }
+    },
+    "features_banner_HKTRTm": {
+      "type": "features-banner",
+      "blocks": {
+        "image_bPXTqx": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/SS_Subscribe_f6c723d6-21ff-41e3-ac9b-90cbc9622d25.svg",
+            "select_icon": "user",
+            "heading": "subscribe",
+            "text": "<p>Join the movement, take back your health sovereignty, and start ruling your health.</p>",
+            "link": "#"
+          }
+        },
+        "image_6Hdbhe": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "share",
+            "text": "<p>Tell the community all about your experience using Sovereign Silver. </p>",
+            "link": "#"
+          }
+        },
+        "image_zqCRFM": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "save",
+            "text": "<p>Members get our best deals first and save 20% on all product subscriptions. </p>",
+            "link": "#"
+          }
+        }
+      },
+      "block_order": [
+        "image_bPXTqx",
+        "image_6Hdbhe",
+        "image_zqCRFM"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".wt-features-banner {padding-left: 0px; padding-right: 0px;}",
+        ".wt-keys__title {letter-spacing: 3px;}",
+        ".wt-keys__text {padding-right: 0px;}"
+      ],
+      "name": "Icon with links",
+      "settings": {
+        "heading": "",
+        "size_heading_mobile": 120,
+        "size_heading": 110,
+        "icon_width_mobile": 80,
+        "icon_width_desktop": 96,
+        "icon_layout": "left",
+        "columns_desktop": "3",
+        "icon_layout_mobile": "grid",
+        "color_body_icon": "rgba(0,0,0,0)",
+        "color_background_icon": "rgba(0,0,0,0)",
+        "color_body_text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 52
+      }
+    },
+    "button_EN6znC": {
+      "type": "button",
+      "disabled": true,
+      "name": "t:sections.button.presets.name",
+      "settings": {
+        "button_select": "primary",
+        "button_horizontal_position": "center",
+        "button_label": "Sign up",
+        "button_link": "",
+        "margin-top": 20,
+        "margin-bottom": 40,
+        "background_color": "rgba(0,0,0,0)"
+      }
+    },
+    "collection_feature_8DMAk7": {
+      "type": "collection-feature",
+      "blocks": {
+        "column_dQPkeV": {
+          "type": "column",
+          "settings": {
+            "collection": "immune-support",
+            "image_collection": "shopify://shop_images/Silver_543d0a04-0dc0-4664-89e3-8d00f5f52937.png",
+            "heading": "Immunity",
+            "color-body-text": "#151515",
+            "background_color": "rgba(0,0,0,0)",
+            "background_image": "shopify://shop_images/silver_bg_674e72a2-5c1e-426c-9ea7-5deddfe91e37.jpg"
+          }
+        },
+        "column_4KjgTr": {
+          "type": "column",
+          "settings": {
+            "collection": "sinus-relief",
+            "image_collection": "shopify://shop_images/Sinus_Relief.png",
+            "heading": "Sinus",
+            "color-body-text": "#151515",
+            "background_color": "#eaebed",
+            "background_image": "shopify://shop_images/sinus_bg_1920x1080_d07f98b6-39d4-4060-bb7c-a19ee38f242b.jpg"
+          }
+        },
+        "column_zWrYmm": {
+          "type": "column",
+          "settings": {
+            "collection": "topical-healing-support",
+            "image_collection": "shopify://shop_images/Topical_Healing_ec8ef1ab-4c60-4055-a232-15f775b57029.png",
+            "heading": "Topical",
+            "color-body-text": "#151515",
+            "background_color": "#eaebed",
+            "background_image": "shopify://shop_images/topical_bg_1920x1080_7e177b9c-c4bc-4df2-a312-853ca2311fc6.jpg"
+          }
+        },
+        "column_WADziW": {
+          "type": "column",
+          "settings": {
+            "collection": "body-wellness-support",
+            "image_collection": "shopify://shop_images/Copper_e2a12ec0-2076-4c5d-9008-e149d1fd4b77.png",
+            "heading": "WELLNESS",
+            "color-body-text": "#151515",
+            "background_color": "#d2aa88",
+            "background_image": "shopify://shop_images/copper_bg_1920x1080_25f5a09b-dfa0-4de3-87f4-9c3ec4860296.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "column_dQPkeV",
+        "column_4KjgTr",
+        "column_zWrYmm",
+        "column_WADziW"
+      ],
+      "custom_css": [
+        ".collection-feature__wrapper {padding: 200px 0px; justify-content: center; align-items: center;}"
+      ],
+      "settings": {
+        "heading": "You have one life. Live it.",
+        "size_heading": 380,
+        "line_height": 1.2,
+        "size_heading_mobile": 220,
+        "line_height_mobile": 1.3,
+        "color-body-text": "#151515",
+        "background_color": "#f7f4f2",
+        "margin-top": 80,
+        "margin-bottom": 88
+      }
+    },
+    "pagefly_section_aTgaaU": {
+      "type": "pagefly-section",
+      "name": "PageFly Section",
+      "settings": {
+        "section_id": "pf-4bfc9896"
+      }
+    },
+    "custom_liquid_xCkJcy": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [
+        ".stories {color: white; margin-bottom: -40px; letter-spacing: 3pt; font-size: 19px; text-transform: uppercase;}",
+        "h1 {font-size: 160px; color: white; margin-top: 0;}",
+        ".storyinfo {color: white; padding: 0px 400px 45px 400px;}",
+        ".ssbox {align-content: center; text-align: center; background-image: url(https://cdn.shopify.com/s/files/1/0601/9966/5749/files/75_summers.png?v=1757014022); background-repeat: no-repeat; background-position: center; background-size: cover; height: 935px;}",
+        "@media only screen and (max-width: 500px) {h1 {font-size: 4.5em; }}"
+      ],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"ssbox\">\n\n<p class=\"stories\">Sovereign Stories:\n</p>\n\n<h1>75 SUMMERS</h1>\n<p class=\"storyinfo\">Even after 75 summers Kevin still gets up every morning to surf. Discover how Kevin is keeping his passions afloat long after his peers have retired and how taking control of his health has led to more time on the water.</p>\n\n<a href=\"#\" aria-label=\"Button label\"class=\"hero__button--primary hero__button hero\">\n<span>view film</span>\n</a>\n\n</div>"
+      }
+    },
+    "1644542625dcf6daf0": {
+      "type": "featured-collection",
+      "custom_css": [
+        ".wt-rating {justify-content: center;}"
+      ],
+      "settings": {
+        "title": "Our Bestsellers",
+        "disable_on_mobile": false,
+        "hide_empty_section": false,
+        "collection": "best-sellers",
+        "product_list": [],
+        "products_to_show": 12,
+        "enable_stack_products": false,
+        "show_view_all": true,
+        "button_select": "link",
+        "number_of_column_desktop": 4,
+        "spacing_desktop": "24",
+        "make_products_full_width": false,
+        "number_of_column_mobile": 1.4,
+        "spacing_mobile": "16",
+        "text_alignment": "center",
+        "image_ratio": "square",
+        "show_video": false,
+        "show_secondary_image": false,
+        "show_vendor": true,
+        "show_product_rating": true,
+        "enable_quick_add_button": true,
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 92,
+        "margin-bottom": 92
+      }
+    },
+    "button_6NaGjU": {
+      "type": "button",
+      "custom_css": [
+        ".hero__button--link {background-color: #fbfbfb;}"
+      ],
+      "settings": {
+        "button_select": "link",
+        "button_horizontal_position": "center",
+        "button_label": "VIEW ALL",
+        "button_link": "shopify://collections/shop-all",
+        "margin-top": 0,
+        "margin-bottom": 60,
+        "background_color": "rgba(0,0,0,0)"
+      }
+    },
+    "1649160937e2665513": {
+      "type": "newsletter",
+      "blocks": {
+        "164916093728eec38a-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Get 20% off your first order",
+            "heading_disable_on_mobile": false,
+            "size_heading": 200,
+            "size_heading_mobile": 180
+          }
+        },
+        "164916093728eec38a-1": {
+          "type": "paragraph",
+          "settings": {
+            "paragraph": "<p>Get early access to new products, exclusive offers, and smarter ways to RULE YOUR HEALTH.</p>",
+            "text_disable_on_mobile": false
+          }
+        },
+        "164916093728eec38a-2": {
+          "type": "email_form",
+          "settings": {
+            "button_select": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "164916093728eec38a-0",
+        "164916093728eec38a-1",
+        "164916093728eec38a-2"
+      ],
+      "custom_css": [],
+      "settings": {
+        "color-body-text": "#151515",
+        "background_color": "#ffffff",
+        "margin-top": 100,
+        "margin-bottom": 100
+      }
+    },
+    "grid_view_pGt7Ye": {
+      "type": "grid-view",
+      "blocks": {
+        "image_FF9GaX": {
+          "type": "image",
+          "settings": {
+            "heading": "",
+            "heading_disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100,
+            "text": "",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "button_link_in_new_window": false,
+            "color-body-text": "rgba(0,0,0,0)",
+            "color-overlay": "rgba(0,0,0,0)",
+            "color-overlay-opacity": 0,
+            "desktop_text_vertical_position": "center",
+            "desktop_text_horizontal_position": "center",
+            "mobile_text_vertical_position": "center",
+            "mobile_text_horizontal_position": "center"
+          }
+        },
+        "image_kptmkJ": {
+          "type": "image",
+          "settings": {
+            "heading": "",
+            "heading_disable_on_mobile": true,
+            "size_heading": 100,
+            "size_heading_mobile": 100,
+            "text": "",
+            "text_disable_on_mobile": true,
+            "button_select": "primary",
+            "button_label": "",
+            "button_disable_on_mobile": true,
+            "button_link": "",
+            "button_link_in_new_window": false,
+            "color-body-text": "rgba(0,0,0,0)",
+            "color-overlay": "rgba(0,0,0,0)",
+            "color-overlay-opacity": 100,
+            "desktop_text_vertical_position": "center",
+            "desktop_text_horizontal_position": "center",
+            "mobile_text_vertical_position": "center",
+            "mobile_text_horizontal_position": "center"
+          }
+        },
+        "image_8Pg39z": {
+          "type": "image",
+          "settings": {
+            "heading": "",
+            "heading_disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100,
+            "text": "",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "button_link_in_new_window": false,
+            "color-body-text": "rgba(0,0,0,0)",
+            "color-overlay": "rgba(0,0,0,0)",
+            "color-overlay-opacity": 0,
+            "desktop_text_vertical_position": "center",
+            "desktop_text_horizontal_position": "center",
+            "mobile_text_vertical_position": "center",
+            "mobile_text_horizontal_position": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_FF9GaX",
+        "image_kptmkJ",
+        "image_8Pg39z"
+      ],
+      "disabled": true,
+      "name": "t:sections.grid-view.settings.presets.name",
+      "settings": {
+        "title": "",
+        "swipe_on_mobile": false,
+        "full-width-enabled": false,
+        "image_ratio": "adapt",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#f7f7f7",
+        "margin-top": 28,
+        "margin-bottom": 0
+      }
+    },
+    "pagefly-home": {
+      "type": "pagefly-home",
+      "disabled": true,
+      "settings": {}
+    }
+  },
+  "order": [
+    "rich_text_with_image_T9aE3i",
+    "1645137069750a4751",
+    "image_with_text_Hwi3pX",
+    "brands_wTkKJT",
+    "image_with_text_7wmGkb",
+    "image_with_text_PUHGaJ",
+    "image_with_text_N4cVdR",
+    "pagefly_section_Ycednj",
+    "pagefly_section_fyrTm3",
+    "pagefly_section_Qc6kjK",
+    "video_section_CM4JwB",
+    "video_section_ezCj9n",
+    "video_section_9YYBQd",
+    "video_reels_i6Tyhg",
+    "custom_liquid_6kQ4f9",
+    "features_banner_HKTRTm",
+    "button_EN6znC",
+    "collection_feature_8DMAk7",
+    "pagefly_section_aTgaaU",
+    "custom_liquid_xCkJcy",
+    "1644542625dcf6daf0",
+    "button_6NaGjU",
+    "1649160937e2665513",
+    "grid_view_pGt7Ye",
+    "pagefly-home"
+  ]
+}

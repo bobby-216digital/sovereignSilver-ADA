@@ -1,0 +1,452 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "compact-size-enabled": true,
+        "size_heading": 140,
+        "size_heading_mobile": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-bg-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "margin-top": 40,
+        "margin-bottom": 0
+      }
+    },
+    "b1762d2f-c545-46f9-ab66-b0f6dc390c56": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15329436369096__b1762d2f-c545-46f9-ab66-b0f6dc390c56-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "BIO-ACTIVE SILVER HYDROSOL",
+            "disable_on_mobile": false,
+            "size_heading": 160,
+            "size_heading_mobile": 150
+          }
+        },
+        "template--15329436369096__b1762d2f-c545-46f9-ab66-b0f6dc390c56-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "template--15329436369096__b1762d2f-c545-46f9-ab66-b0f6dc390c56-heading-1",
+        "template--15329436369096__b1762d2f-c545-46f9-ab66-b0f6dc390c56-text-1"
+      ],
+      "settings": {
+        "section_width": "short",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#e9edf0",
+        "margin-top": 32,
+        "margin-bottom": 0
+      }
+    },
+    "collapsible_menu_JtnKUn": {
+      "type": "collapsible_menu",
+      "blocks": {
+        "collapsible_tab_KmhT6i": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Does your Pharmaceutical Grade Purified Water contain Fluoride?",
+            "content": "<p>No, it does not. <br/><br/>The purification of our water is performed by reverse osmosis, and the systems include several tanks intended to remove any trace of critical impurities such as calcium, magnesium, metal cations, and minerals in water. The system is also equipped with back-washable carbon tanks, known as being effective at removing chlorine, sediment, volatile organic compounds (VOCs), taste and odor from the water. The reverse osmosis water purification technology uses a semipermeable membrane to remove many types of larger molecules, as well as ions. <br/><br/>The water quality is routinely tested to support our claim that the water is of pharmaceutical grade & purified, meeting USP standards that requires stringent testing and evaluations. Fluoride, being a known concern when present in water, is also tested with continued evidence of absence.<br/><br/>The ultimate purity of the water in our products contributes to safety and efficacy, as claimed on our labels.</p><p></p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_VfDjkw": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is your Pets liquid hydrosol governed by DSHEA?",
+            "content": "<p>No – This product falls under the National Animal Supplement Council (NASC) rules. The Liquid Silver Hydrosol Health Supplement Dosage Form product intended for ingestion by Pets is manufactured, packaged, warehoused and distributed in full compliance with the Good Manufacturing Practices and Quality Systems established by the NASC modeled after 21 CFR 111 & 21 CFR 507 of the Federal Food, Drug and Cosmetic Act for Feed Supplements and Dosage Form Animal Health Products.</p><p></p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_3nBxTm": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Are pet supplements regulated?",
+            "content": "<p>Many people believe this is an unregulated industry, which is absolutely not true. In some ways, pet supplements are more rigorously regulated than human dietary supplements. They’re regulated at the federal level by the FDA Center for Veterinary Medicine and also potentially at the state level by the department of agriculture or another state regulatory agency tasked with overseeing these products. In addition, NASC has been a model for successful self-regulation for 20 years and counting. They have a very thorough, robust and comprehensive compliance program, including raw material verification, good manufacturing practice standards, claims and labeling requirements, adverse event reporting and post-market surveillance. These things create a very responsible foundation that a lot of people don’t realize the animal industry participates in. Pet supplements are very much a regulated industry.</p><p></p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_nHDHkr": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Why should retailers and consumers care about product testing at multiple levels?",
+            "content": "<p>Quality is assumed by consumers. They see a product on the shelf and assume it’s a quality product or it wouldn’t be there. But if you don’t start with quality raw materials you won’t finish with a quality product. Supplement companies must verify raw materials for strength, purity, potency, composition and contaminants. Then it comes down to good manufacturing practice standards that result in consistency and quality in production processes, which result in the same outcome every single time. Some finished product testing needs to be done as verification because the company is responsible for meeting label claim, but they don’t necessarily have to test every single ingredient on the label. If raw material testing is correct and their batching and blending are correct and their production processes are correct, there should be a high degree of confidence that the product will meet label claim, meaning a higher probability of responding positively.</p><p></p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_hPGT4f": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What is the value of an NASC independent audit?",
+            "content": "<p>The NASC audit is pet specific, as opposed to other independent audits. Their auditing standards are specific for the animal supplement industry. The NASC audit provides independent verification that a we act responsibly by having quality systems in place that will result in consistency and repeatability. This is important for the retailers selling the products. The first question retailers should be asking is about quality. They want suppliers that will have the same product with the same consistency week to week, month to month, year to year because the systems they follow are in writing and process controls are in place, which NASC verifies.</p><p></p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_EyCtkm": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Where does your Silver come from?",
+            "content": "<p>Our metallurgists, meaning mineral experts specializing in the extraction of metals from their ores, obtain the silver from different mineral ores in the USA. It is then purified/refined to the highest level of purity. This purified silver is then sent to 3rd party accredited laboratories for testing in accordance with ISO 15338 standards, to confirm the 99.999% purity grade. Only then our quality department releases it for use in production of our fine products.</p><p></p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_gryctV": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is the silver in your products the same as silver in my jewelry?",
+            "content": "<p>No. The purity of Silver used in the making of our Silver Hydrosol products is far from being comparable to the silver found in “your jewelry box”. It is refined to a 99.999% degree of purity, defined as “Ultra-Pure” per the International Union of Pure and Applied Chemistry, and the silver is tested in accordance with approved ISO standards to fully support this degree of purity.<br/><br/></p><p></p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_exLQ3p": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is it true that dietary supplement products including yours are not regulated by the FDA?",
+            "content": "<p>Not at all! Those making these statements like “Colloidal silver manufacturing is like the Wild West, with few rules and oversight, so you really don’t know what you’re buying”, are misinformed on the several sets of regulations established by the FDA for the manufacture of Dietary Supplements. </p><p>These are governed by sections 21 CFR 111 and 21 CFR 117 of the Federal Register which can be found here: <a href=\"https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfcfr/cfrsearch.cfm?cfrpart=111\" target=\"_blank\">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfcfr/cfrsearch.cfm?cfrpart=111 </a>and <a href=\"https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfcfr/CFRSearch.cfm?CFRPart=117\" target=\"_blank\">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfcfr/CFRSearch.cfm?CFRPart=117</a>, among other Drugs standards also applicable to the manufacture of Dietary Supplements.</p><p>As one can see, these stringent standards trigger a high level of oversight by the FDA. NIC fully complies with all of the above and beyond. The company is certified by NSF international<a href=\"https://www.nsf.org/testing\" target=\"_blank\">https://www.nsf.org/testing</a>. NSF certification services assure suppliers, retailers, regulators and consumers that an independent organization has reviewed a product or system to comply with specific standards for safety, quality, sustainability or performance.</p><p></p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_XV3bYy": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is it true that the FDA has not approved colloidal silver?",
+            "content": "<p>In the USA, dietary supplements are not required to be approved by the FDA in order to be legally marketed. They must however fully comply with the terms of the Dietary Supplement Health Educational Act of 1994 (DSHEA<a href=\"https://ods.od.nih.gov/About/DSHEA_Wording.aspx\" target=\"_blank\">https://ods.od.nih.gov/About/DSHEA_Wording.aspx</a>). DSHEA gave FDA the responsibility to enforce all of the relevant Good Manufacturing Practices on the industry, as well as labeling to ensure none of the labels claims are misleading. This is also heavily enforced by the Federal Trade Commission. </p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_FKk7CE": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Have your products been evaluated for safety by any government agency?",
+            "content": "<p>Yes: NIC’s silver hydrosols products have been evaluated for their safety by the Risk Assessment Division of the Canadian Natural Health Products Directorate within Health-Canada (equivalent to the US FDA in Canada) and approved for distribution in May 2012. NIC pioneered the registration of “colloidal silver” products in Canada. This was achieved pursuant to over 5 years of product evaluations and positive outcomes from human case studies.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_yXmkc8": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is there a risk to overdose on your Silver Hydrosols?",
+            "content": "<p>No. NIC’s products have been formulated so as not to exceed the threshold of toxicity concern established by the EPA for the oral ingestion of silver-based products.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_DDiaqD": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is Sovereign Silver safe* for pregnant or nursing women?",
+            "content": "<p>Although silver is a known component of the human and animal diet, FDA regulations limit the labeling of dietary supplements. Please consult with your health care provider to find out if silver hydrosol is appropriate for your needs during pregnancy or for the needs of your baby. Silver is a naturally occurring trace element found in all mammalian milk, edible mushrooms, whole grains, spring water, saltwater and even tap water, among others.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_frzenD": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Can I use Sovereign Silver Bio-Active Silver Hydrosol after the 3-year expiration date?",
+            "content": "<p>All Sovereign Silver products carry a 3-year expiration date, supported by evidence from stability studies. This means that even at the 3-year mark, a silver content analysis would still show a reading of at least 10 ppm (label claim). Over time, the concentration may decrease gradually as the silver adheres to (or adsorbs onto) the inside of the glass bottle or the surfaces of the closure system. It is always best to consume the product by (or before) the expiration date.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_LgXJx3": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What are the carbopol and sodium hydroxide used for in your First Aid Gel and why do you use them?",
+            "content": "<p>The carbopol used is approved for use in food as an ingestible. It is also used in medicinal syrups for infants. It is present as a fraction of a percentage of the total formula content, used only for engaging the liquid into a gel consistency for appropriate and prolonged topical application. The sodium hydroxide is a common ingredient used to adjust the product pH close to skin pH. The small amounts of sodium hydroxide added react completely to form a neutral pH environment that is safe for skin</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_g7NUCn": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Why does Sovereign Silver Bio-Active Silver Hydrosol sometimes taste differently than others?",
+            "content": "<p>Our silver product tastes like water, although sometimes people report detecting a faint metallic taste. This faint metallic taste might feel stronger, usually due to the pH of the mouth when the product was ingested. For example, if you recently drank coffee, which is highly acidic, you might be more apt to detect the faint metallic taste.If Sovereign Silver ever tastes stronger (bitter/sour/pungent) than “water with faint metallic taste,” the primary reason would probably be due to metabolic changes, such as acidic saliva, most likely due to changes in diet or from dietary choices, both of which could result in a change in the pH of your saliva. Secondary issues could be leaching of metals from dental amalgams. However, leaching usually only occurs when the saliva is acidic, thus pointing back to a dietary change. You can easily find lists of alkaline foods on the internet.Organoleptic (taste & odor) tests are part of our batch release parameters. Our product is manufactured the same exact way with the same exact components, each and every time, and we have never released a “bad” batch.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_d8RbLH": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is it true that the FDA ruled against colloidal silver products in 1999?",
+            "content": "<p>Concerning the FDA’s 1999 ruling on colloidal silver products, it clearly states (underlines added): “This final rule addresses products marketed as OTC drugs”. The final ruling also states” “A product that is not intended for OTC ‘‘drug’’ use in accord with section 201(g)(1)i of the act would not be subject to this final rule” – </p><p></p><p>The ruling also states that “A product containing silver could, under certain circumstances, be marketed as a dietary supplement if it meets the definition in section 201(ff)ii of the act and other applicable requirements. Among other things, such a product’s label must state that the product is a dietary supplement and meet other labeling requirements of the act”. (See, e.g., section 403(q), (r), and (s) of the act (21 U.S.C. 343(q), (r), and (s)).) It must also meet the safety requirements of the act. (See, e.g., 21 U.S.C. 342(a), (f), and (g).)”.</p><p></p><p>Natural Immunogenics’ (NIC) mineral dietary supplements products fully meet all of FDA’s requirements, and are not making any statements that they might treat, cure, prevent or mitigate any diseases.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_P6wnmq": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is it safe to use my product if it arrived partially frozen and the bottle is not broken?",
+            "content": "<p>We have no evidence that the quality, efficacy or the safety of the product may have been affected by it freezing and thawing. As long as the bottle isnt broken, you can let it thaw at room temperature and then use.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_tab_KmhT6i",
+        "collapsible_tab_VfDjkw",
+        "collapsible_tab_3nBxTm",
+        "collapsible_tab_nHDHkr",
+        "collapsible_tab_hPGT4f",
+        "collapsible_tab_EyCtkm",
+        "collapsible_tab_gryctV",
+        "collapsible_tab_exLQ3p",
+        "collapsible_tab_XV3bYy",
+        "collapsible_tab_FKk7CE",
+        "collapsible_tab_yXmkc8",
+        "collapsible_tab_DDiaqD",
+        "collapsible_tab_frzenD",
+        "collapsible_tab_LgXJx3",
+        "collapsible_tab_g7NUCn",
+        "collapsible_tab_d8RbLH",
+        "collapsible_tab_P6wnmq"
+      ],
+      "custom_css": [
+        ".wt-collapse__trigger__title {font-size: 22px; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: bold;}",
+        "@media only screen and (max-width: 500px) {.wt-collapse__trigger__title {font-size: 18px; }}"
+      ],
+      "name": "t:sections.collapsible_menu.presets.name",
+      "settings": {
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#fbfbfb",
+        "compact-size-enabled": true,
+        "margin-top": 20,
+        "margin-bottom": 56
+      }
+    },
+    "0fb78468-9ddb-4ab4-b0f2-17627de7d650": {
+      "type": "features-banner",
+      "blocks": {
+        "template--15329436369096__0fb78468-9ddb-4ab4-b0f2-17627de7d650-image-1": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Bio-Active Silver Hydrosol",
+            "text": "",
+            "link": ""
+          }
+        },
+        "template--15329436369096__0fb78468-9ddb-4ab4-b0f2-17627de7d650-image-2": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Bio-Active Copper Hydrosol",
+            "text": "",
+            "link": ""
+          }
+        },
+        "template--15329436369096__0fb78468-9ddb-4ab4-b0f2-17627de7d650-image-3": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Sore Throat",
+            "text": "",
+            "link": ""
+          }
+        },
+        "template--15329436369096__0fb78468-9ddb-4ab4-b0f2-17627de7d650-image-4": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Sovereign Silver Nasal Spray",
+            "text": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--15329436369096__0fb78468-9ddb-4ab4-b0f2-17627de7d650-image-1",
+        "template--15329436369096__0fb78468-9ddb-4ab4-b0f2-17627de7d650-image-2",
+        "template--15329436369096__0fb78468-9ddb-4ab4-b0f2-17627de7d650-image-3",
+        "template--15329436369096__0fb78468-9ddb-4ab4-b0f2-17627de7d650-image-4"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".wt-keys__title {font-size: 26px;}"
+      ],
+      "settings": {
+        "heading": "",
+        "size_heading_mobile": 80,
+        "size_heading": 60,
+        "icon_width_mobile": 36,
+        "icon_width_desktop": 48,
+        "icon_layout": "center",
+        "columns_desktop": "4",
+        "icon_layout_mobile": "grid",
+        "color_body_icon": "rgba(0,0,0,0)",
+        "color_background_icon": "rgba(0,0,0,0)",
+        "color_body_text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 36,
+        "margin-bottom": 36
+      }
+    },
+    "features_banner_4fzBjR": {
+      "type": "features-banner",
+      "blocks": {
+        "image_DgWzjn": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Skin Care",
+            "text": "",
+            "link": ""
+          }
+        },
+        "image_UbWwr6": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Kids",
+            "text": "",
+            "link": ""
+          }
+        },
+        "image_RyPirD": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Shipping",
+            "text": "",
+            "link": ""
+          }
+        },
+        "image_fnytnJ": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Nutrition",
+            "text": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_DgWzjn",
+        "image_UbWwr6",
+        "image_RyPirD",
+        "image_fnytnJ"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".wt-keys__title {font-size: 26px;}"
+      ],
+      "settings": {
+        "heading": "",
+        "size_heading_mobile": 80,
+        "size_heading": 60,
+        "icon_width_mobile": 36,
+        "icon_width_desktop": 48,
+        "icon_layout": "center",
+        "columns_desktop": "4",
+        "icon_layout_mobile": "grid",
+        "color_body_icon": "rgba(0,0,0,0)",
+        "color_background_icon": "rgba(0,0,0,0)",
+        "color_body_text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 36,
+        "margin-bottom": 36
+      }
+    },
+    "features_banner_X9CgTP": {
+      "type": "features-banner",
+      "blocks": {
+        "image_8NMgmf": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Usage",
+            "text": "",
+            "link": ""
+          }
+        },
+        "image_PVjx7P": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Purchasing",
+            "text": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_8NMgmf",
+        "image_PVjx7P"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".wt-keys__title {font-size: 26px;}"
+      ],
+      "settings": {
+        "heading": "",
+        "size_heading_mobile": 80,
+        "size_heading": 60,
+        "icon_width_mobile": 36,
+        "icon_width_desktop": 48,
+        "icon_layout": "center",
+        "columns_desktop": "2",
+        "icon_layout_mobile": "grid",
+        "color_body_icon": "rgba(0,0,0,0)",
+        "color_background_icon": "rgba(0,0,0,0)",
+        "color_body_text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 36,
+        "margin-bottom": 36
+      }
+    },
+    "button_9reQLx": {
+      "type": "button",
+      "name": "t:sections.button.presets.name",
+      "settings": {
+        "button_select": "primary",
+        "button_horizontal_position": "center",
+        "button_label": "Back To FAQ",
+        "button_link": "shopify://pages/faq-1",
+        "margin-top": 20,
+        "margin-bottom": 40,
+        "background_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "b1762d2f-c545-46f9-ab66-b0f6dc390c56",
+    "collapsible_menu_JtnKUn",
+    "0fb78468-9ddb-4ab4-b0f2-17627de7d650",
+    "features_banner_4fzBjR",
+    "features_banner_X9CgTP",
+    "button_9reQLx"
+  ]
+}

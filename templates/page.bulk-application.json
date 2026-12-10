@@ -1,0 +1,133 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "compact-size-enabled": true,
+        "size_heading": 140,
+        "size_heading_mobile": 100,
+        "color-body-text": "#151515",
+        "color-bg-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "margin-top": 60,
+        "margin-bottom": 60
+      }
+    },
+    "rich_text_3geVHb": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_XFfRjN": {
+          "type": "heading",
+          "settings": {
+            "heading": "Apply for Bulk Product",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_N7ENWM": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We're so happy you've expressed interest in working with us. To get the process started, please follow the instructions below.</p>",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_XFfRjN",
+        "text_N7ENWM"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 20
+      }
+    },
+    "image_with_text_4zYgQE": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_wPn7dj": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "PDF DOWNLOAD",
+            "subheading_disable_on_mobile": false
+          }
+        },
+        "heading_kkXfTf": {
+          "type": "heading",
+          "settings": {
+            "heading": "Authorized Bulk Application",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_WJPfpi": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Download our Authorized Bulk Application for consideration into Sovereign's Silver's bulk product program. Please complete this form and submit to <a href=\"mailto:orders@n-icorp.com\" title=\"mailto:orders@n-icorp.com\">orders@n-icorp.com</a> when complete.</p><p>Our Customer Care team will review your application and get back to you as soon as possible. Thank you for your interest in bulk product.</p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_47ijnU": {
+          "type": "button",
+          "settings": {
+            "button_select": "primary",
+            "button_label": "Bulk Application",
+            "button_link": "https://cdn.shopify.com/s/files/1/0111/2086/9457/files/ABA.pdf?v=1622228924",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "subheading_wPn7dj",
+        "heading_kkXfTf",
+        "text_WJPfpi",
+        "button_47ijnU"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "image_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": false,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_image": "shopify://shop_images/Authorized-Bulk-Application_e1f535d6-cedc-4d71-82ab-24e996e6b4f0.jpg",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_3geVHb",
+    "image_with_text_4zYgQE"
+  ]
+}

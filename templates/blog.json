@@ -1,0 +1,103 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_RTTgyY": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_frYJBX": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "LATEST ARTICLE",
+            "subheading_disable_on_mobile": false
+          }
+        },
+        "heading_jgRpXx": {
+          "type": "heading",
+          "settings": {
+            "heading": "Discover the Timeless Elegance of Wood Garden Furniture",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_xKHarT": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Unleash the Thrill of Outdoor Living with Exquisite Wood Garden Furniture.</p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_TkeejF": {
+          "type": "button",
+          "settings": {
+            "button_select": "primary",
+            "button_label": "Read more",
+            "button_link": "/",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "subheading_frYJBX",
+        "heading_jgRpXx",
+        "text_xKHarT",
+        "button_TkeejF"
+      ],
+      "disabled": true,
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "image_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": false,
+        "slide_height": "fixed_height",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "#fbfbfb",
+        "section-color-overlay": "#2a548b",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "#fbfbfb",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_image": "shopify://shop_images/blue-garden.webp",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "main": {
+      "type": "main-blog",
+      "custom_css": [
+        "span {text-transform: uppercase; letter-spacing: 2px;}"
+      ],
+      "settings": {
+        "show_image": true,
+        "show_date": false,
+        "show_author": false,
+        "image_ratio": "adapt",
+        "column_alignment": "left",
+        "columns_desktop": "3",
+        "button_select": "primary",
+        "size_heading": 100,
+        "size_heading_mobile": 100,
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    }
+  },
+  "order": [
+    "image_with_text_RTTgyY",
+    "main"
+  ]
+}

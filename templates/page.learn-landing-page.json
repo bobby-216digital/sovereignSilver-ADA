@@ -1,0 +1,371 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "compact-size-enabled": true,
+        "size_heading": 140,
+        "size_heading_mobile": 100,
+        "color-body-text": "#151515",
+        "color-bg-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "margin-top": 60,
+        "margin-bottom": 60
+      }
+    },
+    "rich_text_ek9L7D": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_wdV9KX": {
+          "type": "heading",
+          "settings": {
+            "heading": "The Silver Story",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_JW3PcU": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Health Sovereignty is taking responsibility for your well-being. It's time to RULE YOUR HEALTH™.</p>",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_wdV9KX",
+        "text_JW3PcU"
+      ],
+      "custom_css": [
+        "h2 {font-size: 60px;}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "custom_liquid_wxkaHn": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "{% comment %}\n  Split Hero Section with CDN Image - Fully Responsive\n  Optimized for Desktop, Laptop (14-15\"), Tablet, and Mobile\n{% endcomment %}\n\n<style>\n  .cdn-hero-wrapper {\n    margin-top: 20px;\n    width: 100%;\n    padding: 0 16px;\n  }\n\n  .cdn-hero {\n    max-width: 98%; /* Fixed max width for large desktops */\n    margin: 0 auto;\n    border-radius: 12px;\n    overflow: hidden;\n    box-shadow: 0 2px 6px rgba(0,0,0,.08);\n    display: flex;\n    align-items: stretch;\n    min-height: 320px;\n    background: #fff;\n  }\n\n  .cdn-hero__image {\n    width: 50%;\n    min-width: 280px;\n    position: relative;\n    display: block;\n    background: #eaeaea center/cover no-repeat;\n  }\n\n  .cdn-hero__image img {\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n    display: block;\n    vertical-align: middle;\n  }\n\n  .cdn-hero__content-silver {\n    width: 50%;\n    padding: 48px 56px;\n    background: #E9EDF0;\n    color: #000000;\n    display: flex;\n    flex-direction: column;\n    justify-content: center;\n  }\n\n  .cdn-hero__kicker {\n    font-size: 12px;\n    letter-spacing: 1px;\n    margin-bottom: 12px;\n    opacity: .95;\n    font-weight: 600;\n    text-transform: uppercase;\n  }\n\n  .cdn-hero__title {\n    font-size: 42px;\n    line-height: 1.02;\n    margin: 0 0 18px;\n    font-weight: 400;\n    letter-spacing: 0.02em;\n  }\n\n  .cdn-hero__desc {\n    font-size: 16px;\n    opacity: 0.96;\n    margin-bottom: 26px;\n    max-width: 48ch;\n    line-height: 1.5;\n  }\n\n  .cdn-hero__btn {\n    display: inline-block;\n    background: #000;\n    color: #fff;\n    padding: 10px 28px;\n    border-radius: 999px;\n    text-decoration: none;\n    font-weight: 600;\n    box-shadow: 0 2px 0 rgba(0,0,0,.06);\n    width: fit-content;\n    transition: transform 0.2s ease;\n    letter-spacing: 0.75px;\n    font-size: 12px;\n  }\n\n  .cdn-hero__btn:hover {\n    transform: translateY(-1px);\n    box-shadow: 0 4px 8px rgba(0,0,0,.12);\ncolor: white;\n  }\n\n  /* Large Desktop (1920px+) */\n  @media (min-width: 1800px) {\n    .cdn-hero {\n      max-width: 1730px !important;\n    }\n  }\n\n  /* Small Laptop / Large Tablet (1024px - 1279px) */\n  @media (min-width: 1024px) and (max-width: 1279px) {\n    .cdn-hero {\n      max-width: 100%;\n      width: 100%;\n    }\n    .cdn-hero__content-silver {\n      padding: 32px 36px;\n    }\n    .cdn-hero__title {\n      font-size: 34px;\n    }\n    .cdn-hero__desc {\n      font-size: 15px;\n    }\n  }\n\n  /* Tablet (768px - 1023px) */\n  @media (min-width: 768px) and (max-width: 1023px) {\n    .cdn-hero {\n      max-width: 100%;\n      width: 100%;\n    }\n    .cdn-hero__content-silver {\n      padding: 32px 28px;\n    }\n    .cdn-hero__title {\n      font-size: 32px;\n    }\n    .cdn-hero__desc {\n      font-size: 15px;\n    }\n  }\n\n  /* Mobile Landscape / Small Tablet (601px - 767px) */\n  @media (max-width: 767px) {\n    .cdn-hero-wrapper {\n      padding: 15px;\n      margin-top: 16px;\n    }\n    \n    .cdn-hero {\n      flex-direction: column;\n      border-radius: 8px;\n      max-width: 100%;\n      width: 100%;\n    }\n    \n    .cdn-hero__image {\n      width: 100%;\n      min-width: 100%;\n      height: 280px;\n    }\n    \n    .cdn-hero__content-silver {\n      width: 100%;\n      padding: 32px 24px;\n    }\n    \n    .cdn-hero__title {\n      font-size: 28px;\n      line-height: 1.1;\n      margin-bottom: 14px;\n    }\n    \n    .cdn-hero__desc {\n      font-size: 15px;\n      margin-bottom: 20px;\n    }\n    \n    .cdn-hero__btn {\n      padding: 11px 24px;\n      font-size: 14px;\n    }\n  }\n\n  /* Mobile Portrait (481px - 600px) */\n  @media (max-width: 600px) {\n    .cdn-hero__image {\n      height: 240px;\n    }\n    \n    .cdn-hero__title {\n      font-size: 26px;\n    }\n  }\n\n  /* Small Mobile (max 480px) */\n  @media (max-width: 480px) {\n    .cdn-hero-wrapper {\n      padding: 0 8px;\n    }\n    \n    .cdn-hero__image {\n      height: 220px;\n    }\n    \n    .cdn-hero__content-silver {\n      padding: 24px 20px;\n    }\n    \n    .cdn-hero__title {\n      font-size: 24px;\n    }\n    \n    .cdn-hero__desc {\n      font-size: 14px;\n    }\n    \n    .cdn-hero__kicker {\n      font-size: 11px;\n    }\n  }\n\n  /* Extra Small Mobile (max 375px) */\n  @media (max-width: 375px) {\n    .cdn-hero__image {\n      height: 200px;\n    }\n    \n    .cdn-hero__title {\n      font-size: 22px;\n    }\n    \n    .cdn-hero__content-silver {\n      padding: 20px 16px;\n    }\n  }\n</style>\n\n<div class=\"cdn-hero-wrapper\">\n  <section class=\"cdn-hero\" aria-label=\"Split hero with CDN image\">\n    <div class=\"cdn-hero__image\" aria-hidden=\"false\">\n      <img \n        src=\"https://cdn.shopify.com/s/files/1/0601/9966/5749/files/hero_learn_silver_silver101.jpg?v=1764752171\"\n        alt=\"Sovereign Silver 101\"\n        loading=\"lazy\"\n      />\n    </div>\n\n    <div class=\"cdn-hero__content-silver\">\n      <div class=\"cdn-hero__kicker\">Latest Article</div>\n      <h2 class=\"cdn-hero__title\">Silver 101</h2>\n      <div class=\"cdn-hero__desc\">\n        Setting the standard for colloidal silver and holistic well-being since 1999.\n      </div>\n      <a class=\"cdn-hero__btn\" href=\"https://sovereignsilver.com/blogs/silver/silver-101\" role=\"button\">READ MORE</a>\n    </div>\n  </section>\n</div>"
+      }
+    },
+    "blog_posts_n9rYhM": {
+      "type": "blog-posts",
+      "custom_css": [
+        ".hero__pic {border-radius: 12px;}",
+        " {text-transform: uppercase; letter-spacing: 0.75px; font-size: 14px;}"
+      ],
+      "name": "t:sections.blog-posts.presets.name",
+      "settings": {
+        "heading": "",
+        "swipe_on_mobile": true,
+        "full-width-enabled": false,
+        "blog": "silver",
+        "post_limit": 3,
+        "show_date": false,
+        "show_author": false,
+        "show_view_all": true,
+        "view_all_button_select": "primary",
+        "show_image": true,
+        "image_ratio": "adapt",
+        "column_alignment": "left",
+        "button_select": "primary",
+        "size_heading": 100,
+        "size_heading_mobile": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 52,
+        "margin-bottom": 20
+      }
+    },
+    "rich_text_g8hjVP": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_UXNQJb": {
+          "type": "heading",
+          "settings": {
+            "heading": "The Copper Story",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_XKKWNw": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Introducing Sovereign Copper - The Ultimate Refinement of Copper featuring Bio-Active Copper (I) and Copper (II)</p>",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_UXNQJb",
+        "text_XKKWNw"
+      ],
+      "custom_css": [
+        "h2 {font-size: 60px;}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "custom_liquid_x8GYTr": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "{% comment %}\n  Split Hero Section with CDN Image\n  Paste this into a new custom liquid section in your theme editor\n{% endcomment %}\n\n<style>\n  .cdn-hero-wrapper {\n    margin-top: 20px;\n    max-width: 100%;\n    padding: 0 16px;\n  }\n\n  .cdn-hero {\n    max-width: 98%;\n    margin: 0 auto;\n    border-radius: 12px;\n    overflow: hidden;\n    box-shadow: 0 2px 6px rgba(0,0,0,.08);\n    display: flex;\n    align-items: stretch;\n    min-height: 320px;\n    background: #fff;\n  }\n\n  .cdn-hero__image {\n    width: 50%;\n    min-width: 280px;\n    position: relative;\n    display: block;\n    background: #eaeaea center/cover no-repeat;\n  }\n\n  .cdn-hero__image img {\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n    display: block;\n    vertical-align: middle;\n  }\n\n  .cdn-hero__content {\n    width: 50%;\n    padding: 48px 56px;\n    background: #D2AA8A;\n    color: #262626;\n    display: flex;\n    flex-direction: column;\n    justify-content: center;\n  }\n\n  .cdn-hero__kicker {\n    font-size: 12px;\n    letter-spacing: 1px;\n    margin-bottom: 12px;\n    opacity: .95;\n    font-weight: 600;\n    text-transform: uppercase;\n  }\n\n  .cdn-hero__title {\n    font-size: 42px;\n    line-height: 1.02;\n    margin: 0 0 18px;\n    font-weight: 400;\n    letter-spacing: 0.02em;\n  }\n\n  .cdn-hero__desc {\n    font-size: 16px;\n    opacity: 0.96;\n    margin-bottom: 26px;\n    max-width: 48ch;\n    line-height: 1.5;\n  }\n\n  .cdn-hero__btn {\n    display: inline-block;\n    background: #000;\n    color: #fff;\n    padding: 12px 28px;\n    border-radius: 999px;\n    text-decoration: none;\n    font-weight: 600;\n    box-shadow: 0 2px 0 rgba(0,0,0,.06);\n    width: fit-content;\n    transition: transform 0.2s ease;\n  }\n\n  .cdn-hero__btn:hover {\n    transform: translateY(-1px);\n    box-shadow: 0 4px 8px rgba(0,0,0,.12);\n  }\n\n  /* Tablet */\n  @media (max-width: 1024px) {\n    .cdn-hero__content {\n      padding: 40px 32px;\n    }\n    .cdn-hero__title {\n      font-size: 36px;\n    }\n  }\n\n  /* Mobile */\n  @media (max-width: 900px) {\n    .cdn-hero-wrapper {\n      padding: 15px;\n      margin-top: 16px;\n    }\n    \n    .cdn-hero {\n      flex-direction: column;\n      border-radius: 8px;\n    }\n    \n    .cdn-hero__image {\n      width: 100%;\n      min-width: 100%;\n      height: 280px;\n    }\n    \n    .cdn-hero__content {\n      width: 100%;\n      padding: 32px 24px;\n    }\n    \n    .cdn-hero__title {\n      font-size: 28px;\n      line-height: 1.1;\n      margin-bottom: 14px;\n    }\n    \n    .cdn-hero__desc {\n      font-size: 15px;\n      margin-bottom: 20px;\n    }\n    \n    .cdn-hero__btn {\n      padding: 11px 24px;\n      font-size: 15px;\n    }\n  }\n\n  /* Small Mobile */\n  @media (max-width: 480px) {\n    .cdn-hero-wrapper {\n      padding: 0 8px;\n    }\n    \n    .cdn-hero__image {\n      height: 220px;\n    }\n    \n    .cdn-hero__content {\n      padding: 24px 20px;\n    }\n    \n    .cdn-hero__title {\n      font-size: 24px;\n    }\n    \n    .cdn-hero__desc {\n      font-size: 14px;\n    }\n    \n    .cdn-hero__kicker {\n      font-size: 11px;\n    }\n  }\n</style>\n\n<div class=\"cdn-hero-wrapper\">\n  <section class=\"cdn-hero\" aria-label=\"Split hero with CDN image\">\n    <div class=\"cdn-hero__image\" aria-hidden=\"false\">\n      <img \n        src=\"https://cdn.shopify.com/s/files/1/0601/9966/5749/files/hero_learn_copper_copper101.jpg?v=1764751077\"\n        alt=\"Copper 101\"\n        loading=\"lazy\"\n      />\n    </div>\n\n    <div class=\"cdn-hero__content\">\n      <div class=\"cdn-hero__kicker\">Latest Article</div>\n      <h2 class=\"cdn-hero__title\">Copper 101</h2>\n      <div class=\"cdn-hero__desc\">\n        Redefining purity, performance, and potential in mineral wellness.\n      </div>\n      <a class=\"cdn-hero__btn\" href=\"https://sovereignsilver.com/pages/sovereign-copper\" role=\"button\">READ MORE</a>\n    </div>\n  </section>\n</div>"
+      }
+    },
+    "blog_posts_jNmiea": {
+      "type": "blog-posts",
+      "custom_css": [
+        ".hero__pic {border-radius: 12px;}",
+        " {text-transform: uppercase; letter-spacing: 0.75px; font-size: 14px;}"
+      ],
+      "name": "t:sections.blog-posts.presets.name",
+      "settings": {
+        "heading": "",
+        "swipe_on_mobile": true,
+        "full-width-enabled": false,
+        "blog": "copper",
+        "post_limit": 3,
+        "show_date": false,
+        "show_author": false,
+        "show_view_all": true,
+        "view_all_button_select": "primary",
+        "show_image": true,
+        "image_ratio": "adapt",
+        "column_alignment": "left",
+        "button_select": "primary",
+        "size_heading": 100,
+        "size_heading_mobile": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 52,
+        "margin-bottom": 20
+      }
+    },
+    "rich_text_xAwbdA": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_rUYjbc": {
+          "type": "heading",
+          "settings": {
+            "heading": "Industry Leadership",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_QnFTWU": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Natural Immunogenics has a commitment to maintaining the highest degree of Regulatory Compliance</p>",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_rUYjbc",
+        "text_QnFTWU"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "h2 {font-size: 60px;}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "custom_liquid_h7Mjaw": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "{% comment %}\n  Split Hero Section with CDN Image\n  Paste this into a new custom liquid section in your theme editor\n{% endcomment %}\n\n<style>\n  .cdn-hero-wrapper {\n    margin-top: 20px;\n    max-width: 100%;\n    padding: 0 16px;\n  }\n\n  .cdn-hero {\n    max-width: 98%;\n    margin: 0 auto;\n    border-radius: 12px;\n    overflow: hidden;\n    box-shadow: 0 2px 6px rgba(0,0,0,.08);\n    display: flex;\n    align-items: stretch;\n    min-height: 320px;\n    background: #fff;\n  }\n\n  .cdn-hero__image {\n    width: 50%;\n    min-width: 280px;\n    position: relative;\n    display: block;\n    background: #eaeaea center/cover no-repeat;\n  }\n\n  .cdn-hero__image img {\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n    display: block;\n    vertical-align: middle;\n  }\n\n  .cdn-hero__content-silver {\n    width: 50%;\n    padding: 48px 56px;\n    background: #2f5f93;\n    color: #ffffff;\n    display: flex;\n    flex-direction: column;\n    justify-content: center;\n  }\n\n  .cdn-hero__kicker {\n    font-size: 12px;\n    letter-spacing: 1px;\n    margin-bottom: 12px;\n    opacity: .95;\n    font-weight: 600;\n    text-transform: uppercase;\n  }\n\n  .cdn-hero__title {\n    font-size: 42px;\n    line-height: 1.02;\n    margin: 0 0 18px;\n    font-weight: 400;\n    letter-spacing: 0.02em;\n  }\n\n  .cdn-hero__desc {\n    font-size: 16px;\n    opacity: 0.96;\n    margin-bottom: 26px;\n    max-width: 48ch;\n    line-height: 1.5;\n  }\n\n  .cdn-hero__btn {\n    display: inline-block;\n    background: #fff;\n    color: #222;\n    padding: 12px 28px;\n    border-radius: 999px;\n    text-decoration: none;\n    font-weight: 600;\n    box-shadow: 0 2px 0 rgba(0,0,0,.06);\n    width: fit-content;\n    transition: transform 0.2s ease;\n  }\n\n  .cdn-hero__btn:hover {\n    transform: translateY(-1px);\n    box-shadow: 0 4px 8px rgba(0,0,0,.12);\n  }\n\n  /* Tablet */\n  @media (max-width: 1024px) {\n    .cdn-hero__content-silver {\n      padding: 40px 32px;\n    }\n    .cdn-hero__title {\n      font-size: 36px;\n    }\n  }\n\n  /* Mobile */\n  @media (max-width: 900px) {\n    .cdn-hero-wrapper {\n      padding: 15px;\n      margin-top: 16px;\n    }\n    \n    .cdn-hero {\n      flex-direction: column;\n      border-radius: 8px;\n    }\n    \n    .cdn-hero__image {\n      width: 100%;\n      min-width: 100%;\n      height: 280px;\n    }\n    \n    .cdn-hero__content-silver {\n      width: 100%;\n      padding: 32px 24px;\n    }\n    \n    .cdn-hero__title {\n      font-size: 28px;\n      line-height: 1.1;\n      margin-bottom: 14px;\n    }\n    \n    .cdn-hero__desc {\n      font-size: 15px;\n      margin-bottom: 20px;\n    }\n    \n    .cdn-hero__btn {\n      padding: 11px 24px;\n      font-size: 15px;\n    }\n  }\n\n  /* Small Mobile */\n  @media (max-width: 480px) {\n    .cdn-hero-wrapper {\n      padding: 0 8px;\n    }\n    \n    .cdn-hero__image {\n      height: 220px;\n    }\n    \n    .cdn-hero__content-silver {\n      padding: 24px 20px;\n    }\n    \n    .cdn-hero__title {\n      font-size: 24px;\n    }\n    \n    .cdn-hero__desc {\n      font-size: 14px;\n    }\n    \n    .cdn-hero__kicker {\n      font-size: 11px;\n    }\n  }\n</style>\n\n<div class=\"cdn-hero-wrapper\">\n  <section class=\"cdn-hero\" aria-label=\"Split hero with CDN image\">\n    <div class=\"cdn-hero__image\" aria-hidden=\"false\">\n      <img \n        src=\"https://cdn.shopify.com/s/files/1/0601/9966/5749/files/pf-1d537f57--SovereignCopperHairSkinandNails.webp?v=1761827601\"\n        alt=\"Sovereign Silver History\"\n        loading=\"lazy\"\n      />\n    </div>\n\n    <div class=\"cdn-hero__content-silver\">\n      <div class=\"cdn-hero__kicker\">Latest Article</div>\n      <h2 class=\"cdn-hero__title\">Why Our Products Are Not Engineered Nanotechnology</h2>\n      <div class=\"cdn-hero__desc\">\n        The particles in our hydrosols are not engineered at nanoscale\n      </div>\n      <a class=\"cdn-hero__btn\" href=\"#\" role=\"button\">Read more</a>\n    </div>\n  </section>\n</div>"
+      }
+    },
+    "blog_posts_nxqA8t": {
+      "type": "blog-posts",
+      "disabled": true,
+      "custom_css": [
+        ".hero__pic {border-radius: 12px;}"
+      ],
+      "name": "t:sections.blog-posts.presets.name",
+      "settings": {
+        "heading": "",
+        "swipe_on_mobile": true,
+        "full-width-enabled": false,
+        "blog": "industry-leadership",
+        "post_limit": 3,
+        "show_date": true,
+        "show_author": false,
+        "show_view_all": true,
+        "view_all_button_select": "primary",
+        "show_image": true,
+        "image_ratio": "adapt",
+        "column_alignment": "left",
+        "button_select": "primary",
+        "size_heading": 100,
+        "size_heading_mobile": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 52,
+        "margin-bottom": 20
+      }
+    },
+    "image_with_text_nBbBd3": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_ymg4A3": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "",
+            "subheading_disable_on_mobile": false
+          }
+        },
+        "heading_JRHXTP": {
+          "type": "heading",
+          "settings": {
+            "heading": "Discover the Timeless Elegance of Silver",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_493zWd": {
+          "type": "text",
+          "settings": {
+            "text": "<h3>Setting the standard for colloidal silver since 1999</h3>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_DMgKyc": {
+          "type": "button",
+          "settings": {
+            "button_select": "primary",
+            "button_label": "Read More",
+            "button_link": "shopify://blogs/news/the-history-of-silver",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "subheading_ymg4A3",
+        "heading_JRHXTP",
+        "text_493zWd",
+        "button_DMgKyc"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "h2 {font-size: 30px;}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "image_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": false,
+        "slide_height": "fixed_height",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "#2a548b",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "#fbfbfb",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "newsletter_UkKVBi": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_TVpnAp": {
+          "type": "heading",
+          "settings": {
+            "heading": "Get 20% off your first order",
+            "heading_disable_on_mobile": false,
+            "size_heading": 200,
+            "size_heading_mobile": 180
+          }
+        },
+        "paragraph_TdqDUk": {
+          "type": "paragraph",
+          "settings": {
+            "paragraph": "<p>Get early access to new products, exclusive offers, and smarter ways to RULE YOUR HEALTH.</p>",
+            "text_disable_on_mobile": false
+          }
+        },
+        "email_form_WwefBC": {
+          "type": "email_form",
+          "settings": {
+            "button_select": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_TVpnAp",
+        "paragraph_TdqDUk",
+        "email_form_WwefBC"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color-body-text": "#151515",
+        "background_color": "#ffffff",
+        "margin-top": 100,
+        "margin-bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_ek9L7D",
+    "custom_liquid_wxkaHn",
+    "blog_posts_n9rYhM",
+    "rich_text_g8hjVP",
+    "custom_liquid_x8GYTr",
+    "blog_posts_jNmiea",
+    "rich_text_xAwbdA",
+    "custom_liquid_h7Mjaw",
+    "blog_posts_nxqA8t",
+    "image_with_text_nBbBd3",
+    "newsletter_UkKVBi"
+  ]
+}

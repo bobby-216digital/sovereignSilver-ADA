@@ -1,0 +1,915 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "compact-size-enabled": true,
+        "size_heading": 140,
+        "size_heading_mobile": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-bg-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "margin-top": 40,
+        "margin-bottom": 0
+      }
+    },
+    "background_video_EBPEk4": {
+      "type": "background-video",
+      "blocks": {
+        "heading_JCfPNf": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our science",
+            "disable_on_mobile": false,
+            "size_heading": 360,
+            "size_heading_mobile": 180
+          }
+        }
+      },
+      "block_order": [
+        "heading_JCfPNf"
+      ],
+      "custom_css": [
+        "h2 {text-shadow: -3px 3px 4px black;}"
+      ],
+      "settings": {
+        "heading": "",
+        "full-width-enabled": true,
+        "video_hosted": "shopify://files/videos/silver loop.mp4",
+        "autoplay": true,
+        "video_controls": false,
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "original_ratio": "fixed_height",
+        "desktop_fixed_height": 400,
+        "mobile_fixed_height": 200,
+        "color-body-heading": "rgba(0,0,0,0)",
+        "color-overlay": "#23272a",
+        "color-overlay-opacity": 50,
+        "color-body-text": "#ffffff",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "image_with_text_Tqq4ND": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_xfkiYh": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ancient Healing. Modern Insight.",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_YftzVk": {
+          "type": "text",
+          "settings": {
+            "text": "<p>For centuries, silver has been trusted to protect and heal. For over 2,400 years, humans used silver utensils and containers to keep food and water safe from harmful microbes. For more than 100 years, it has been applied across different medical fields including eye care, wound care, and even making its way to the international space station. Modern science now explains why: silver neutralizes unwanted bacteria, fungi, and even viruses, unlocking the power to support your body’s natural defenses.</p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_Nz84y9": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_select": "primary",
+            "button_label": "EXPLORE THE SCIENCE",
+            "button_link": "shopify://pages/about-us-2",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_xfkiYh",
+        "text_YftzVk",
+        "button_Nz84y9"
+      ],
+      "custom_css": [
+        ".hero__subheading {font-size: 40px; margin: 0px 0px 20px 0;}",
+        ".hero__title {color: #262626; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: var(--font-base-weight); font-size: 20px;}",
+        "p {font-size: 18px;}",
+        "@media only screen and (max-width: 500px) {h2 {font-size: 1.5em; } p {font-size: 1em; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "image_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": true,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 480,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_image": "shopify://shop_images/Our_Science_5f79707e-7fb8-4964-b0e1-8bb5cffbaab4.jpg",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "pagefly_section_yJ9pWa": {
+      "type": "pagefly-section",
+      "disabled": true,
+      "name": "PageFly Section",
+      "settings": {
+        "section_id": "pf-b7b7dfca"
+      }
+    },
+    "pagefly_section_JHC3xw": {
+      "type": "pagefly-section",
+      "disabled": true,
+      "name": "PageFly Section",
+      "settings": {
+        "section_id": "pf-db5e78e2"
+      }
+    },
+    "image_with_text_Dh3DEP": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_kmWiGB": {
+          "type": "heading",
+          "settings": {
+            "heading": "The Ultimate in Silver Refinement",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_tCViw8": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Not all silver is created equal. Sovereign Silver’s power comes from its dynamic balance of silver ions and the smallest possible silver nanoparticles (as small as 0.8nm) which are smaller than the width of human DNA. This unique combination delivers fast yet sustained action. It’s the purest, most effective form of silver ever developed that has set the gold standard for colloidal science.</p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_xWVCii": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_select": "primary",
+            "button_label": "EXPLORE THE SCIENCE",
+            "button_link": "shopify://pages/about-us-2",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_kmWiGB",
+        "text_tCViw8",
+        "button_xWVCii"
+      ],
+      "custom_css": [
+        ".hero__subheading {font-size: 40px; margin: 0px 0px 20px 0;}",
+        ".hero__title {color: #262626; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: var(--font-base-weight); font-size: 20px;}",
+        "p {font-size: 18px;}",
+        "@media only screen and (max-width: 500px) {h2 {font-size: 1.5em; } p {font-size: 1em; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "text_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": true,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 480,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_image": "shopify://shop_images/Our_Research.jpg",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "image_with_text_bTC7J4": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_EVEHMF": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our Labs",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_VY8YVk": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Inside our 56,000 sq custom-designed, GMP-certified facility, our scientists use advanced technology—from electron microscopes to pharmaceutical-grade water systems—to ensure every product meets the highest standards of quality.</p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_H3c498": {
+          "type": "button",
+          "settings": {
+            "button_select": "primary",
+            "button_label": "EXPLORE OUR LABS",
+            "button_link": "shopify://pages/about-us-2",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_EVEHMF",
+        "text_VY8YVk",
+        "button_H3c498"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "h2 {color: #737c16; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: var(--font-base-weight); font-size: 15px;}",
+        "p {font-size: 22px;}",
+        "@media only screen and (max-width: 500px) {h2 {font-size: 1.5em; } p {font-size: 1em; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "text_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": true,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "brands_7BDBbL": {
+      "type": "brands",
+      "blocks": {
+        "image_NE6Dd7": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/Alliance_for_Natural_Health_2x_be2ff01f-de45-4206-b238-1ff731759ffe.png",
+            "link": "https://www.anhinternational.org/"
+          }
+        },
+        "image_6MKPjN": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/university_of_florida.svg",
+            "link": "https://www.ufl.edu/"
+          }
+        },
+        "image_RG9Fkq": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/children_health_defense_2x_7e79d084-b916-4172-8884-de11c60500e7.png",
+            "link": "https://childrenshealthdefense.org/"
+          }
+        },
+        "image_K6qb3r": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/collmed_2x_2ba2d2c7-f19a-4721-9136-d0e65adbd4c7.png",
+            "link": "https://collmed.org/"
+          }
+        },
+        "image_wjkqcg": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/Robert_Scott_Bell_2x_ebe6c56d-4069-4fa2-b4ef-e4f9f9497a48.png",
+            "link": "https://robertscottbell.com/"
+          }
+        }
+      },
+      "block_order": [
+        "image_NE6Dd7",
+        "image_6MKPjN",
+        "image_RG9Fkq",
+        "image_K6qb3r",
+        "image_wjkqcg"
+      ],
+      "custom_css": [
+        "h2 {font-size: 1em; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: var(--font-base-weight);}",
+        ".wt-brands__marquee__content {gap: 60px;}"
+      ],
+      "name": "t:sections.brands.settings.presets.name",
+      "settings": {
+        "heading": "our partners",
+        "animation": "marquee",
+        "animation_speed": "150",
+        "show_play_pause_button": true,
+        "color-body-text": "#717171",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 32,
+        "margin-bottom": 12
+      }
+    },
+    "rich_text_UT9JKQ": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_YHEHxC": {
+          "type": "heading",
+          "settings": {
+            "heading": "Lorem ipsum dolor sit amet.",
+            "disable_on_mobile": false,
+            "size_heading": 180,
+            "size_heading_mobile": 180
+          }
+        }
+      },
+      "block_order": [
+        "heading_YHEHxC"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 0
+      }
+    },
+    "background_video_yyYcnt": {
+      "type": "background-video",
+      "blocks": {
+        "subheading_gUfjbH": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "subheading": "Tell your story",
+            "subheading_disable_on_mobile": false
+          }
+        },
+        "heading_epN43U": {
+          "type": "heading",
+          "settings": {
+            "heading": "Video scene",
+            "disable_on_mobile": false,
+            "size_heading": 260,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_mPPVbr": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Explore in motion</p>",
+            "disable_on_mobile": false
+          }
+        },
+        "button_iwRTEj": {
+          "type": "button",
+          "settings": {
+            "button_select": "primary",
+            "button_label": "Button label",
+            "disable_on_mobile": false,
+            "button_link": "",
+            "second_button_select": "primary",
+            "second_button_label": "Button label",
+            "second_disable_on_mobile": false,
+            "second_button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "subheading_gUfjbH",
+        "heading_epN43U",
+        "text_mPPVbr",
+        "button_iwRTEj"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "name": "t:sections.background-video.presets.name",
+      "settings": {
+        "heading": "",
+        "full-width-enabled": true,
+        "video_hosted": "shopify://files/videos/Sovereign_Silver_Campus_1 (1).mp4",
+        "autoplay": true,
+        "video_controls": true,
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "original_ratio": "original_ratio",
+        "desktop_fixed_height": 440,
+        "mobile_fixed_height": 460,
+        "color-body-heading": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "color-body-text": "#fbfbfb",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "button_RTEdh9": {
+      "type": "button",
+      "disabled": true,
+      "name": "t:sections.button.presets.name",
+      "settings": {
+        "button_select": "primary",
+        "button_horizontal_position": "center",
+        "button_label": "See More",
+        "button_link": "",
+        "margin-top": 0,
+        "margin-bottom": 40,
+        "background_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_WwTi63": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_QgzDKn": {
+          "type": "heading",
+          "settings": {
+            "heading": "Reseller Opportunities",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "subheading_pctQpL": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "subheading": "Tell you story",
+            "subheading_disable_on_mobile": false
+          }
+        },
+        "text_iqaQme": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Join the #1 selling silver brand and bring the power of natural healing to your customers. Sovereign Silver® offers trusted, all-natural products that inspire wellness. Interested in becoming a reseller? Partner with us today and grow with a brand that stands for purity, performanceand purpose.</p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_66WpyM": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_select": "primary",
+            "button_label": "EXPLORE OPPORTUNITIES",
+            "button_link": "shopify://pages/about-us-2",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_QgzDKn",
+        "subheading_pctQpL",
+        "text_iqaQme",
+        "button_66WpyM"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".hero__subheading {font-size: 40px; margin: 0px 0px 20px 0;}",
+        ".hero__title {color: #d66a45; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: var(--font-base-weight); font-size: 15px;}",
+        "p {font-size: 20px;}",
+        "@media only screen and (max-width: 500px) {h2 {font-size: 1.5em; } p {font-size: 1em; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "text_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": true,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "image_with_text_WEwCYL": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_jwTgdz": {
+          "type": "heading",
+          "settings": {
+            "heading": "Sovereign Naturals Careers",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_8jmgkq": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Build your career with a company that stands for health sovereignty. At Sovereign Naturals®, we combine nature and science to empower better health for all. Join our team and help shape a movement of natural healing and personal health choice. </p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_aiCjff": {
+          "type": "button",
+          "settings": {
+            "button_select": "primary",
+            "button_label": "EXPLORE CAREERS",
+            "button_link": "https://j.brt.mv/ax.do?refresh=true&portalGK=42441",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_jwTgdz",
+        "text_8jmgkq",
+        "button_aiCjff"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "h2 {color: #737c16; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: var(--font-base-weight); font-size: 15px;}",
+        "p {font-size: 22px;}",
+        "@media only screen and (max-width: 500px) {h2 {font-size: 1.5em; } p {font-size: 1em; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "text_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": true,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "features_banner_Fd7fQ8": {
+      "type": "features-banner",
+      "blocks": {
+        "image_wKw7eQ": {
+          "type": "image",
+          "settings": {
+            "select_icon": "user",
+            "heading": "Reseller Opportunities",
+            "text": "<p>Natural Immunogenics’ team has grown to include experienced scientists, engineers, medical doctors, and regulatory and legal counsel, among other specialties. Our research and development remains focused in the colloidal chemistry arena since we pioneered an unprecedented form of colloidal silver in 1999.</p>",
+            "link": ""
+          }
+        },
+        "image_DTVe78": {
+          "type": "image",
+          "settings": {
+            "select_icon": "search",
+            "heading": "Sovereign Naturals Careers",
+            "text": "<p>Natural Immunogenics’ team has grown to include experienced scientists, engineers, medical doctors, and regulatory and legal counsel, among other specialties. Our research and development remains focused in the colloidal chemistry arena since we pioneered an unprecedented form of colloidal silver in 1999.</p>",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_wKw7eQ",
+        "image_DTVe78"
+      ],
+      "disabled": true,
+      "name": "t:sections.features-banner.settings.presets.name",
+      "settings": {
+        "heading": "",
+        "size_heading_mobile": 80,
+        "size_heading": 110,
+        "icon_width_mobile": 36,
+        "icon_width_desktop": 96,
+        "icon_layout": "center",
+        "columns_desktop": "2",
+        "icon_layout_mobile": "grid",
+        "color_body_icon": "rgba(0,0,0,0)",
+        "color_background_icon": "rgba(0,0,0,0)",
+        "color_body_text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 92,
+        "margin-bottom": 96
+      }
+    },
+    "background_video_BweAQc": {
+      "type": "background-video",
+      "blocks": {
+        "heading_MrNiJy": {
+          "type": "heading",
+          "settings": {
+            "heading": "Video scene",
+            "disable_on_mobile": false,
+            "size_heading": 250,
+            "size_heading_mobile": 200
+          }
+        },
+        "text_3mhKbh": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>",
+            "disable_on_mobile": false
+          }
+        },
+        "button_YQpeKV": {
+          "type": "button",
+          "settings": {
+            "button_select": "primary",
+            "button_label": "Button label",
+            "disable_on_mobile": false,
+            "button_link": "",
+            "second_button_select": "primary",
+            "second_button_label": "Button label",
+            "second_disable_on_mobile": false,
+            "second_button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_MrNiJy",
+        "text_3mhKbh",
+        "button_YQpeKV"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "p {font-size: 20px;}"
+      ],
+      "name": "t:sections.background-video.presets.name",
+      "settings": {
+        "heading": "",
+        "full-width-enabled": true,
+        "video_hosted": "shopify://files/videos/Sovereign_Silver_Campus_1 (1).mp4",
+        "autoplay": true,
+        "video_controls": false,
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "original_ratio": "fixed_height",
+        "desktop_fixed_height": 760,
+        "mobile_fixed_height": 680,
+        "color-body-heading": "rgba(0,0,0,0)",
+        "color-overlay": "#23272a",
+        "color-overlay-opacity": 87,
+        "color-body-text": "#ffffff",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "button_dBrjmM": {
+      "type": "button",
+      "disabled": true,
+      "name": "t:sections.button.presets.name",
+      "settings": {
+        "button_select": "primary",
+        "button_horizontal_position": "center",
+        "button_label": "Play Video",
+        "button_link": "",
+        "margin-top": 20,
+        "margin-bottom": 20,
+        "background_color": "rgba(0,0,0,0)"
+      }
+    },
+    "pagefly_section_ktqF7N": {
+      "type": "pagefly-section",
+      "disabled": true,
+      "name": "PageFly Section",
+      "settings": {
+        "section_id": "pf-0307a590"
+      }
+    },
+    "background_video_mBL8Uw": {
+      "type": "background-video",
+      "blocks": {
+        "heading_ykLPPi": {
+          "type": "heading",
+          "settings": {
+            "heading": "INSIDE THE SCIENCE OF SOVEREIGNTY",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_DzHnf6": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Explore our custom-built research and development laboratory that sets the standard for silver refinement.</p>",
+            "disable_on_mobile": false
+          }
+        },
+        "button_qiAVkR": {
+          "type": "button",
+          "settings": {
+            "button_select": "primary",
+            "button_label": "Button label",
+            "disable_on_mobile": false,
+            "button_link": "",
+            "second_button_select": "primary",
+            "second_button_label": "Button label",
+            "second_disable_on_mobile": false,
+            "second_button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_ykLPPi",
+        "text_DzHnf6",
+        "button_qiAVkR"
+      ],
+      "custom_css": [
+        ".hero__text {font-size: 18px;}",
+        ".hero__title {font-size: 80px;}"
+      ],
+      "name": "t:sections.background-video.presets.name",
+      "settings": {
+        "heading": "",
+        "full-width-enabled": true,
+        "video_hosted": "shopify://files/videos/Sovereign_Silver_Campus_1 (1).mp4",
+        "mobile_video_hosted": "shopify://files/videos/Sovereign_Silver_Campus_1 (1).mp4",
+        "autoplay": true,
+        "video_controls": true,
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "original_ratio": "original_ratio",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "color-body-heading": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "pagefly_section_GDm9te": {
+      "type": "pagefly-section",
+      "disabled": true,
+      "name": "PageFly Section",
+      "settings": {
+        "section_id": "pf-0b374afa"
+      }
+    },
+    "image_with_text_pW6KcY": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_EU8Rpi": {
+          "type": "heading",
+          "settings": {
+            "heading": "pioneering health sovereignty",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_y9h8EU": {
+          "type": "text",
+          "settings": {
+            "text": "<p>In the 1990s, ahead of mainstream silver nanoparticle research, Stephen Quinto cracked the code of a century-old colloidal silver technology. He and his wife Ruth launched Sovereign Silver® in 1999, providing consumers the purest, most bio-active and safest* form of silver ever seen. Today, their sons continue to perfect the technology with the help of a team of highly trained scientists and engineers. Sovereign Silver operates a state-of-the-art, NSF Good Manufacturing Practice (GMP)-certified lab with the most advanced instruments in the industry. From rigorous testing to global certifications, every step ensures confidence in what you put in your body. Because when it comes to your health, we are redefining standards so that you can have the utmost confidence to RULE YOUR HEALTH™.<br/><br/></p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_nECyPj": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_select": "primary",
+            "button_label": "EXPLORE THE SCIENCE",
+            "button_link": "shopify://pages/about-us-2",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_EU8Rpi",
+        "text_y9h8EU",
+        "button_nECyPj"
+      ],
+      "custom_css": [
+        ".hero__subheading {font-size: 40px; margin: 0px 0px 20px 0;}",
+        ".hero__title {color: #262626; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: var(--font-base-weight); font-size: 20px;}",
+        "p {font-size: 18px;}",
+        "@media only screen and (max-width: 500px) {h2 {font-size: 1.5em; } p {font-size: 1em; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "text_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": true,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 480,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_image": "shopify://shop_images/Pioneering_health_sovereignty_30596b88-de78-4db7-b19f-4e31c9fa69b3.jpg",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 40,
+        "margin-bottom": 40
+      }
+    },
+    "newsletter_xVrF3K": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_8VEAjQ": {
+          "type": "heading",
+          "settings": {
+            "heading": "Get 20% off your first order",
+            "heading_disable_on_mobile": false,
+            "size_heading": 200,
+            "size_heading_mobile": 180
+          }
+        },
+        "paragraph_dNJQrx": {
+          "type": "paragraph",
+          "settings": {
+            "paragraph": "<p>Get early access to new products, exclusive offers, and smarter ways to RULE YOUR HEALTH.</p>",
+            "text_disable_on_mobile": false
+          }
+        },
+        "email_form_TNHdAQ": {
+          "type": "email_form",
+          "settings": {
+            "button_select": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_8VEAjQ",
+        "paragraph_dNJQrx",
+        "email_form_TNHdAQ"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color-body-text": "#151515",
+        "background_color": "#ffffff",
+        "margin-top": 100,
+        "margin-bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "background_video_EBPEk4",
+    "image_with_text_Tqq4ND",
+    "pagefly_section_yJ9pWa",
+    "pagefly_section_JHC3xw",
+    "image_with_text_Dh3DEP",
+    "image_with_text_bTC7J4",
+    "brands_7BDBbL",
+    "rich_text_UT9JKQ",
+    "background_video_yyYcnt",
+    "button_RTEdh9",
+    "image_with_text_WwTi63",
+    "image_with_text_WEwCYL",
+    "features_banner_Fd7fQ8",
+    "background_video_BweAQc",
+    "button_dBrjmM",
+    "pagefly_section_ktqF7N",
+    "background_video_mBL8Uw",
+    "pagefly_section_GDm9te",
+    "image_with_text_pW6KcY",
+    "newsletter_xVrF3K"
+  ]
+}

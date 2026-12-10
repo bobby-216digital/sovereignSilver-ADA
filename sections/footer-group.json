@@ -1,0 +1,114 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "Footer Group",
+  "sections": {
+    "pagefly_section_T7rXVc": {
+      "type": "pagefly-section",
+      "custom_css": [
+        ".__pf.__pf_Lw2vAGcA .pf-e91d2d6a07c3-4_ {align-self: center;}"
+      ],
+      "name": "PageFly Section",
+      "settings": {
+        "section_id": "pf-e91d2d6a"
+      }
+    },
+    "footer": {
+      "type": "page-footer",
+      "blocks": {
+        "menu_TyWCqJ": {
+          "type": "menu",
+          "settings": {
+            "heading_links": "Categories",
+            "links": "mw-categories-footer"
+          }
+        },
+        "menu_DzCNd6": {
+          "type": "menu",
+          "settings": {
+            "heading_links": "Who We Are",
+            "links": "mw-who-we-are"
+          }
+        },
+        "menu_9YUhCX": {
+          "type": "menu",
+          "settings": {
+            "heading_links": "Policies",
+            "links": "mw-policies-footer"
+          }
+        },
+        "menu_kFptDd": {
+          "type": "menu",
+          "settings": {
+            "heading_links": "Connect",
+            "links": "mw-connect"
+          }
+        },
+        "newsletter_gFzwNm": {
+          "type": "newsletter",
+          "disabled": true,
+          "settings": {
+            "heading_newsletter": "CONNECT",
+            "text_newsletter": "<p><a href=\"/pages/faq\" title=\"FAQ\">Frequently Asked Questions </a><br/><a href=\"/pages/contactus\" title=\"Contact Us\">Contact Us</a><br/><a href=\"/pages/reseller-opportunities\" title=\"Reseller Opportunities\">Reseller Opportunities</a> <br/><a href=\"/pages/practitioner-contact-form\" title=\"Practitioner Contact Form\">Practitioner Contact Form</a><br/><a href=\"/pages/retailer-contact-form\" title=\"Retailer Contact Form\">Retailer Contact Form<br/></a><a href=\"https://sovereignsilver.refersion.com/\" title=\"https://sovereignsilver.refersion.com/\">Affiliates</a></p><p><br/>Join Our Newsletter</p>",
+            "button_type": "secondary"
+          }
+        }
+      },
+      "block_order": [
+        "menu_TyWCqJ",
+        "menu_DzCNd6",
+        "menu_9YUhCX",
+        "menu_kFptDd",
+        "newsletter_gFzwNm"
+      ],
+      "custom_css": [
+        ".wt-footer__title {font-size: 35px;}",
+        ".wt-footer__aside__copy {font-size: 18px; color: #262626;}",
+        ".wt-footer__text p {margin-top: 0px; line-height: 33px;}",
+        "a {text-decoration: none;}"
+      ],
+      "settings": {
+        "show-social-media-icons": true,
+        "show_country_selector": false,
+        "show_country_selector_label": false,
+        "show_country_selector_flag": false,
+        "show_language_selector": false,
+        "enable_follow_on_shop": false,
+        "show-payments-icons": false,
+        "show-copyright": true,
+        "text": "© 2026 Sovereign Silver",
+        "big-logo-width": 100,
+        "margin-top": 44,
+        "margin-bottom": 44
+      }
+    },
+    "custom_liquid_Kgy9b7": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".box {padding: 0px 32px 30px 32px; background-color: #fbfbfb;}",
+        ".divider {border: none; border-top: 1px solid #000; margin-bottom: 12px;}",
+        ".content {display: flex; align-items: center; justify-content: space-between; gap: 20px;}",
+        ".content p {font-size: 12px; line-height: 1.4; margin: 0; flex: 1;}",
+        ".content img {height: 150px; width: auto;}",
+        "@media (max-width: 768px) {.content {flex-direction: column; align-items: center; text-align: center; } .content img {order: -1; margin-bottom: 12px; height: 200px; } .content p {font-size: 13px; padding-bottom: 30px; }}"
+      ],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"box\">\n  <hr class=\"divider\">\n\n  <div class=\"content\">\n    <p>\n      *These statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure, or prevent any disease.\n      California residents: Proposition 65 requires notifying California consumers of substances in consumer products which might cause cancer, birth defects or other reproductive harm. Natural Immunogenics’ products have been tested and do not require notification.\n      † According to the EPA (CASRN 7440-22-4) daily Oral Silver Reference Dose (RfD) applied to 10 ppm, one adult may ingest 178,850 servings safely over 70 years.\n    </p>\n\n    <img src=\"https://cdn.shopify.com/s/files/1/0601/9966/5749/files/NSF_d31db266-31e7-47d6-b1f4-557d7fbe3d59.svg?v=1761938585\" alt=\"NSF Logo\">\n  </div>\n</div>"
+      }
+    }
+  },
+  "order": [
+    "pagefly_section_T7rXVc",
+    "footer",
+    "custom_liquid_Kgy9b7"
+  ]
+}

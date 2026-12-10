@@ -1,0 +1,108 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_RTTgyY": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_frYJBX": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "LATEST ARTICLE",
+            "subheading_disable_on_mobile": false
+          }
+        },
+        "heading_jgRpXx": {
+          "type": "heading",
+          "settings": {
+            "heading": "Discover the Timeless Elegance of Wood Garden Furniture",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_xKHarT": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Unleash the Thrill of Outdoor Living with Exquisite Wood Garden Furniture.</p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_TkeejF": {
+          "type": "button",
+          "settings": {
+            "button_select": "primary",
+            "button_label": "Read more",
+            "button_link": "/",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "subheading_frYJBX",
+        "heading_jgRpXx",
+        "text_xKHarT",
+        "button_TkeejF"
+      ],
+      "disabled": true,
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "THE BLOG",
+        "layout": "image_first",
+        "desktop-percentage-image-width": 40,
+        "full-width-enabled": true,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "#fbfbfb",
+        "section-color-overlay": "#2a548b",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "#fbfbfb",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_image": "shopify://shop_images/blue-garden.webp",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "custom_liquid_iDRHGU": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "{% comment %}\n  Split Hero Section with CDN Image\n  Paste this into a new custom liquid section in your theme editor\n{% endcomment %}\n\n<style>\n  .cdn-hero-wrapper {\n    margin-top: 20px;\n    max-width: 100%;\n    padding: 0 16px;\n  }\n\n  .cdn-hero {\n    max-width: 1440px;\n    margin: 0 auto;\n    border-radius: 12px;\n    overflow: hidden;\n    box-shadow: 0 2px 6px rgba(0,0,0,.08);\n    display: flex;\n    align-items: stretch;\n    min-height: 320px;\n    background: #fff;\n  }\n\n  .cdn-hero__image {\n    width: 50%;\n    min-width: 280px;\n    position: relative;\n    display: block;\n    background: #eaeaea center/cover no-repeat;\n  }\n\n  .cdn-hero__image img {\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n    display: block;\n    vertical-align: middle;\n  }\n\n  .cdn-hero__content {\n    width: 50%;\n    padding: 48px 56px;\n    background: #2f5f93;\n    color: #ffffff;\n    display: flex;\n    flex-direction: column;\n    justify-content: center;\n  }\n\n  .cdn-hero__kicker {\n    font-size: 12px;\n    letter-spacing: 1px;\n    margin-bottom: 12px;\n    opacity: .95;\n    font-weight: 600;\n    text-transform: uppercase;\n  }\n\n  .cdn-hero__title {\n    font-size: 42px;\n    line-height: 1.02;\n    margin: 0 0 18px;\n    font-weight: 800;\n    letter-spacing: -0.02em;\n  }\n\n  .cdn-hero__desc {\n    font-size: 16px;\n    opacity: 0.96;\n    margin-bottom: 26px;\n    max-width: 48ch;\n    line-height: 1.5;\n  }\n\n  .cdn-hero__btn {\n    display: inline-block;\n    background: #fff;\n    color: #222;\n    padding: 12px 28px;\n    border-radius: 999px;\n    text-decoration: none;\n    font-weight: 600;\n    box-shadow: 0 2px 0 rgba(0,0,0,.06);\n    width: fit-content;\n    transition: transform 0.2s ease;\n  }\n\n  .cdn-hero__btn:hover {\n    transform: translateY(-1px);\n    box-shadow: 0 4px 8px rgba(0,0,0,.12);\n  }\n\n  /* Tablet */\n  @media (max-width: 1024px) {\n    .cdn-hero__content {\n      padding: 40px 32px;\n    }\n    .cdn-hero__title {\n      font-size: 36px;\n    }\n  }\n\n  /* Mobile */\n  @media (max-width: 900px) {\n    .cdn-hero-wrapper {\n      padding: 15px;\n      margin-top: 16px;\n    }\n    \n    .cdn-hero {\n      flex-direction: column;\n      border-radius: 8px;\n    }\n    \n    .cdn-hero__image {\n      width: 100%;\n      min-width: 100%;\n      height: 280px;\n    }\n    \n    .cdn-hero__content {\n      width: 100%;\n      padding: 32px 24px;\n    }\n    \n    .cdn-hero__title {\n      font-size: 28px;\n      line-height: 1.1;\n      margin-bottom: 14px;\n    }\n    \n    .cdn-hero__desc {\n      font-size: 15px;\n      margin-bottom: 20px;\n    }\n    \n    .cdn-hero__btn {\n      padding: 11px 24px;\n      font-size: 15px;\n    }\n  }\n\n  /* Small Mobile */\n  @media (max-width: 480px) {\n    .cdn-hero-wrapper {\n      padding: 0 8px;\n    }\n    \n    .cdn-hero__image {\n      height: 220px;\n    }\n    \n    .cdn-hero__content {\n      padding: 24px 20px;\n    }\n    \n    .cdn-hero__title {\n      font-size: 24px;\n    }\n    \n    .cdn-hero__desc {\n      font-size: 14px;\n    }\n    \n    .cdn-hero__kicker {\n      font-size: 11px;\n    }\n  }\n</style>\n\n<div class=\"cdn-hero-wrapper\">\n  <section class=\"cdn-hero\" aria-label=\"Split hero with CDN image\">\n    <div class=\"cdn-hero__image\" aria-hidden=\"false\">\n      <img \n        src=\"https://cdn.shopify.com/s/files/1/0777/9293/6182/files/blue-garden.webp?v=1762234383\"\n        alt=\"Wood garden furniture by the pool\"\n        loading=\"lazy\"\n      />\n    </div>\n\n    <div class=\"cdn-hero__content\">\n      <div class=\"cdn-hero__kicker\">Latest Article</div>\n      <h2 class=\"cdn-hero__title\">Discover the Timeless Elegance of Silver</h2>\n      <div class=\"cdn-hero__desc\">\n        Setting the standard for colloidal silver since 1999\n      </div>\n      <a class=\"cdn-hero__btn\" href=\"#\" role=\"button\">Read more</a>\n    </div>\n  </section>\n</div>"
+      }
+    },
+    "main": {
+      "type": "main-blog",
+      "settings": {
+        "show_image": true,
+        "show_date": true,
+        "show_author": true,
+        "image_ratio": "adapt",
+        "column_alignment": "left",
+        "columns_desktop": "3",
+        "button_select": "primary",
+        "size_heading": 100,
+        "size_heading_mobile": 100,
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    }
+  },
+  "order": [
+    "image_with_text_RTTgyY",
+    "custom_liquid_iDRHGU",
+    "main"
+  ]
+}

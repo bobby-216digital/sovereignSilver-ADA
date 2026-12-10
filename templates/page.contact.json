@@ -1,0 +1,292 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "compact-size-enabled": true,
+        "size_heading": 140,
+        "size_heading_mobile": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-bg-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "margin-top": 40,
+        "margin-bottom": 0
+      }
+    },
+    "rich_text_nVq3xD": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_i4qcwD": {
+          "type": "heading",
+          "settings": {
+            "heading": "Contact Us",
+            "disable_on_mobile": false,
+            "size_heading": 200,
+            "size_heading_mobile": 150
+          }
+        },
+        "text_xppAhr": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_i4qcwD",
+        "text_xppAhr"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "short",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#e9edf0",
+        "margin-top": 32,
+        "margin-bottom": 0
+      }
+    },
+    "background_video_TPtMdB": {
+      "type": "background-video",
+      "blocks": {
+        "heading_y9H3M9": {
+          "type": "heading",
+          "settings": {
+            "heading": "Contact Us",
+            "disable_on_mobile": false,
+            "size_heading": 360,
+            "size_heading_mobile": 180
+          }
+        }
+      },
+      "block_order": [
+        "heading_y9H3M9"
+      ],
+      "custom_css": [
+        "h2 {text-shadow: -3px 3px 4px black;}"
+      ],
+      "settings": {
+        "heading": "",
+        "full-width-enabled": true,
+        "video_hosted": "shopify://files/videos/silver loop.mp4",
+        "autoplay": true,
+        "video_controls": false,
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "original_ratio": "fixed_height",
+        "desktop_fixed_height": 300,
+        "mobile_fixed_height": 200,
+        "color-body-heading": "rgba(0,0,0,0)",
+        "color-overlay": "#23272a",
+        "color-overlay-opacity": 50,
+        "color-body-text": "#ffffff",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "rich_text_NqMpB3": {
+      "type": "rich-text",
+      "blocks": {
+        "text_ggjPWC": {
+          "type": "text",
+          "settings": {
+            "text": "<p><a href=\"/pages/faq\" title=\"FAQ\">FAQ</a>    <a href=\"/pages/about-us-1\" title=\"About Us\">Store Locator</a> </p>",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "text_ggjPWC"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "h2 {font-size: 1em; font-family: var(--font-base); font-style: var(--font-base-style);}",
+        "p {font-size: 20px; word-spacing: 20px; line-height: 40px;}",
+        "a {word-spacing: 0px;}",
+        "@media only screen and (max-width: 500px) {p {font-size: 20px; word-spacing: 20px; line-height: 50px; padding: 0px 10px; }}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "pagefly_section_FVbAWb": {
+      "type": "pagefly-section",
+      "name": "PageFly Section",
+      "settings": {
+        "section_id": "pf-8214490c"
+      }
+    },
+    "rich_text_tmED6P": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_9gihjN": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Contact Us",
+            "disable_on_mobile": false,
+            "size_heading": 180,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_WL6taW": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We are committed to offering you an exceptional experience. If you're looking for a status on your order, you can check your <a href=\"https://sovereignsilver.com/account\" title=\"https://sovereignsilver.com/account\">order status here</a>. </p><p><br/>You can also call us toll-free at<br/><a href=\"tel:888-328-8840\" title=\"tel:888-328-8840\">888-328-8840</a> or at <a href=\"tel:+1-941-702-6100\" title=\"tel:+1-941-702-6100\">+1-941-702-6100</a></p><p>Monday-Friday 8:30 a.m. to 5:00 p.m. ET. </p>",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_9gihjN",
+        "text_WL6taW"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "short",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 20
+      }
+    },
+    "17835455121acb711b": {
+      "type": "apps",
+      "blocks": {
+        "forms_inline_6wHjCf": {
+          "type": "shopify://apps/forms/blocks/inline/8744a304-fcb1-4347-b211-bb6b4759a76a",
+          "settings": {
+            "form_id": "1063300",
+            "text_color": "#202020",
+            "button_background_color": "#202020",
+            "button_label_color": "#FFFFFF",
+            "links_color": "#1878B9",
+            "errors_color": "#E02229",
+            "text_alignment": "center",
+            "form_alignment": "center",
+            "padding_top": 0,
+            "padding_bottom": 24,
+            "padding_right": 0,
+            "padding_left": 0
+          }
+        }
+      },
+      "block_order": [
+        "forms_inline_6wHjCf"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "form": {
+      "type": "contact-form",
+      "blocks": {
+        "f7540b5e-8608-433d-bf4e-2ca6b4e12cf1": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Heading",
+            "heading_disable_on_mobile": false,
+            "size_heading": 140,
+            "size_heading_mobile": 100
+          }
+        },
+        "e44258d7-7299-4647-b930-6950bb2f925b": {
+          "type": "email_form",
+          "settings": {
+            "button_select": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "f7540b5e-8608-433d-bf4e-2ca6b4e12cf1",
+        "e44258d7-7299-4647-b930-6950bb2f925b"
+      ],
+      "disabled": true,
+      "settings": {
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 56
+      }
+    },
+    "pagefly_section_MnTAgi": {
+      "type": "pagefly-section",
+      "disabled": true,
+      "name": "PageFly Section",
+      "settings": {
+        "section_id": "pf-a7b0bbf3"
+      }
+    },
+    "newsletter_a6rakY": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_ARPA8a": {
+          "type": "heading",
+          "settings": {
+            "heading": "Get 20% off your first order",
+            "heading_disable_on_mobile": false,
+            "size_heading": 200,
+            "size_heading_mobile": 180
+          }
+        },
+        "paragraph_RDAU3x": {
+          "type": "paragraph",
+          "settings": {
+            "paragraph": "<p>Get early access to new products, exclusive offers, and smarter ways to RULE YOUR HEALTH.</p>",
+            "text_disable_on_mobile": false
+          }
+        },
+        "email_form_XDmawX": {
+          "type": "email_form",
+          "settings": {
+            "button_select": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_ARPA8a",
+        "paragraph_RDAU3x",
+        "email_form_XDmawX"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color-body-text": "#151515",
+        "background_color": "#ffffff",
+        "margin-top": 100,
+        "margin-bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_nVq3xD",
+    "background_video_TPtMdB",
+    "rich_text_NqMpB3",
+    "pagefly_section_FVbAWb",
+    "rich_text_tmED6P",
+    "17835455121acb711b",
+    "form",
+    "pagefly_section_MnTAgi",
+    "newsletter_a6rakY"
+  ]
+}

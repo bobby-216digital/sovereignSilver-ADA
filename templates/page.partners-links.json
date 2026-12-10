@@ -1,0 +1,742 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "compact-size-enabled": true,
+        "size_heading": 140,
+        "size_heading_mobile": 100,
+        "color-body-text": "#151515",
+        "color-bg-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "margin-top": 60,
+        "margin-bottom": 60
+      }
+    },
+    "rich_text_tX3Lji": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_zLijTd": {
+          "type": "heading",
+          "settings": {
+            "heading": "PARTNERS & LINKS",
+            "disable_on_mobile": false,
+            "size_heading": 160,
+            "size_heading_mobile": 150
+          }
+        },
+        "text_Lymwab": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_zLijTd",
+        "text_Lymwab"
+      ],
+      "settings": {
+        "section_width": "short",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#e9edf0",
+        "margin-top": 32,
+        "margin-bottom": 0
+      }
+    },
+    "rich_text_tTC3Xp": {
+      "type": "rich-text",
+      "blocks": {
+        "text_EDkA6m": {
+          "type": "text",
+          "settings": {
+            "text": "<p>In an effort to support your quest for health sovereignty, and to remain an informed consumer, we offer this list of resources and links where you may find relevant information. Please check back frequently, as we will update this list as we learn about new resources.  If you feel that you’d like us to include a resource not currently listed, please feel free to <a href=\"https://sovereignsilver.com/contact-us/\"><strong>contact us</strong></a>.</p>",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "text_EDkA6m"
+      ],
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "features_banner_U84EnC": {
+      "type": "features-banner",
+      "blocks": {
+        "image_VURTqw": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/Alliance_for_Natural_Health_International_2x_e0d8d000-fb51-4de9-9bcd-d56fab3a48f6.jpg",
+            "select_icon": "user",
+            "heading": "Alliance for Natural Health Europe",
+            "text": "<p>ANH is a research, educational and advocacy non-profit organization that promotes natural and sustainable healthcare. They believe passionately that personal empowerment and freedom of choice in healthcare, including access to a diverse array of natural modalities, should be the basis of future healthcare.</p>",
+            "link": "https://www.anhinternational.org/"
+          }
+        },
+        "image_FryfUJ": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/Alliance_for_Natural_Health_USA_2x_59733c33-37bc-4cad-8e23-bbd1215163e9.jpg",
+            "select_icon": "bag",
+            "heading": "Alliance for Natural Health – USA",
+            "text": "<p>ANH-USA is committed to protecting access to integrative medicine.</p>",
+            "link": "http://anh-usa.org/"
+          }
+        },
+        "image_jcnw4t": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/collmed_2x_88454f87-3b8d-4bad-a45a-7dfff2b0956a.jpg",
+            "select_icon": "bag",
+            "heading": "Foundation for Collaborative Medicine",
+            "text": "<p>CollMED is a research Institute devoted to finding the most important aspects of nutrition and nutrient supplements for decreasing cancer risks and helping in therapy.</p>",
+            "link": "http://www.collmed.org/"
+          }
+        },
+        "image_QEKcme": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Medical Medium",
+            "text": "<p>Anthony William, A.K.A. the Medical Medium,  is the author of several #1 <em>New York Times</em> best-selling  books aimed to empower people to become their own experts about their health.</p>",
+            "link": "https://www.medicalmedium.com/"
+          }
+        },
+        "image_3LXtpd": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/mercola_2x_647f9a39-283a-4ec4-a941-611730e9b041.jpg",
+            "select_icon": "bag",
+            "heading": "Dr. Mercola",
+            "text": "<p>A reliable source of health articles, optimal wellness products, medical news, and free natural newsletter from natural health expert Dr. Joseph Mercola.</p>",
+            "link": "https://www.mercola.com/"
+          }
+        },
+        "image_rq6V9w": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/children_health_defense_2x_d3b002c5-9047-4169-9304-1bfbc2cf6123.jpg",
+            "select_icon": "bag",
+            "heading": "Children's Health Defense",
+            "text": "<p>Led by Robert F. Kennedy Jr. and advocating for consumer safety and consumer rights.</p>",
+            "link": "https://childrenshealthdefense.org/"
+          }
+        }
+      },
+      "block_order": [
+        "image_VURTqw",
+        "image_FryfUJ",
+        "image_jcnw4t",
+        "image_QEKcme",
+        "image_3LXtpd",
+        "image_rq6V9w"
+      ],
+      "name": "Icon with links",
+      "settings": {
+        "heading": "",
+        "size_heading_mobile": 80,
+        "size_heading": 80,
+        "icon_width_mobile": 36,
+        "icon_width_desktop": 140,
+        "icon_layout": "center",
+        "columns_desktop": "3",
+        "icon_layout_mobile": "grid",
+        "color_body_icon": "rgba(0,0,0,0)",
+        "color_background_icon": "rgba(0,0,0,0)",
+        "color_body_text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "features_banner_WYEbND": {
+      "type": "features-banner",
+      "blocks": {
+        "image_zdyQUt": {
+          "type": "image",
+          "settings": {
+            "select_icon": "user",
+            "heading": "Natural News",
+            "text": "<p>Your source for information and news about alternative health. Conduct powerful scientific research in mere seconds for your book, blog, web site article or news report.</p>",
+            "link": "https://NaturalNews.com"
+          }
+        },
+        "image_TGqQRc": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/Robert_Scott_Bell_2x_e320cc5b-3f2f-4ded-a1c2-ccf6494d86e1.jpg",
+            "select_icon": "bag",
+            "heading": "Robert Scott Bell Show",
+            "text": "<p>Six days a week, Robert empowers his listeners with healing principles that can aid in physical, emotional, mental, spiritual, economic and even political healing!</p>",
+            "link": "http://anh-usa.org/"
+          }
+        },
+        "image_fkLdpg": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/University_of_Florida_2x_5fd7fc0f-a8e3-44e4-87e9-46db1b31220c.jpg",
+            "select_icon": "bag",
+            "heading": "University of Florida",
+            "text": "<p>Natural Immunogenics Corporation is an affiliated member of University of Florida’s Research Service Centers (UF-RSC) at the Herbert Wertheim College of Engineering. This affiliation expands NIC’s research capability to atomic level, thanks to RSC’s FEI Themis Z S/TEM with &lt; 80 pm resolution. Other capabilities NIC uses at RSC includes X-ray photoelectron spectroscopy and Dynamic Light Scattering.</p>",
+            "link": "https://www.medicalmedium.com/"
+          }
+        }
+      },
+      "block_order": [
+        "image_zdyQUt",
+        "image_TGqQRc",
+        "image_fkLdpg"
+      ],
+      "name": "Icon with links",
+      "settings": {
+        "heading": "",
+        "size_heading_mobile": 80,
+        "size_heading": 80,
+        "icon_width_mobile": 36,
+        "icon_width_desktop": 140,
+        "icon_layout": "center",
+        "columns_desktop": "3",
+        "icon_layout_mobile": "grid",
+        "color_body_icon": "rgba(0,0,0,0)",
+        "color_background_icon": "rgba(0,0,0,0)",
+        "color_body_text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "separator_qTBNT7": {
+      "type": "separator",
+      "name": "t:sections.separator.presets.name",
+      "settings": {
+        "heading": "",
+        "show-separator-line": true,
+        "full-width-line": false,
+        "color-background": "#000000",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "rich_text_nFkrNM": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_jaGVVc": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our philanthropy has included",
+            "disable_on_mobile": false,
+            "size_heading": 160,
+            "size_heading_mobile": 150
+          }
+        }
+      },
+      "block_order": [
+        "heading_jaGVVc"
+      ],
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 32,
+        "margin-bottom": 0
+      }
+    },
+    "features_banner_Jcb6AB": {
+      "type": "features-banner",
+      "blocks": {
+        "image_Ld4mGe": {
+          "type": "image",
+          "settings": {
+            "select_icon": "user",
+            "heading": "Angel Girls Educational and Rehabilitation Center",
+            "text": "<p>A non-profit organization aimed at rehabilitating and educating girls in Kenya.</p>",
+            "link": ""
+          }
+        },
+        "image_bbcjyQ": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "An Inconvenient Youth",
+            "text": "<p>An Inconvenient Youth is the feature-length documentary that gives a voice to young people living and working on the front lines of climate change. Climate change is real and is happening now. We see it in the ever-worsening storms, floods and droughts that grace our headlines. Youth around the world are rising to meet this challenge – fighting for their future, for a green sustainable world.</p>",
+            "link": ""
+          }
+        },
+        "image_RBAJge": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Bard College at Simon’s Rock",
+            "text": "<p>Bard College at Simon’s Rock is the only four-year college in the United States specifically designed to allow bright, highly motivated adolescents to fully realize their intellectual and creative potential by beginning college immediately after the tenth or eleventh grade.</p>",
+            "link": "http://www.simons-rock.edu/"
+          }
+        },
+        "image_MNUCk7": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Breath of Hope Foundation",
+            "text": "<p>This not-for-profit, educational organization is dedicated to fostering empowerment in children and communities through the mind-body practice of yoga. The organization serves children in Thailand, Sri Lanka, Cambodia and other countries, with a focus on at-risk youth.</p>",
+            "link": "http://www.breathofhopefoundation.org/"
+          }
+        },
+        "image_KzFGwk": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/children_health_defense_2x_c9d9af3e-e35a-4da8-afc7-861c928e6405.jpg",
+            "select_icon": "bag",
+            "heading": "Children's Health Defense",
+            "text": "<p>Led by Robert F. Kennedy Jr. and advocating for consumer safety and consumer rights.</p>",
+            "link": "https://childrenshealthdefense.org/"
+          }
+        },
+        "image_UcD8gy": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Disaster Accountability Project (DAP)",
+            "text": "<p>Dedicated and informed oversight can help ensure that government agencies and nonprofit organizations live up to their life-saving obligations before, during and after disasters. Hold the fundraisers accountable for where the dollars go!</p>",
+            "link": "http://www.disasteraccountability.org/"
+          }
+        }
+      },
+      "block_order": [
+        "image_Ld4mGe",
+        "image_bbcjyQ",
+        "image_RBAJge",
+        "image_MNUCk7",
+        "image_KzFGwk",
+        "image_UcD8gy"
+      ],
+      "name": "Icon with links",
+      "settings": {
+        "heading": "",
+        "size_heading_mobile": 80,
+        "size_heading": 80,
+        "icon_width_mobile": 36,
+        "icon_width_desktop": 140,
+        "icon_layout": "center",
+        "columns_desktop": "3",
+        "icon_layout_mobile": "grid",
+        "color_body_icon": "rgba(0,0,0,0)",
+        "color_background_icon": "rgba(0,0,0,0)",
+        "color_body_text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "features_banner_qQUewJ": {
+      "type": "features-banner",
+      "blocks": {
+        "image_yHnDnP": {
+          "type": "image",
+          "settings": {
+            "select_icon": "user",
+            "heading": "Earth Guardians",
+            "text": "<p><em>An organization of dedicated youth from around the world committed to standing up and protecting the Earth, Water, Air and Atmosphere.</em></p>",
+            "link": "http://www.earthguardians.org/"
+          }
+        },
+        "image_YhcLhH": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Fluoride Action Network",
+            "text": "<p>FAN seeks to broaden awareness about the toxicity of fluoride compounds among citizens, scientists, and policymakers alike by providing comprehensive and up-to-date information, and monitoring government agency actions that impact the public’s exposure to fluoride.</p>",
+            "link": "http://fluoridealert.org/"
+          }
+        },
+        "image_fWPEap": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Generation Waking UP",
+            "text": "<p>This global campaign seeks to ignite a generation of young people to bring forth a thriving, just, sustainable world.</p>",
+            "link": "http://www.generationwakingup.org/"
+          }
+        },
+        "image_iPyKNK": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Global Youth Action Network (GYAN)",
+            "text": "<p>TakingITGlobal’s mission is to empower youth to understand and act on the world’s greatest challenges. GYAN unites the efforts of young people working to improve their world by connecting over 10,000 youth organizations worldwide and supporting greater collaboration among them.</p>",
+            "link": "http://www.takingitglobal.org/"
+          }
+        },
+        "image_dzcdQ7": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/children_health_defense_2x_c9d9af3e-e35a-4da8-afc7-861c928e6405.jpg",
+            "select_icon": "bag",
+            "heading": "GMO Just Label It!",
+            "text": "<p>We Have the Right To Know. Most Americans haven’t been told about some of the ingredients that are in the food they eat. So, it’s no wonder that 92% of Americans want to label genetically engineered foods. If more of us speak out about why we care about the food we put in our own bodies and in our children’s bodies, then we can convince the FDA to change its policy.</p>",
+            "link": "http://www.justlabelit.org/"
+          }
+        },
+        "image_WNtm6H": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Institute for Responsible Technology",
+            "text": "<p>Founded in 2003 by Jeffrey Smith, IRT educates policy makers and the public about genetically modified (GM) foods and crops, investigating and reporting their risks and impact on health, environment, the economy, and agriculture, as well as the problems associated with current research, regulation, corporate practices, and reporting.</p>",
+            "link": "http://www.responsibletechnology.org/"
+          }
+        }
+      },
+      "block_order": [
+        "image_yHnDnP",
+        "image_YhcLhH",
+        "image_fWPEap",
+        "image_iPyKNK",
+        "image_dzcdQ7",
+        "image_WNtm6H"
+      ],
+      "name": "Icon with links",
+      "settings": {
+        "heading": "",
+        "size_heading_mobile": 80,
+        "size_heading": 80,
+        "icon_width_mobile": 36,
+        "icon_width_desktop": 140,
+        "icon_layout": "center",
+        "columns_desktop": "3",
+        "icon_layout_mobile": "grid",
+        "color_body_icon": "rgba(0,0,0,0)",
+        "color_background_icon": "rgba(0,0,0,0)",
+        "color_body_text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "features_banner_EtXJ7p": {
+      "type": "features-banner",
+      "blocks": {
+        "image_nQncCR": {
+          "type": "image",
+          "settings": {
+            "select_icon": "user",
+            "heading": "Kids Right to Know",
+            "text": "<p>The Just Label It! campaign was created to advocate for the labeling of GMO foods, and is founded on the belief that we have the “Right to Know” what’s in our food. Many independent peer reviewed studies question the safety of GMOs, for our health and the environment. Without labeling, we don’t have the Freedom of Choice to decide what we eat.</p>",
+            "link": "http://www.kidsrighttoknow.com/"
+          }
+        },
+        "image_fUKFMR": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Mattie J.T. Stepanek Foundation",
+            "text": "<p>The <strong>Mattie J.T. Stepanek Foundation</strong> is a volunteer-based organization, created in 2005 to continue the work of the late teen poet and peace activist Mattie J.T. Stepanek. Mattie penned seven <em>NY Times Bestselling</em> books of “<em>Heartsongs”</em> poetry and <em>“Just Peace”</em> essays, and served as an ambassador for many peace- and disability-related organizations, before dying in 2004 from complications of a rare neuromuscular disease.</p>",
+            "link": "http://www.mattieonline.com/"
+          }
+        },
+        "image_ajMLFL": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Mercury Free Dentistry",
+            "text": "<p>Consumers for Dental Choice was founded in 1996 and launched its Campaign for Mercury-Free Dentistry in the USA before going international. The Campaign intends to phase out the use of amalgam, a 50% mercury product — worldwide. A draft mercury treaty requires each signing nation to phase down its use of amalgam, and it provides a road map for how to do it.</p>",
+            "link": "http://toxicteeth.org/"
+          }
+        },
+        "image_eeRAcx": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "National Resources Defense Council",
+            "text": "<p>NRDC works to safeguard the earth – its people, its plants and animals, and the natural systems on which all life depends.</p>",
+            "link": "http://www.nrdc.org/"
+          }
+        },
+        "image_NFniH9": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "National Vaccine Information Center",
+            "text": "<p>NVIC launched the vaccine safety and informed consent movement in America in the early 1980s. It is the oldest and largest consumer led group advocating for the institution of vaccine safety and informed consent protections in the public health system.</p>",
+            "link": "http://www.nvic.org/"
+          }
+        },
+        "image_3UYPjP": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "New York Coalition for Healthy School Food",
+            "text": "<p>NYCHSF is a statewide 501(c)3 nonprofit organization that introduces plant-based foods and nutrition education in schools to educate the community about healthy eating habits.</p>",
+            "link": "http://www.healthyschoolfood.org/"
+          }
+        }
+      },
+      "block_order": [
+        "image_nQncCR",
+        "image_fUKFMR",
+        "image_ajMLFL",
+        "image_eeRAcx",
+        "image_NFniH9",
+        "image_3UYPjP"
+      ],
+      "name": "Icon with links",
+      "settings": {
+        "heading": "",
+        "size_heading_mobile": 80,
+        "size_heading": 80,
+        "icon_width_mobile": 36,
+        "icon_width_desktop": 140,
+        "icon_layout": "center",
+        "columns_desktop": "3",
+        "icon_layout_mobile": "grid",
+        "color_body_icon": "rgba(0,0,0,0)",
+        "color_background_icon": "rgba(0,0,0,0)",
+        "color_body_text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "features_banner_gG4dyh": {
+      "type": "features-banner",
+      "blocks": {
+        "image_QT4yBP": {
+          "type": "image",
+          "settings": {
+            "select_icon": "user",
+            "heading": "Operation SMILE",
+            "text": "<p>Operation Smile provides free surgeries to repair cleft lip, cleft palate and other facial deformities for children around the globe.</p>",
+            "link": "http://www.operationsmile.org/"
+          }
+        },
+        "image_P3g9mJ": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Organic Consumers Association (OCA)",
+            "text": "<p>OCA is an online and grassroots non-profit 501(c)3 public interest organization campaigning for health, justice and sustainability. OCA deals with crucial issues of food safety, industrial agriculture, genetic engineering, children’s health and corporate accountability,</p>",
+            "link": "http://www.organicconsumers.org/"
+          }
+        },
+        "image_Yxa8Kf": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "People for the Ethical Treatment of Animals (PETA)",
+            "text": "<p>PETA is the largest animal rights organization in the world, with more than 3 million members and supporters. PETA focuses its attention on the four areas where animals suffer the most: on factory farms, in the clothing trade, in laboratories and in the entertainment industry.</p>",
+            "link": "http://www.peta.org/"
+          }
+        },
+        "image_kh7iDY": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "SailFuture",
+            "text": "<p>SailFuture is a comprehensive child welfare agency, and private school based in St. Petersburg, Florida. Our mission drives us to innovate and develop effective programs for high-risk youth, particularly youth in foster care.</p>",
+            "link": "https://sailfuture.org/"
+          }
+        },
+        "image_GPzGCx": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Sea Shepherd Conservation Society (SSCS)",
+            "text": "<p>Established in 1977, SSCS is an international non-profit marine wildlife conservation organization whose mission it is to end the destruction of habitat and slaughter of wildlife in the world’s oceans, in order to conserve and protect ecosystems and species.</p>",
+            "link": "http://www.seashepherd.org/"
+          }
+        },
+        "image_BYX6GQ": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "The Jane Goodall Institute",
+            "text": "<p>Founded by renowned primatologist Jane Goodall, the Institute empowers people to make a difference for all living things. Specifically, their Roots & Shoots programs helps to foster environmental awareness and stewardship among students across in 130 countries.</p>",
+            "link": "http://www.janegoodall.org/"
+          }
+        }
+      },
+      "block_order": [
+        "image_QT4yBP",
+        "image_P3g9mJ",
+        "image_Yxa8Kf",
+        "image_kh7iDY",
+        "image_GPzGCx",
+        "image_BYX6GQ"
+      ],
+      "name": "Icon with links",
+      "settings": {
+        "heading": "",
+        "size_heading_mobile": 80,
+        "size_heading": 80,
+        "icon_width_mobile": 36,
+        "icon_width_desktop": 140,
+        "icon_layout": "center",
+        "columns_desktop": "3",
+        "icon_layout_mobile": "grid",
+        "color_body_icon": "rgba(0,0,0,0)",
+        "color_background_icon": "rgba(0,0,0,0)",
+        "color_body_text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "features_banner_EwiGCV": {
+      "type": "features-banner",
+      "blocks": {
+        "image_bJgbtx": {
+          "type": "image",
+          "settings": {
+            "select_icon": "user",
+            "heading": "Twitch",
+            "text": "<p><em>Twitch</em> is the first documentary to follow the life of an individual going through genetic testing for Huntington’s Disease (HD), a genetic neurological brain disorder that destroys the victim’s ability to walk, talk, think and reason, eventually leading to death. The doc is produced by 18-year-old Kristen Powers, whose mom passed from the disease.</p>",
+            "link": ""
+          }
+        },
+        "image_VfNzXk": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Unite for Sight",
+            "text": "<p>Unite for Sight supports eye clinics worldwide by investing human and financial resources in their social ventures to eliminate patient barriers to eye care. They aim to sponsor 86,000 sight-restoring surgeries by the end of 2014.</p>",
+            "link": "http://www.uniteforsight.org/"
+          }
+        },
+        "image_HNwF83": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Vitamin Angels",
+            "text": "<p>For 20 years, Vitamin Angels has been helping at-risk populations in need – specifically pregnant women, new mothers and children under five – gain access to lifesaving and life changing vitamins and minerals</p>",
+            "link": "http://www.vitaminangels.org/"
+          }
+        },
+        "image_gacTV6": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "We Are Family Foundation",
+            "text": "<p>9/11 gave legendary songwriter, producer and musician Nile Rodgers the idea to re-record his hit song “We Are Family” with a diverse community of artists to promote the message of peace. The effort grew into an organization that has built schools in Africa and Latin America, launched the successful TEDXTeen, and hosts the annual Just Peace Summit as part of its Three Dot Dash teen leadership initiative.</p>",
+            "link": "http://www.wearefamilyfoundation.org/"
+          }
+        },
+        "image_AcVqwA": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Young Americans for Liberty",
+            "text": "<p>YAL is the largest, most active, and fastest-growing pro-liberty organization on America’s college campuses. With more than 500 YAL chapters and 162,000 youth activists nationwide, YAL seeks to identify, educate, train and mobilize young people committed to <em>winning on principle</em>.</p>",
+            "link": "http://www.yaliberty.org/"
+          }
+        },
+        "image_WxAMqc": {
+          "type": "image",
+          "settings": {
+            "select_icon": "bag",
+            "heading": "Youth Action International",
+            "text": "<p>Youth Action International (YAI) is an international nonprofit organization whose mission is to provide education, health care and economic empowerment for children and young people living in postwar African countries.</p>",
+            "link": "http://www.youthactioninternational.org/"
+          }
+        }
+      },
+      "block_order": [
+        "image_bJgbtx",
+        "image_VfNzXk",
+        "image_HNwF83",
+        "image_gacTV6",
+        "image_AcVqwA",
+        "image_WxAMqc"
+      ],
+      "name": "Icon with links",
+      "settings": {
+        "heading": "",
+        "size_heading_mobile": 80,
+        "size_heading": 80,
+        "icon_width_mobile": 36,
+        "icon_width_desktop": 140,
+        "icon_layout": "center",
+        "columns_desktop": "3",
+        "icon_layout_mobile": "grid",
+        "color_body_icon": "rgba(0,0,0,0)",
+        "color_background_icon": "rgba(0,0,0,0)",
+        "color_body_text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "newsletter_FQMQRp": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_fU4efy": {
+          "type": "heading",
+          "settings": {
+            "heading": "Get 20% off your first order",
+            "heading_disable_on_mobile": false,
+            "size_heading": 200,
+            "size_heading_mobile": 180
+          }
+        },
+        "paragraph_98EYqn": {
+          "type": "paragraph",
+          "settings": {
+            "paragraph": "<p>Get early access to new products, exclusive offers, and smarter ways to RULE YOUR HEALTH.</p>",
+            "text_disable_on_mobile": false
+          }
+        },
+        "email_form_axKnLV": {
+          "type": "email_form",
+          "settings": {
+            "button_select": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_fU4efy",
+        "paragraph_98EYqn",
+        "email_form_axKnLV"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color-body-text": "#151515",
+        "background_color": "#ffffff",
+        "margin-top": 100,
+        "margin-bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_tX3Lji",
+    "rich_text_tTC3Xp",
+    "features_banner_U84EnC",
+    "features_banner_WYEbND",
+    "separator_qTBNT7",
+    "rich_text_nFkrNM",
+    "features_banner_Jcb6AB",
+    "features_banner_qQUewJ",
+    "features_banner_EtXJ7p",
+    "features_banner_gG4dyh",
+    "features_banner_EwiGCV",
+    "newsletter_FQMQRp"
+  ]
+}

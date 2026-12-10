@@ -1,0 +1,1421 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "compact-size-enabled": true,
+        "size_heading": 140,
+        "size_heading_mobile": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-bg-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "margin-top": 40,
+        "margin-bottom": 0
+      }
+    },
+    "b1762d2f-c545-46f9-ab66-b0f6dc390c56": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15329436369096__b1762d2f-c545-46f9-ab66-b0f6dc390c56-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Frequently Asked Questions",
+            "disable_on_mobile": false,
+            "size_heading": 160,
+            "size_heading_mobile": 150
+          }
+        },
+        "template--15329436369096__b1762d2f-c545-46f9-ab66-b0f6dc390c56-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Discover the answers to your frequently asked questions about our products and services.</p>",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "template--15329436369096__b1762d2f-c545-46f9-ab66-b0f6dc390c56-heading-1",
+        "template--15329436369096__b1762d2f-c545-46f9-ab66-b0f6dc390c56-text-1"
+      ],
+      "settings": {
+        "section_width": "short",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#e9edf0",
+        "margin-top": 32,
+        "margin-bottom": 32
+      }
+    },
+    "rich_text_9bhi4q": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_DWwaij": {
+          "type": "heading",
+          "settings": {
+            "heading": "navigate to",
+            "disable_on_mobile": false,
+            "size_heading": 120,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_Pdt7xm": {
+          "type": "text",
+          "settings": {
+            "text": "<p><a href=\"#shopify-section-template--26730358407540__rich_text_4NN8Ax\" title=\"#shopify-section-template--26730358407540__rich_text_4NN8Ax\">Products</a>    <a href=\"#shopify-section-template--26730358407540__rich_text_rirTex\" title=\"#shopify-section-template--26730358407540__rich_text_rirTex\">Orders & Shipping</a>    <a href=\"#shopify-section-template--26730358407540__rich_text_Fqzp3Q\" title=\"#shopify-section-template--26730358407540__rich_text_Fqzp3Q\">Regulations</a>    <a href=\"#shopify-section-template--26730358407540__rich_text_C7HQDb\" title=\"#shopify-section-template--26730358407540__rich_text_C7HQDb\">Nutrition</a>    <a href=\"#shopify-section-template--26730358407540__rich_text_BXLCr7\" title=\"#shopify-section-template--26730358407540__rich_text_BXLCr7\">Kids</a>    <a href=\"#shopify-section-template--26730358407540__rich_text_9FAMU8\" title=\"#shopify-section-template--26730358407540__rich_text_9FAMU8\">Pets</a>    <a href=\"#shopify-section-template--26730358407540__rich_text_fCjc7y\" title=\"#shopify-section-template--26730358407540__rich_text_fCjc7y\">Purchasing</a></p>",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_DWwaij",
+        "text_Pdt7xm"
+      ],
+      "custom_css": [
+        "h2 {font-size: 1em; font-family: var(--font-base); font-style: var(--font-base-style);}",
+        "p {font-size: 20px; word-spacing: 20px; line-height: 40px;}",
+        "a {word-spacing: 0px; text-decoration: none;}",
+        "@media only screen and (max-width: 500px) {p {font-size: 20px; word-spacing: 20px; line-height: 50px; padding: 0px 10px; }}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "pagefly_section_BJrRHt": {
+      "type": "pagefly-section",
+      "disabled": true,
+      "name": "PageFly Section",
+      "settings": {
+        "section_id": "pf-103e3b4a"
+      }
+    },
+    "image_banner_p33YCm": {
+      "type": "image-banner",
+      "custom_css": [
+        ".hero {height: 10px;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "heading": "",
+        "full-width-enabled": true,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 200,
+        "mobile_fixed_height": 460,
+        "desktop_image": "shopify://shop_images/Divider_A_edit.jpg",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_vertical_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "color-heading": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "text-container-color": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "pagefly_section_8dK3aQ": {
+      "type": "pagefly-section",
+      "disabled": true,
+      "name": "PageFly Section",
+      "settings": {
+        "section_id": "pf-bc77179a"
+      }
+    },
+    "rich_text_4NN8Ax": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_fAjCVn": {
+          "type": "heading",
+          "settings": {
+            "heading": "Products",
+            "disable_on_mobile": false,
+            "size_heading": 120,
+            "size_heading_mobile": 150
+          }
+        }
+      },
+      "block_order": [
+        "heading_fAjCVn"
+      ],
+      "custom_css": [
+        "{scroll-margin-top: 100px;}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "collapsible_menu_XxbTEt": {
+      "type": "collapsible_menu",
+      "blocks": {
+        "collapsible_tab_KcJe9j": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Does your pharmaceutical-grade purified water contain fluoride?",
+            "content": "<p>No, it does not. <br/><br/>The purification of our water is performed by reverse osmosis, and the systems include several tanks intended to remove any trace of critical impurities such as calcium, magnesium, metal cations, and minerals in water. The system is also equipped with back-washable carbon tanks, known as being effective at removing chlorine, sediment, volatile organic compounds (VOCs), taste, and odor from the water. The reverse osmosis water purification technology uses a semipermeable membrane to remove many types of larger molecules, as well as ions. <br/><br/>The water quality is routinely tested to support our claim that the water is  pharmaceutical-grade and purified, meeting United States Pharmacopeia (USP) standards that require stringent testing and evaluations. Fluoride, being a known concern when present in water, is also tested with continued evidence of absence.<br/><br/>The ultimate purity of the water in our products contributes to safety and efficacy, as claimed on our labels.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_exkzyi": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is the silver in your products the same as silver in my jewelry?",
+            "content": "<p>No. The purity of silver used in the making of our silver hydrosol products is far from being comparable with the silver found in your jewelry box. It is refined to a 99.999% degree of purity, defined as ultrapure per the International Union of Pure and Applied Chemistry, and the silver is tested in accordance with approved International Organization for Standardization (ISO) standards to fully support this degree of purity.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_ADPjXU": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is there a risk to overdose on your silver hydrosols?",
+            "content": "<p>No. Sovereign Naturals products have been formulated so as not to exceed the threshold of toxicity concern established by the Environmental Protection Agency for the oral ingestion of silver-based products.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_w3dFKc": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Can I use Sovereign Silver® BIO-ACTIVE SILVER HYDROSOL™   after the three-year expiration date?",
+            "content": "<p>All Sovereign Silver® products carry a three-year expiration date, supported by evidence from stability studies. This means that even at the three-year mark, a silver content analysis would still show a reading of at least 10 ppm (label claim). Over time, the concentration may decrease gradually as the silver adheres to (or adsorbs onto) the inside of the glass bottle or the surfaces of the closure system. It is always best to consume the product by (or before) the expiration date.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_dDidbt": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Why does Sovereign Silver® BIO-ACTIVE SILVER HYDROSOL™  sometimes taste differently than others?",
+            "content": "<p>Our silver product tastes like water, although sometimes people report detecting a faint metallic taste. This faint metallic taste might feel stronger, usually due to the pH of the mouth when the product was ingested. For example, if you recently drank coffee, which is highly acidic, you may be more apt to detect the faint metallic taste. If Sovereign Silver® ever tastes stronger (bitter/sour/pungent) than “water with faint metallic taste,” the primary reason would probably be due to metabolic changes, such as acidic saliva, most likely due to changes in diet or from dietary choices, both of which could result in a change in the pH of your saliva. Secondary issues could be leaching of metals from dental amalgams. However, leaching usually only occurs when the saliva is acidic, thus pointing back to a dietary change. You can easily find lists of alkaline foods on the internet. Organoleptic (taste and odor) tests are part of our batch release parameters. Our product is manufactured the same exact way with the same exact components, each and every time, and we have never released a “bad” batch.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_6Ag7Ca": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is it safe to use my product if it arrived partially frozen and the bottle is not broken?",
+            "content": "<p>We have no evidence that the quality, efficacy or the safety of the product may be affected by freezing and thawing. As long as the bottle isn't broken, you can let it thaw at room temperature and then use.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_tcBNHL": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Where does your silver come from?",
+            "content": "<p>Our metallurgists, meaning mineral experts specializing in the extraction of metals from their ores, obtain the silver from different mineral ores in the United States. It is then purified/refined to the highest level of purity. This purified silver is then sent to third-party accredited laboratories for testing in accordance with ISO 15338 standards, to confirm the 99.999% purity grade. Only then our quality department releases it for use in production of our fine products.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_b9CnbK": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is Sovereign Silver® safe* for pregnant or nursing women?",
+            "content": "<p>Although silver is a known component of the human and animal diet, Food and Drug Administration regulations limit the labeling of dietary supplements. Please consult with your health care provider to find out if silver hydrosol is appropriate for your needs during pregnancy or for the needs of your baby. Silver is a naturally occurring trace element found in all mammalian milk, edible mushrooms, whole grains, spring water, saltwater, and even tap water, among others.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_cHDmwW": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Will Sovereign Silver® give me argyria (a condition that turns the skin blue), and do other silver products pose risks that Sovereign Silver does not?",
+            "content": "<p>Argyria is a condition caused by the ingestion or inhalation of elemental silver, ionic silver, low-quality colloidal silver, silver compounds, or the inhalation of silver dust. The most dramatic symptom of argyria is the skin becoming blue or bluish-gray colored. <br/><br/>Argyria may be found as generalized argyria or local argyria. Argyrosis is the corresponding condition related to the eye. The condition is believed to be permanent, but laser therapy has been used to treat localized forms with satisfactory cosmetic results. <br/><br/>It is true that silver in huge excess beyond 10,000,000 micrograms over 70 years, per the Environmental Protection Agency*, can, in some cases, lead to argyria, a benign cosmetic skin discoloration. Impurities in other colloidal silvers may also increase the risk. However, pure silver hydrosol — which is free of proteins, salts, and other compounds — poses no health hazard when used as directed.*<br/><br/>High parts per million (ppm) concentrations, particularly those that exceed the EPA oral daily reference dose (RfD) for silver, are not necessary and should be avoided.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_e64CTy": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What are the carbopol and sodium hydroxide used for in your Sovereign Silver® First Aid Relief Gel and why do you use them?",
+            "content": "<p>The carbopol used is approved for use in food as an ingestible. It is also used in medicinal syrups for infants. It is present as a fraction of a percentage of the total formula content, used only for engaging the liquid into a gel consistency for appropriate and prolonged topical application. The sodium hydroxide is a common ingredient used to adjust the product pH close to skin pH. The small amounts of sodium hydroxide added react completely to form a neutral pH environment that is safe for skin.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_CtiwDX": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What is the product shelf life for Sovereign Copper® Daily Wellness Twist Top?",
+            "content": "<p>When first launching the product, a two-year shelf life was established. We have since then extended the shelf life to three years based on results from stability studies showing the product remains perfectly stable for three years.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_XpBmfT": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How is copper different from other heavy metals?",
+            "content": "<p>Many of the heavy metals, such as zinc, chromium, copper, iron, and manganese, are all essential to body function. Copper is an essential trace mineral necessary for survival that is found in all body tissues and necessary for red blood cell production, maintaining the nervous system, and immune function. Copper has a recommended dietary intake (RDI) of at least 900 mcg/day (adult dosage) for the maintenance of good health and supports healthy hair, skin and nails, bones and joints, cardiovascular health, and energy and metabolism. For more information, visit the Copper Fact Sheet from the National Institute of Health found here: https://ods.od.nih.gov/factsheets/Copper-Health Professional/#h2. Sovereign Naturals markets its copper hydrosol product as a dietary supplement and, therefore, it is to be used only for children aged 4 years and above.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_F3xK44": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What are the ingredients in Sovereign Copper® Daily Wellness Twist Top?",
+            "content": "<p>Just three ingredients: 99.999% pure copper, pharmaceutical-grade water, and a hint of pure silver.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_3wWGNq": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What makes Sovereign Copper® Daily Wellness Twist Top different than other copper supplements?",
+            "content": "<p>Sovereign Copper® BIO-ACTIVE COPPER HYDROSOL® is a proprietary blend of positively charged (bio-active) copper I & II. There are parts of the body that preferentially utilize each of the forms of copper to support various vital functions. The Sovereign Copper® dual-action copper I & II proprietary blend facilitates effective enzymatic activity necessary to support vital body functions. Sovereign Copper is more bioavailable to the body, eliminating the extra work that must be done to convert it from one state to the other.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_AUCxTx": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How does Sovereign Copper® Daily Wellness Twist Top support wellness?",
+            "content": "<p>Copper is a critical compound of enzyme activity in the body. As a result, many functions depend on it to:<br/><br/>Support strong and flexible arteries, cartilage, and connective tissue<br/>Build collagen for skin elasticity<br/>Absorb iron and aid in red blood cell production<br/>Act as an antioxidant to fight free radical damage<br/>Furthermore, copper is recognized by Canada as a trace mineral necessary for the maintenance of health<br/>*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_w3yJWz": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Can I dilute Sovereign Copper® Daily Wellness Twist Top? Can I mix it with saline or juices?",
+            "content": "<p>Dilution is not recommended, since the product contains a safe*, low concentration of copper. We strongly recommend against mixing it with saline or other potential binding agents. Note that dietary supplements are intended only for children age 4 and above.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_qNnKxF": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What is the source of your copper I ingredient?",
+            "content": "<p>The source is elemental copper of a purity level of ≥99.999% (ultrapure). Copper species are generated from the unique and proprietary manufacturing process using pharmaceutical-grade water meeting USP standards.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_UDQV7K": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Can I take Sovereign Copper® and Sovereign Silver® together?",
+            "content": "<p>Sovereign Copper® has been specifically formulated so that, even if taken together with Sovereign Silver®, the dosage remains below the margin of safety defined by the Environmental Protection Agency.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_piJe9V": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is Sovereign Copper® safe* for pregnant or nursing women?",
+            "content": "<p>Although copper is an essential mineral for human and animal diets, Food and Drug Administration regulations limit the labeling of dietary supplements. Please consult with your health care provider to find out if copper hydrosol is appropriate for your needs during pregnancy or for the needs of your baby. Copper is naturally found as a trace element in foods such as organ meats, oysters, shellfish, whole grains, leafy greens, nuts, and dark chocolate.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_Dj3wND": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What is the difference between the Sovereign Silver® Immune Support Fine Mist Spray and Sovereign Silver® Sore Throat Relief Spray?",
+            "content": "<p>The Immune Support Fine Mist Spray is a dietary supplement. The product contains only two ingredients: ultrafine silver nanoparticles and pharmaceutical-grade purified water<br/><br/>The Sore Throat Relief Spray is a homeopathic formulation classified as a drug by the Food and Drug Administration. It is marketed as a multipurpose throat spray and will help in several applications as labeled (red, dry, sore throat and minor inflammation due to coughs, colds, and voice overuse).<br/><br/>The formulation includes argentum nitricum, water, glycerin, sodium citrate, citric acid, and silver. Glycerin, sodium citrate, and citric acid are from natural origins, non-GMO, dosher, halal, and vegan.<br/></p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_PjCBYd": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What are the benefits of Sovereign Silver® Sore Throat Relief Spray?",
+            "content": "<p>This product helps relieve sore throat, redness, irritation, and minor inflammation of the throat due to coughs, colds, and voice overuse.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_HAii6F": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "The Sovereign Silver® Sore Throat Relief Spray brand is purple —  does it have a flavor?",
+            "content": "<p>No, Sovereign Silver® Sore Throat  Relief Spray is flavorless.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_xkWXe7": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How should Sovereign Silver® Sore Throat Relief Spray be stored?",
+            "content": "<p>Store at 68-77 F (20-25 C). For best shelf life, avoid strong sources of electromagnetic energy and direct sunlight.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_iJ8grD": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Does Sovereign Silver® Sore Throat Relief Spray numb the throat?",
+            "content": "<p>No, Sovereign Silver® Sore Throat Relief Spray does not contain benzocaine or other drugs known for their numbing effects. Hence, it relieves pain without numbing.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_6U8PWG": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Can I use Sovereign Silver® Sore Throat Relief Spray alongside other medications?",
+            "content": "<p>There is no known interaction between argentum nitricum and other drugs. However, it's always recommended to consult your health care provider before combining any remedies, including homeopathic drugs, with other prescription or over-the-counter medications.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_8wFPjH": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is the glycerin in the Sovereign Silver® Sore Throat Relief Spray formula plant-based?",
+            "content": "<p>Yes, and definitely. We always strive to release products of the finest purity and quality.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_TRbmBp": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is Sovereign Silver® Sore Throat Relief Spray for daily use?",
+            "content": "<p>Sovereign Silver® Sore Throat Relief Spray can be used while sore throat symptoms persist for up to 7 consecutive days. Adults and children 13 and older: Apply 10 sprays directly to the throat, then swallow. Wait for 5 minutes and repeat the process. If symptoms persist, wait 10 minutes after the second dose and reapply as needed until bedtime. Children 12 and under: Consult a physician.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_ajEwfa": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Are there any side effects of Sovereign Silver® Sore Throat Relief Spray?",
+            "content": "<p>Homeopathic remedies are generally well-tolerated with no known side effects. However, if you experience any unusual reactions or worsening symptoms, discontinue use and consult a health care professional.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_KkBN7q": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What are the active ingredients in the Sovereign Silver® Sore Throat Relief Spray?",
+            "content": "<p>Sovereign Silver®  Sore Throat Relief Spray contains argentum nitricum 10X HPUS (diluted 10 times at a 1:10 ratio at each dilution step, a dilution level recognized by the Homeopathic Pharmacopoeia of the United States (HPUS)), which is used in homeopathy for a myriad of issues associated with soreness of the throat.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_zhLNwQ": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Does Sovereign Silver® Sore Throat Relief Spray contain benzocaine?",
+            "content": "<p>No, Sovereign Silver® Sore Throat Relief Spray is free from this drug ingredient.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_KLEVd9": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What is a nasal wash, and how does it work?",
+            "content": "<p>A nasal wash is a safe and gentle method used to cleanse the nasal passages. It involves rinsing the nose with a solution to help clear out dust, allergens, mucus, and other debris. The process helps maintain healthy nasal hygiene and supports easier breathing.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_YNiCjM": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is Sovereign Silver® Sinus Relief Spray safe* to use every day?",
+            "content": "<p>Yes, our nasal wash is formulated to be safe for daily use. It’s designed to provide gentle cleansing without irritating the nasal passages. However, if you have any concerns or preexisting conditions, it’s always a good idea to consult with a health care professional before starting regular use.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_bBjkJk": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Can I use Sovereign Silver® Sinus Relief Spray if I have a cold or sinus infection?",
+            "content": "<p>Yes, a nasal wash can be beneficial when you're dealing with issues from a cold or sinus infection. It helps to clear mucus and allergens from the nasal passages, providing relief. However, if you have a sinus infection or any medical condition, it’s best to consult your doctor for advice before using the nasal wash.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_qtgRx7": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is Sovereign Silver® Sinus Relief Spray suitable for people with sensitive skin?",
+            "content": "<p>Yes, our nasal wash is designed to be gentle and suitable for people with sensitive skin. The formulation has been developed to reduce the risk of irritation. However, if you have extremely sensitive skin or any skin conditions inside your nasal passages, consult with a health care provider before using the product.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_wDPat3": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Does Sovereign Silver® Sinus Relief Spray have any preservatives or chemicals?",
+            "content": "<p>Our nasal wash is formulated to be as gentle and natural as possible and does not contain any harsh chemicals.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_G4jkWK": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How should I store Sovereign Silver® Sinus Relief Spray?",
+            "content": "<p>Store your nasal wash product in a cool, dry place, away from direct sunlight. It is highly recommended that this product be used by one person. If several household members need to use the product, we recommend that each person uses their own bottle to prevent any risk of cross contamination.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_Bj4nrn": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Can I use Sovereign Silver® Sinus Relief Spray if I’m pregnant or breastfeeding?",
+            "content": "<p>Our nasal wash is generally considered safe for use during pregnancy and breastfeeding. However, as with any product, it’s always a good idea to check with your health care provider before starting any new health routine while pregnant or breastfeeding.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_MJ7UUM": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Will using Sovereign Silver® Sinus Relief Spray help with snoring or sleep apnea?",
+            "content": "<p>Using Sovereign Silver® Sinus Relief Spray can help reduce nasal discomfort, which may help improve breathing during sleep and potentially reduce snoring. However, if you’re dealing with chronic snoring or sleep apnea, we recommend consulting with a health care provider for a more tailored solution.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_ek6qbT": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How do I know if the solution is the right temperature for my nasal wash?",
+            "content": "<p>The solution should be at standard room or body temperature (around 98 F or 37 C). It should feel comfortable when applied to the skin. Avoid using a solution that is too hot or too cold, as this can cause discomfort. If needed, you could test the solution on the inside of your wrist to ensure it’s the right temperature before using.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_acrRTx": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Can I travel with Sovereign Silver® Sinus Relief Spray?",
+            "content": "<p>Yes, you can travel with your Sovereign Silver® Sinus Relief Spray, which is why it is offered in a 1-ounce and 2-ounce bottles! If you're flying, make sure to comply with airport security regulations regarding liquids. You may need to pack your solution in travel-sized containers (3.4 oz or less) and store them in a quart-sized plastic bag.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_4n3qUM": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How often should I use Sovereign Silver® Sinus Relief Spray?",
+            "content": "<p>For most people, using Sovereign Silver® Sinus Relief Spray once or twice a day is effective for maintaining clean and healthy nasal passages. However, if you’re experiencing seasonal allergies, you may use it more frequently. Always follow the instructions on the packaging or consult your health care provider for personalized guidance.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_fdAMRh": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Can I use Sovereign Silver® Sinus Relief Spray if I have allergies?",
+            "content": "<p>Yes, Sovereign Silver® Sinus Relief Spray  is especially helpful for people with allergies. It can help clear pollen, dust, pet dander, and other allergens from your nasal passages, helping to provide relief from congestion and irritation. Regular use can help reduce your overall allergic reactions and make it easier to breathe.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_7pyn9W": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is Sovereign Silver® Sinus Relief Spray effective for dry nasal passages?",
+            "content": "<p>Yes, Sovereign Silver® Sinus Relief Spray  can be helpful for moisturizing dry nasal passages, especially in dry climates, during the winter months, or if you’re exposed to air conditioning or heating for long periods. The solution helps hydrate the mucus membranes, easing discomfort caused by dryness.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_HbAeN3": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Are there any side effects of using a nasal wash?",
+            "content": "<p>Nasal washes are generally safe and well tolerated. However, some users may experience slight irritation or discomfort if the technique is not followed properly. If you experience any persistent discomfort or adverse effects, stop using the product and consult a health care provider.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_UMJyX4": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Can I use a nasal wash if I have a deviated septum?",
+            "content": "<p>Yes, people with a deviated septum can still use a nasal wash. It may even help relieve nasal discomfort and improve airflow. If you have any concerns about your specific condition or experience discomfort, it’s always a good idea to speak with your health care provider.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_gfymab": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Can I use Sovereign Silver® Sinus Relief Spray with other medications?",
+            "content": "<p>Yes, you can typically use Sovereign Silver® Sinus Relief Spray alongside most other medications, including allergy treatments and nasal sprays. However, if you're using prescription nasal sprays, decongestants, or any other nasal treatments, we suggest you check with your health care provider to ensure there are no interactions or contraindications.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_94UtGX": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Can I use Sovereign Silver® Sinus Relief Spray before or after exercising?",
+            "content": "<p>Yes, using Sovereign Silver® Sinus Relief Spray before or after exercising can help clear out any allergens, pollutants, or dust that may have entered your nasal passages during your workout. It can also help with breathing, especially if you’ve been exposed to environmental irritants during outdoor exercise.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_4mVJ9e": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What should I do if I accidentally swallow the solution?",
+            "content": "<p>Swallowing a small amount of solution is typically not harmful, as it is nontoxic. If you accidentally swallow some of the solution, drink some water to help rinse it out of your system. If you swallow a large amount or feel unwell afterward, contact your health care provider.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_zWtzCC": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Can I use Sovereign Silver® Skin Care Relief Gel as my day cream?",
+            "content": "<p>Sovereign Silver® Skin Care Relief Gel  is not to be used as such. We recommend the product to be used alone to avoid any interference with other ingredients.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_tab_KcJe9j",
+        "collapsible_tab_exkzyi",
+        "collapsible_tab_ADPjXU",
+        "collapsible_tab_w3dFKc",
+        "collapsible_tab_dDidbt",
+        "collapsible_tab_6Ag7Ca",
+        "collapsible_tab_tcBNHL",
+        "collapsible_tab_b9CnbK",
+        "collapsible_tab_cHDmwW",
+        "collapsible_tab_e64CTy",
+        "collapsible_tab_CtiwDX",
+        "collapsible_tab_XpBmfT",
+        "collapsible_tab_F3xK44",
+        "collapsible_tab_3wWGNq",
+        "collapsible_tab_AUCxTx",
+        "collapsible_tab_w3yJWz",
+        "collapsible_tab_qNnKxF",
+        "collapsible_tab_UDQV7K",
+        "collapsible_tab_piJe9V",
+        "collapsible_tab_Dj3wND",
+        "collapsible_tab_PjCBYd",
+        "collapsible_tab_HAii6F",
+        "collapsible_tab_xkWXe7",
+        "collapsible_tab_iJ8grD",
+        "collapsible_tab_6U8PWG",
+        "collapsible_tab_8wFPjH",
+        "collapsible_tab_TRbmBp",
+        "collapsible_tab_ajEwfa",
+        "collapsible_tab_KkBN7q",
+        "collapsible_tab_zhLNwQ",
+        "collapsible_tab_KLEVd9",
+        "collapsible_tab_YNiCjM",
+        "collapsible_tab_bBjkJk",
+        "collapsible_tab_qtgRx7",
+        "collapsible_tab_wDPat3",
+        "collapsible_tab_G4jkWK",
+        "collapsible_tab_Bj4nrn",
+        "collapsible_tab_MJ7UUM",
+        "collapsible_tab_ek6qbT",
+        "collapsible_tab_acrRTx",
+        "collapsible_tab_4n3qUM",
+        "collapsible_tab_fdAMRh",
+        "collapsible_tab_7pyn9W",
+        "collapsible_tab_HbAeN3",
+        "collapsible_tab_UMJyX4",
+        "collapsible_tab_gfymab",
+        "collapsible_tab_94UtGX",
+        "collapsible_tab_4mVJ9e",
+        "collapsible_tab_zWtzCC"
+      ],
+      "custom_css": [
+        ".wt-collapse__trigger__title {font-size: 22px; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: bold;}",
+        "@media only screen and (max-width: 500px) {.wt-collapse__trigger__title {font-size: 18px; }}"
+      ],
+      "name": "t:sections.collapsible_menu.presets.name",
+      "settings": {
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#fbfbfb",
+        "compact-size-enabled": true,
+        "margin-top": 20,
+        "margin-bottom": 0
+      }
+    },
+    "collapsible_menu_EgA7dK": {
+      "type": "collapsible_menu",
+      "blocks": {
+        "collapsible_tab_zMbfDD": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Does Sovereign Silver® Skin Care Relief Gel offer UV protection?",
+            "content": "<p>No. Further, exposure to sun is not recommended while using Sovereign Silver® Skin Care Relief Gel on your face.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_Y7MYdb": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is the tube material used in filling your homeopathic gels bisphenol A-free?",
+            "content": "<p>Yes! The tubes used for our homeopathic gels are bisphenol A-free. They’ve been tested by SGS, a leading global testing company, and meet Food and Drug Administration safety standards for materials that come into contact with food. This means they do not contain BPA and are safe for topical use.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_t9h6iU": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is Sovereign Silver® Skin Care Relief Gel safe* for daily use?",
+            "content": "<p>Yes, we made sure to develop a formulation safe for daily use. It is however recommended not to use other skin care products while using this one to ensure your skin fully benefits from the product.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_RpRWLA": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is Sovereign Silver® Skin Care Relief Gel  and non-GMO?",
+            "content": "<p>All ingredients in Sovereign Silver® Skin Care Relief Gel  are considered kosher and non-GMO. The product, however, is not certified kosher.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_QXJxVD": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is Sovereign Silver® Skin Care Relief Gel safe* for mature skin?",
+            "content": "<p>Yes, the formulation has been specially developed for all skin types.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_3Dj96Q": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Does the Sovereign Silver® First Aid Relief Gel contain triethanolamine (TEA)?",
+            "content": "<p>No, our products do not contain triethanolamine (TEA). TEA is a key example of ethanolamines — a chemical group comprised of amino acids (the building blocks of proteins) and alcohols. They are used in a wide range of applications, including cosmetics and personal care products. TEA is used as fragrance, pH adjuster, and emulsifying agent, and it has been linked to studies that show it may cause cancer.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_xQX3AL": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Do I need to take Sovereign Silver® BIO-ACTIVE SILVER HYDROSOL™ on an empty stomach, or stop taking it after a certain amount of time?",
+            "content": "<p>If you are following the standard labeling instructions, having an empty stomach is not necessary; we do, however, recommend taking the product 5-15 minutes away from food and drinks. Consult with your health care practitioner for any other dosages. Sovereign Silver® BIO-ACTIVE SILVER HYDROSOL™ is safe* to take up to 7 times per day for 70 years, or a total of 178,840 teaspoons in a 70 year period for one adult. There is no need to take breaks, and, in fact, we recommend a teaspoon per day for daily immune support.*</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_kPiGdj": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Can I dilute Sovereign Silver® by mixing it with saline or juices?",
+            "content": "<p>Dilution is never recommended because  the product contains a safe*, low concentration of silver. We strongly recommend against mixing it with saline or other potential binding agents. Note that dietary supplements are intended only for children age 4 and above.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_NDCq9B": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Will extreme heat damage Sovereign Silver® products?",
+            "content": "<p>The product will not be damaged if exposed to high temperatures (under 125 degrees Fahrenheit) for short periods. It is not advised to store the product in a car during the summer, where temperatures can exceed  125 degrees for prolonged periods.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_TPKQ3g": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Does Sovereign Silver® need to be refrigerated or require special storage?",
+            "content": "<p>No, refrigeration is not required or recommended for any of our products as they are formulated to be shelf-stable at room temperature. We only recommend keeping the product away from sources of electromagnetic energy (microwaves, electrical outlets) and direct sunlight. Product should not be stored in a freezer.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_tab_zMbfDD",
+        "collapsible_tab_Y7MYdb",
+        "collapsible_tab_t9h6iU",
+        "collapsible_tab_RpRWLA",
+        "collapsible_tab_QXJxVD",
+        "collapsible_tab_3Dj96Q",
+        "collapsible_tab_xQX3AL",
+        "collapsible_tab_kPiGdj",
+        "collapsible_tab_NDCq9B",
+        "collapsible_tab_TPKQ3g"
+      ],
+      "custom_css": [
+        ".wt-collapse__trigger__title {font-size: 22px; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: bold;}",
+        "@media only screen and (max-width: 500px) {.wt-collapse__trigger__title {font-size: 18px; }}"
+      ],
+      "name": "t:sections.collapsible_menu.presets.name",
+      "settings": {
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#fbfbfb",
+        "compact-size-enabled": true,
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "rich_text_LT7qfV": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_iW8KNm": {
+          "type": "heading",
+          "settings": {
+            "heading": "BIO-ACTIVE COPPER HYDROSOL™",
+            "disable_on_mobile": false,
+            "size_heading": 120,
+            "size_heading_mobile": 100
+          }
+        }
+      },
+      "block_order": [
+        "heading_iW8KNm"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "rich_text_rirTex": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_iLBYFC": {
+          "type": "heading",
+          "settings": {
+            "heading": "Orders and Shipping",
+            "disable_on_mobile": false,
+            "size_heading": 120,
+            "size_heading_mobile": 150
+          }
+        }
+      },
+      "block_order": [
+        "heading_iLBYFC"
+      ],
+      "custom_css": [
+        "{scroll-margin-top: 100px;}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "collapsible_menu_jzwT9Q": {
+      "type": "collapsible_menu",
+      "blocks": {
+        "collapsible_tab_7eyiTy": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How long will my order take to ship?",
+            "content": "<p>Orders are processed within 2 business days. Length of time in transit depends upon shipping provider and selected shipping method.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_b7ANqM": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Do you offer free shipping?",
+            "content": "<p>Yes! All orders over 49 U.S. dollars receive free shipping within the continental United States.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_czB9qW": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Do you ship internationally?",
+            "content": "<p>While we do not ship outside the continental United States, our friends at iHerb.com proudly ship Sovereign Silver® to over 130 countries worldwide. Please visit their site, select your country, search for Sovereign Silver, and choose the shipping method that works best for you.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_g46rCY": {
+          "type": "collapsible_tab",
+          "disabled": true,
+          "settings": {
+            "heading": "Do you ship internationally?",
+            "content": "<p>While we do not ship outside the Continental United States, our friends at iHerb.com proudly ship Sovereign Silver to over 130 countries worldwide. Please visit their site, select your country, search for Sovereign Silver and choose the shipping method that works best for you.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_tab_7eyiTy",
+        "collapsible_tab_b7ANqM",
+        "collapsible_tab_czB9qW",
+        "collapsible_tab_g46rCY"
+      ],
+      "custom_css": [
+        ".wt-collapse__trigger__title {font-size: 22px; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: bold;}",
+        "@media only screen and (max-width: 500px) {.wt-collapse__trigger__title {font-size: 18px; }}"
+      ],
+      "name": "t:sections.collapsible_menu.presets.name",
+      "settings": {
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#fbfbfb",
+        "compact-size-enabled": true,
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "rich_text_Fqzp3Q": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_jYrF8y": {
+          "type": "heading",
+          "settings": {
+            "heading": "Regulations",
+            "disable_on_mobile": false,
+            "size_heading": 120,
+            "size_heading_mobile": 150
+          }
+        }
+      },
+      "block_order": [
+        "heading_jYrF8y"
+      ],
+      "custom_css": [
+        "{scroll-margin-top: 100px;}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "collapsible_menu_k9CeD7": {
+      "type": "collapsible_menu",
+      "blocks": {
+        "collapsible_tab_e7Vi8r": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is it true that the Food and Drug Administration has not approved colloidal silver?",
+            "content": "<p>In the U.S., dietary supplements are not required to be approved by the FDA in order to be legally marketed. They must however fully comply with the terms of the Dietary Supplement Health and Educational Act of 1994 (DSHEA,  https://ods.od.nih.gov/About/DSHEA_Wording.aspx ). DSHEA gave FDA the responsibility to enforce all of the relevant good manufacturing practices for the homeopathic industry, as well as labeling to ensure none of the labels claims are misleading. This industry is also heavily enforced by the Federal Trade Commission. </p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_7L3YQY": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Why should retailers and consumers care about product testing at multiple levels?",
+            "content": "<p>Quality is assumed by consumers. They see a product on the shelf and assume it’s a quality product or it wouldn’t be there. But if you don’t start with quality raw materials, you won’t finish with a quality product. Supplement companies must verify raw materials for strength, purity, potency, composition, and contaminants. Then, it comes down to good manufacturing practice standards that result in consistency and quality in production processes, which result in the same outcome every single time. Some finished product testing needs to be done as verification because the company is responsible for meeting label claims, but they don’t necessarily have to test every single ingredient on the label. If raw material testing is correct and their batching and blending are correct and their production processes are correct, there should be a high degree of confidence that the product will meet label claims, meaning a higher probability of responding positively.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_bMMtL6": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is it true that dietary supplement products including yours are not regulated by the Food and Drug Administration?",
+            "content": "<p>Not at all! Those making these statements such as, “Colloidal silver manufacturing is like the Wild West, with few rules and oversight, so you really don’t know what you’re buying,” are misinformed on the several sets of regulations established by the Food and Drug Administration for the manufacture of dietary supplements. These are governed by FDA regulations 21 CFR 111 and 21 CFR 117, which are published in the Federal Register and can be found here: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfcfr/cfrsearch.cfm?cfrpart=111 and https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfcfr/CFRSearch.cfm?CFRPart=117, among other drug standards also applicable to the manufacture of dietary supplements. As one can see, these stringent standards trigger a high level of oversight by the FDA. Sovereign Naturals fully complies with all of the above and beyond. The company is certified by NSF International, https://www.nsf.org/testing. NSF certification services assure suppliers, retailers, regulators, and consumers that an independent organization has reviewed a product or system to comply with specific standards for safety, quality, sustainability, or performance.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_zHYF4E": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Have your products been evaluated for safety by any government agency?",
+            "content": "<p>Yes. Sovereign Naturals' silver hydrosol products have been evaluated for their safety by the Canadian government's risk assessment division of Health Canada's Natural and Non-prescription Health Products Directorate (equivalent to the U.S. Food and Drug Administration) and approved for distribution in May 2012. NIC pioneered the registration of colloidal silver products in Canada. This was achieved pursuant to over five years of product evaluations and positive outcomes from human case studies.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_XxV4xH": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is it true that the Food and Drug Administration ruled against colloidal silver products in 1999?",
+            "content": "<p>Concerning the FDA’s 1999 ruling on colloidal silver products, it clearly states (underlines added): “This final rule addresses products marketed as OTC drugs.” The final ruling also states, “A product that is not intended for OTC ‘‘drug’’ use in accord with section 201(g)(1)i of the act would not be subject to this final rule.” <br/><br/>The ruling also states that “[a] product containing silver could, under certain circumstances, be marketed as a dietary supplement if it meets the definition in section 201(ff)ii of the act and other applicable requirements. Among other things, such a product’s label must state that the product is a dietary supplement and meet other labeling requirements of the act.” (See, e.g., Section 403(q), (r), and (s) of the act (21 U.S.C. 343(q), (r), and (s)).) It must also meet the safety requirements of the act. (See, e.g., 21 U.S.C. 342(a), (f), and (g).)”.<br/><br/>Sovereign Naturals' mineral dietary supplement products fully meet all of the FDA’s requirements, and does not make any statements that these products may treat, cure, prevent, or mitigate any diseases. </p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_EhyNG9": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How do you substantiate that Sovereign Silver® Skin Care Relief Gel is  safe for sensitive skin?",
+            "content": "<p>Sovereign Silver® Skin Care Relief Gel  was subjected to several analyses, including what is called the human repeated insult patch test, or HRIPT. This assay is the personal care industry’s standard safety test for cosmetics. It is also utilized in testing over-the-counter drugs and medical devices for topical applications. HRIPT is a patch test conducted over six weeks during which time human subjects have patches containing test products applied to their back to identify irritation or allergic response. At specified intervals during the course of the study, expert clinical graders closely examine the patch application sites for any reactivity.<br/><br/>Findings from the study, and conclusions from a dermatologist, demonstrated unequivocally that our gel doesn’t produce any type of dermal irritation or sensitization (contact allergy).</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_zmqFTH": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Was Sovereign Silver® Skin Care Relief Gel  animal tested?",
+            "content": "<p>At Sovereign Naturals, we are committed to cruelty-free practices and do not test our natural healing gel on animals. Instead, we conduct human clinical trials using the human repeated insult patch test, or HRIPT model, to ensure safety. Our trials confirm that our products are free from causing skin irritation and sensitization, reflecting our dedication to both ethical standards and your well-being</p>",
+            "page": "",
+            "icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_tab_e7Vi8r",
+        "collapsible_tab_7L3YQY",
+        "collapsible_tab_bMMtL6",
+        "collapsible_tab_zHYF4E",
+        "collapsible_tab_XxV4xH",
+        "collapsible_tab_EhyNG9",
+        "collapsible_tab_zmqFTH"
+      ],
+      "custom_css": [
+        ".wt-collapse__trigger__title {font-size: 22px; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: bold;}",
+        "@media only screen and (max-width: 500px) {.wt-collapse__trigger__title {font-size: 18px; }}"
+      ],
+      "name": "t:sections.collapsible_menu.presets.name",
+      "settings": {
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#fbfbfb",
+        "compact-size-enabled": true,
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "rich_text_C7HQDb": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_MYUXqp": {
+          "type": "heading",
+          "settings": {
+            "heading": "Nutrition",
+            "disable_on_mobile": false,
+            "size_heading": 120,
+            "size_heading_mobile": 150
+          }
+        }
+      },
+      "block_order": [
+        "heading_MYUXqp"
+      ],
+      "custom_css": [
+        "{scroll-margin-top: 100px;}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "collapsible_menu_btDnhL": {
+      "type": "collapsible_menu",
+      "blocks": {
+        "collapsible_tab_JkaPMq": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Can you take too much copper?",
+            "content": "<p>Not really. In fact, and until recently, it was generally believed that most people consumed adequate quantities of copper. However, modern research has shown that this is not the case. In the United Kingdom and the United States, for example, many typical meals have been analyzed for their metals content. According to recent surveys, only 25% of the U.S. population consumes the amount of copper a day estimated to be adequate by the U.S. Food and Nutrition Board of the National Academies of Sciences, Engineering, and Medicine. Typical diets in the U.S. provide only about half of this amount, and some diets in mainly industrialized countries contain less than 40% of the recommended dietary allowance. In the United Kingdom, it is now recommended that the daily intake should range from 0.4 mg/day for 1-3-year-old children to 1.2 mg/day for adults. See the reference below for more related information.</p><p>Reference: <a href=\"https://www.copper.org/consumers/health/cu_health_uk.html \" title=\"https://www.copper.org/consumers/health/cu_health_uk.html \">https://www.copper.org/consumers/health/cu_health_uk.html</a></p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_7YP9gT": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What foods are a good source of copper?",
+            "content": "<p>Copper is naturally found as a trace element in foods such as organ meats, oysters, shellfish, whole grains, leafy greens, nuts, and dark chocolate. People on restrictive diets, such as gluten-free, dairy-free, or nut-free, may not get the typical trace quantities found in the diet. </p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_jcegf6": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What is the recommended dietary intake (RDI) for copper?",
+            "content": "<p>The Sovereign Copper® product is marketed as a dietary supplement having an RDI of 900 mcg. The form of copper in the product is approved by federal risk assessment agencies for the claims the product carry. The dosage information is safe* at 17% of the RDI per dose.<br/><br/>The National Institutes of Health notes copper RDI is as follows:<br/><br/>Adults: 900 mcg/day<br/>Pregnant*: 1,000 mcg/day<br/>Breastfeeding: 1,300 mcg/day<br/>Children ages 4+: 440 mcg/day (1 tablespoon = 150 mcg copper)<br/>*If you're pregnant or breastfeeding your baby, ask your practitioner what dose of Sovereign Copper is right for you at this time.<br/> <br/>*<a href=\"https://ods.od.nih.gov/factsheets/Copper-Consumer/?\" title=\"https://ods.od.nih.gov/factsheets/Copper-Consumer/?\">https://ods.od.nih.gov/factsheets/Copper-Consumer/?</a><br/><br/></p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_yhbxRd": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is Sovereign Silver® Sore Throat Relief Spray gluten-free or vegan?",
+            "content": "<p>Yes, Sovereign Silver® Sore Throat Relief Spray is gluten-free, allergen-free, vegan, and non-GMO. </p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_jRgQLV": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Why might the body need silver as a nutritional trace element?",
+            "content": "<p>Silver is naturally found as a trace element in foods such as wheat, mammalian breast milk, and mushrooms, as well as natural waters. People on “free from” diets — such as gluten-free, dairy-free, or nut-free — may not get the typical trace quantities found in the diet.  Furthermore, silver is recognized by Canada as a trace mineral necessary for the maintenance of health.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_tab_JkaPMq",
+        "collapsible_tab_7YP9gT",
+        "collapsible_tab_jcegf6",
+        "collapsible_tab_yhbxRd",
+        "collapsible_tab_jRgQLV"
+      ],
+      "custom_css": [
+        ".wt-collapse__trigger__title {font-size: 22px; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: bold;}",
+        "@media only screen and (max-width: 500px) {.wt-collapse__trigger__title {font-size: 18px; }}"
+      ],
+      "name": "t:sections.collapsible_menu.presets.name",
+      "settings": {
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#fbfbfb",
+        "compact-size-enabled": true,
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "rich_text_BXLCr7": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_WdGTMA": {
+          "type": "heading",
+          "settings": {
+            "heading": "Kids",
+            "disable_on_mobile": false,
+            "size_heading": 120,
+            "size_heading_mobile": 150
+          }
+        }
+      },
+      "block_order": [
+        "heading_WdGTMA"
+      ],
+      "custom_css": [
+        "{scroll-margin-top: 100px;}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "collapsible_menu_VPFt3B": {
+      "type": "collapsible_menu",
+      "blocks": {
+        "collapsible_tab_J8qTRW": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Can children use Sovereign Silver® Sinus Relief Nasal Spray?",
+            "content": "<p>Our nasal wash can be used by children with adult supervision, typically those over the age of 4. For younger children, we recommend consulting with your pediatrician before use. Always supervise children during the nasal wash process to ensure safety and proper technique.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_NERcqn": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Your label states dosing for children 4 years and older. What about younger children?",
+            "content": "<p>Under the Dietary Supplement Health and Education Act of 1994 (DSHEA), dietary supplements may only be marketed for children 4 years of age and older. See your health care practitioner for use with children under age 4.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_tab_J8qTRW",
+        "collapsible_tab_NERcqn"
+      ],
+      "custom_css": [
+        ".wt-collapse__trigger__title {font-size: 22px; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: bold;}",
+        "@media only screen and (max-width: 500px) {.wt-collapse__trigger__title {font-size: 18px; }}"
+      ],
+      "name": "t:sections.collapsible_menu.presets.name",
+      "settings": {
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#fbfbfb",
+        "compact-size-enabled": true,
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "rich_text_9FAMU8": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_8XkRTk": {
+          "type": "heading",
+          "settings": {
+            "heading": "Pets",
+            "disable_on_mobile": false,
+            "size_heading": 120,
+            "size_heading_mobile": 150
+          }
+        }
+      },
+      "block_order": [
+        "heading_8XkRTk"
+      ],
+      "custom_css": [
+        "{scroll-margin-top: 100px;}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "collapsible_menu_9EnMKc": {
+      "type": "collapsible_menu",
+      "blocks": {
+        "collapsible_tab_L6RFTc": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Are pet supplements regulated?",
+            "content": "<p>Many people believe this is an unregulated industry, which is absolutely not true. In some ways, pet supplements are more rigorously regulated than human dietary supplements. They’re regulated at the federal level by the Food and Drug Administration Center for Veterinary Medicine and also potentially at the state level by state agriculture departments  or another state regulatory agency tasked with overseeing these products. In addition, the National Animal Supplement Council (NASC) has been a model for successful self-regulation for 20 years and counting. The NASC has a thorough, robust, and comprehensive compliance program, including raw material verification, good manufacturing practice standards, claims and labeling requirements, adverse event reporting, and post-market surveillance. This oversight provides a responsible foundation that a lot of people don’t realize the animal industry participates in. Pet supplements are very much a regulated industry.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_Hq878a": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What is the value of a National Animal Supplement Council (NASC) independent audit?",
+            "content": "<p>The NASC audit is pet specific, as opposed to other independent audits. Their auditing standards are specific for the animal supplement industry. The NASC audit provides independent verification that we act responsibly by having quality systems in place that will result in consistency and repeatability. This is important for the retailers selling the products. The first question retailers should be asking is about quality. They want suppliers who will have the same product with the same consistency week to week, month to month, year to year because the systems they follow are in writing and process controls are in place, which NASC verifies.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_CxAeGt": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is your pet liquid silver hydrosol governed by the Dietary Supplement Health and Education Act of 1994 (DSHEA)?",
+            "content": "<p>No. This product falls under the National Animal Supplement Council (NASC) rules. The liquid silver hydrosol health supplement dosage form product intended for ingestion by pets is manufactured, packaged, warehoused, and distributed in full compliance with the good manufacturing practices and quality systems established by the NASC and modeled after 21 CFR 111 and 21 CFR 507 of the Federal Food, Drug and Cosmetic Act for feed supplements and dosage form animal health products.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_PXUpce": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Can you use Sovereign Silver® BIO-ACTIVE COPPER HYDROSOL™ for cats and dogs?",
+            "content": "<p>Yes. In fact, a certain amount of copper is required in dog food. According to the official 2015 Association of American Feed Control Officials (AAFCO) publication, dog food must contain no less than 7.3 mg of copper per each kilogram of dog food.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_tab_L6RFTc",
+        "collapsible_tab_Hq878a",
+        "collapsible_tab_CxAeGt",
+        "collapsible_tab_PXUpce"
+      ],
+      "custom_css": [
+        ".wt-collapse__trigger__title {font-size: 22px; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: bold;}",
+        "@media only screen and (max-width: 500px) {.wt-collapse__trigger__title {font-size: 18px; }}"
+      ],
+      "name": "t:sections.collapsible_menu.presets.name",
+      "settings": {
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#fbfbfb",
+        "compact-size-enabled": true,
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "rich_text_fCjc7y": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_URPNh9": {
+          "type": "heading",
+          "settings": {
+            "heading": "Purchasing",
+            "disable_on_mobile": false,
+            "size_heading": 120,
+            "size_heading_mobile": 150
+          }
+        }
+      },
+      "block_order": [
+        "heading_URPNh9"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "collapsible_menu_jFB7hC": {
+      "type": "collapsible_menu",
+      "blocks": {
+        "collapsible_tab_FR7VyQ": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Where can I purchase Sovereign Silver® products?",
+            "content": "<p>Sovereign Silver® products can be found at fine health food stores and select pharmacies all across the United States, and it can be purchased online here as well as many other online stores. See our store locator to find a retailer near you.</p>",
+            "page": "",
+            "icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_tab_FR7VyQ"
+      ],
+      "custom_css": [
+        ".wt-collapse__trigger__title {font-size: 22px; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: bold;}",
+        "@media only screen and (max-width: 500px) {.wt-collapse__trigger__title {font-size: 18px; }}"
+      ],
+      "name": "t:sections.collapsible_menu.presets.name",
+      "settings": {
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "compact-size-enabled": true,
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "button_Mi3EPJ": {
+      "type": "button",
+      "name": "t:sections.button.presets.name",
+      "settings": {
+        "button_select": "primary",
+        "button_horizontal_position": "center",
+        "button_label": "Back to Top",
+        "button_link": "#shopify-section-sections--26730715545972__page_header_logo_banner_EA93Y3",
+        "margin-top": 20,
+        "margin-bottom": 60,
+        "background_color": "rgba(0,0,0,0)"
+      }
+    },
+    "newsletter_4k46VU": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_3XQYQb": {
+          "type": "heading",
+          "settings": {
+            "heading": "Get 20% off your first order",
+            "heading_disable_on_mobile": false,
+            "size_heading": 200,
+            "size_heading_mobile": 180
+          }
+        },
+        "paragraph_YabgHm": {
+          "type": "paragraph",
+          "settings": {
+            "paragraph": "<p>Get early access to new products, exclusive offers, and smarter ways to RULE YOUR HEALTH.</p>",
+            "text_disable_on_mobile": false
+          }
+        },
+        "email_form_UVt3Yx": {
+          "type": "email_form",
+          "settings": {
+            "button_select": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_3XQYQb",
+        "paragraph_YabgHm",
+        "email_form_UVt3Yx"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color-body-text": "#151515",
+        "background_color": "#ffffff",
+        "margin-top": 100,
+        "margin-bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "b1762d2f-c545-46f9-ab66-b0f6dc390c56",
+    "rich_text_9bhi4q",
+    "pagefly_section_BJrRHt",
+    "image_banner_p33YCm",
+    "pagefly_section_8dK3aQ",
+    "rich_text_4NN8Ax",
+    "collapsible_menu_XxbTEt",
+    "collapsible_menu_EgA7dK",
+    "rich_text_LT7qfV",
+    "rich_text_rirTex",
+    "collapsible_menu_jzwT9Q",
+    "rich_text_Fqzp3Q",
+    "collapsible_menu_k9CeD7",
+    "rich_text_C7HQDb",
+    "collapsible_menu_btDnhL",
+    "rich_text_BXLCr7",
+    "collapsible_menu_VPFt3B",
+    "rich_text_9FAMU8",
+    "collapsible_menu_9EnMKc",
+    "rich_text_fCjc7y",
+    "collapsible_menu_jFB7hC",
+    "button_Mi3EPJ",
+    "newsletter_4k46VU"
+  ]
+}

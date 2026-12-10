@@ -1,0 +1,66 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "compact-size-enabled": true,
+        "size_heading": 140,
+        "size_heading_mobile": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-bg-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "margin-top": 40,
+        "margin-bottom": 20
+      }
+    },
+    "rich_text_K4Nddd": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_n9LFAt": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Talk about your brand",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_ky9cnn": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We have a unique purpose endowed by our founder, and are committed to the principles of Health Sovereignty. Sovereignty means supreme power, and health sovereignty is all about you. It means being free of others’ influence. And it means taking control of your health by knowing your options, making informed decisions, and owning the path you’re on so you can live your best life. We believe your health is in your hands.</p><p>We owe a debt of gratitude to Dr. Robert O. Becker, who was an American orthopedic surgeon and researcher best known for his pioneering work on bioelectricity and its role in healing and regeneration. His research into silver and its applications, especially in the field of medicine, was particularly influential.</p><p>Dr. Becker explored the use of silver, especially its antimicrobial properties, and its ability to promote healing in tissues. He discovered that silver ions could help stimulate the body’s electrical fields, which play a key role in tissue regeneration and healing. This research laid the foundation for understanding how silver could be applied in medicine, especially in treating infections and promoting the healing of wounds.</p><p>One of his key contributions was his work on silver as a therapeutic agent. In the 1970s, Dr. Becker was instrumental in demonstrating that silver had significant antibacterial properties, even against antibiotic-resistant bacteria. This led to the use of silver in various medical applications, such as in wound dressings and burn treatments.</p><p>In addition, Dr. Becker's research in bioelectricity extended to exploring how electric currents could influence biological healing processes. He postulated that the body's natural electrical fields could be harnessed to promote regeneration, especially in the healing of bones, nerves, and other tissues.</p><p>Though his research on silver wasn't as mainstream at the time, it has become a significant part of modern medical applications involving silver, such as in silver-infused bandages, medical devices, and coatings for catheters and implants to prevent infections<br/></p><p>We are particularly indebted to Dr. Becker for the inspiration his work has been in our own journey to create the perfect colloid.</p><p>Furthermore, we are committed to also defending silver and its use in medicine, supplementation and other efforts to achieve well-being. This means engaging in regulatory and compliance-related discussion, whether in the consideration of new or proposed changes to policy or the regulation of certain substances, especially as part of the ongoing nanotechnology dialogue.</p>",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_n9LFAt",
+        "text_ky9cnn"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_K4Nddd"
+  ]
+}

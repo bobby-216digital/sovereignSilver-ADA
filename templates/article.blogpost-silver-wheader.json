@@ -1,0 +1,227 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_banner_A7Pzj3": {
+      "type": "image-banner",
+      "blocks": {
+        "text_KXHUmi": {
+          "type": "text",
+          "settings": {
+            "text": "<p>{{ article.title }}</p>",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "text_KXHUmi"
+      ],
+      "custom_css": [
+        ".section-image-banner .hero__text p {font-size: 60px; font-weight: 500; font-family: Bebas Neue;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "heading": "",
+        "full-width-enabled": true,
+        "slide_height": "fixed_height",
+        "desktop_fixed_height": 420,
+        "mobile_fixed_height": 460,
+        "desktop_image": "{{ article.metafields.custom.blog_banner_image.value }}",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "center",
+        "mobile_image": "{{ article.metafields.custom.blog_banner_mobile.value }}",
+        "mobile_text_vertical_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "color-heading": "rgba(0,0,0,0)",
+        "section-color-overlay": "#fbfbfb",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "text-container-color": "#fbfbfb",
+        "color-overlay-opacity": 5,
+        "margin-top": 0,
+        "margin-bottom": 20
+      }
+    },
+    "rich_text_TrjXbw": {
+      "type": "rich-text",
+      "blocks": {
+        "text_FYK9tj": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>{{ article.title }}</p>",
+            "disable_on_mobile": false
+          }
+        },
+        "heading_VjX6wx": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Talk about your brand",
+            "disable_on_mobile": false,
+            "size_heading": 460,
+            "size_heading_mobile": 300
+          }
+        }
+      },
+      "block_order": [
+        "text_FYK9tj",
+        "heading_VjX6wx"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "p {font-size: 60px; font-weight: 500; font-family: Bebas Neue;}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 20
+      }
+    },
+    "main": {
+      "type": "main-article",
+      "blocks": {
+        "featured_image": {
+          "type": "featured_image",
+          "disabled": true,
+          "settings": {
+            "full_width_enabled": true,
+            "slide_height": "fixed_height",
+            "desktop_fixed_height": 420,
+            "mobile_fixed_height": 460
+          }
+        },
+        "title": {
+          "type": "title",
+          "disabled": true,
+          "settings": {
+            "blog_show_date": false,
+            "blog_show_author": false,
+            "size_heading": 130,
+            "size_heading_mobile": 100,
+            "color-body-text": "#000000"
+          }
+        },
+        "content_Qb9DHF": {
+          "type": "content",
+          "settings": {}
+        },
+        "social_sharing": {
+          "type": "social_sharing",
+          "settings": {
+            "share_text": "Share this article",
+            "share_facebook": true,
+            "share_twitter": true,
+            "share_pinterest": true,
+            "share_mail": true
+          }
+        }
+      },
+      "block_order": [
+        "featured_image",
+        "title",
+        "content_Qb9DHF",
+        "social_sharing"
+      ],
+      "custom_css": [
+        ".main-article__header {border-bottom: none;}"
+      ],
+      "settings": {
+        "margin-top": 0,
+        "margin-bottom": 48
+      }
+    },
+    "custom_liquid_rFNFMb": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>The History of Silver</title>\n    <style>\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n\n        body {\n            font-family: Arial, sans-serif;\n        }\n\n        /* Lazy Load States */\n        .lazy-load {\n            opacity: 0;\n            transform: translateY(50px);\n            transition: opacity 0.8s ease-out, transform 0.8s ease-out;\n        }\n\n        .lazy-load.loaded {\n            opacity: 1;\n            transform: translateY(0);\n        }\n\n        .lazy-fade {\n            opacity: 0;\n            transition: opacity 1s ease-in;\n        }\n\n        .lazy-fade.loaded {\n            opacity: 1;\n        }\n\n        .parallax-zoom {\n            transform: scale(1.2);\n            transition: transform 1.5s ease-out;\n        }\n\n        .parallax-zoom.loaded {\n            transform: scale(1);\n        }\n\n        /* Keyframe Animations */\n        @keyframes slideUp {\n            from {\n                opacity: 0;\n                transform: translateY(50px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n\n        @keyframes fadeIn {\n            from {\n                opacity: 0;\n            }\n            to {\n                opacity: 1;\n            }\n        }\n\n        @keyframes zoomOut {\n            from {\n                transform: scale(1.2);\n            }\n            to {\n                transform: scale(1);\n            }\n        }\n\n        .hero-section {\n            background: linear-gradient(to bottom, #5BC5D5, #4BB5C8);\n            min-height: 460px;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            padding: 40px 20px;\n        }\n\n        .hero-content {\n            text-align: center;\n            max-width: 1200px;\n            width: 100%;\n            animation: slideUp 1s ease-out;\n        }\n\n        .hero-content h1 {\n            color: #FFFFFF;\n            font-size: 90px;\n            font-weight: bold;\n            letter-spacing: 2px;\n            line-height: 1.2;\n            margin: 0;\n        }\n\n        @media screen and (max-width: 768px) {\n            .hero-content h1 {\n                font-size: 48px;\n            }\n        }\n\n        @media screen and (max-width: 480px) {\n            .hero-content h1 {\n                font-size: 36px;\n            }\n        }\n\n        .content-section {\n            background-color: #F5F5F5;\n            padding: 80px 20px;\n        }\n\n        .container {\n            max-width: 1200px;\n            margin: 0 auto;\n            width: 100%;\n        }\n\n        .natural-wonder {\n            margin-bottom: 80px;\n            padding: 0 20px;\n        }\n\n        .natural-wonder h2 {\n            color: #2C2C2C;\n            font-size: 36px;\n            font-weight: bold;\n            margin-bottom: 24px;\n            line-height: 1.3;\n        }\n\n        .natural-wonder p {\n            color: #4A4A4A;\n            font-size: 18px;\n            line-height: 1.7;\n            max-width: 900px;\n        }\n\n        .now-section {\n            padding: 0 20px;\n            max-width: 1100px;\n            width: 100%;\n        }\n\n        .now-section h2 {\n            color: #2C2C2C;\n            font-size: 36px;\n            font-weight: bold;\n            margin-bottom: 30px;\n            line-height: 1.3;\n        }\n\n        .now-section p {\n            color: #4A4A4A;\n            font-size: 18px;\n            line-height: 1.7;\n            margin-bottom: 24px;\n        }\n\n        .now-section p:last-child {\n            margin-bottom: 0;\n        }\n\n        .ancients-section {\n            display: grid;\n            grid-template-columns: 1fr 1fr;\n            gap: 60px;\n            align-items: center;\n        }\n\n        .hippocrates-section {\n            display: grid;\n            grid-template-columns: 1fr 1fr;\n            gap: 60px;\n            align-items: center;\n            margin-top: 80px;\n        }\n\n        .image-container {\n            height: 500px;\n            width: 100%;\n            max-width: 500px;\n            margin: 0 auto;\n        }\n\n        .image-container img {\n            width: 100%;\n            height: 100%;\n            object-fit: cover;\n            display: block;\n            border-radius: 4px;\n        }\n\n        .text-container {\n            padding: 0 20px;\n        }\n\n        .text-container h2 {\n            color: #2C2C2C;\n            font-size: 36px;\n            font-weight: bold;\n            margin-bottom: 24px;\n            line-height: 1.3;\n        }\n\n        .text-container p {\n            color: #4A4A4A;\n            font-size: 18px;\n            line-height: 1.7;\n        }\n\n        @media screen and (max-width: 968px) {\n            .ancients-section,\n            .hippocrates-section {\n                grid-template-columns: 1fr;\n                gap: 40px;\n            }\n\n            .image-container {\n                height: 400px;\n            }\n\n            .natural-wonder h2,\n            .text-container h2,\n            .now-section h2 {\n                font-size: 28px;\n            }\n\n            .natural-wonder p,\n            .text-container p,\n            .now-section p {\n                font-size: 16px;\n            }\n\n            .text-container {\n                padding: 0;\n            }\n        }\n\n        @media screen and (max-width: 768px) {\n            .hero-section {\n                min-height: 350px;\n                padding: 30px 15px;\n            }\n\n            .content-section {\n                padding: 60px 15px;\n            }\n\n            .natural-wonder {\n                margin-bottom: 60px;\n                padding: 0;\n            }\n\n            .ancients-section,\n            .hippocrates-section {\n                gap: 30px;\n                margin-top: 60px;\n            }\n\n            .image-container {\n                height: 350px;\n            }\n        }\n\n        @media screen and (max-width: 480px) {\n            .hero-section {\n                min-height: 300px;\n                padding: 20px 15px;\n            }\n\n            .content-section {\n                padding: 40px 15px;\n            }\n\n            .natural-wonder {\n                margin-bottom: 40px;\n            }\n\n            .ancients-section,\n            .hippocrates-section {\n                gap: 25px;\n                margin-top: 40px;\n            }\n\n            .image-container {\n                height: 280px;\n            }\n\n            .natural-wonder h2,\n            .text-container h2,\n            .now-section h2 {\n                font-size: 24px;\n                margin-bottom: 16px;\n            }\n\n            .natural-wonder p,\n            .text-container p,\n            .now-section p {\n                font-size: 15px;\n                line-height: 1.6;\n            }\n        }\n\n        @media screen and (max-width: 360px) {\n            .hero-content h1 {\n                font-size: 28px;\n            }\n\n            .image-container {\n                height: 240px;\n            }\n\n            .natural-wonder h2,\n            .text-container h2,\n            .now-section h2 {\n                font-size: 22px;\n            }\n\n            .natural-wonder p,\n            .text-container p,\n            .now-section p {\n                font-size: 14px;\n            }\n        }\n\n        .parallax-section {\n            min-height: 500px;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            padding: 100px 20px;\n            position: relative;\n            overflow: hidden;\n        }\n\n        .parallax-section.parallax-bg {\n            background-size: cover;\n            background-position: center;\n            background-attachment: fixed;\n            background-repeat: no-repeat;\n        }\n\n        @media screen and (max-width: 1024px) {\n            .parallax-section.parallax-bg {\n                background-attachment: scroll;\n            }\n        }\n\n        .parallax-section::before {\n            content: '';\n            position: absolute;\n            top: 0;\n            left: 0;\n            right: 0;\n            bottom: 0;\n            background-size: 200% 200%;\n            background-position: 0% 0%;\n            opacity: 0.5;\n            pointer-events: none;\n            z-index: 0;\n        }\n\n        .parallax-content {\n            text-align: center;\n            max-width: 1200px;\n            width: 100%;\n            position: relative;\n            z-index: 1;\n            padding: 0 20px;\n        }\n\n        .parallax-content h2 {\n            color: #FFFFFF;\n            font-size: 80px;\n            font-weight: bold;\n            margin-bottom: 30px;\n            line-height: 1.2;\n        }\n\n        .parallax-content p {\n            color: #FFFFFF;\n            font-size: 20px;\n            line-height: 1.8;\n            max-width: 1100px;\n            margin: 0 auto;\n            padding: 0 10px;\n        }\n\n        @media screen and (max-width: 1024px) {\n            .parallax-content h2 {\n                font-size: 64px;\n            }\n\n            .parallax-content p {\n                font-size: 18px;\n            }\n        }\n\n        @media screen and (max-width: 768px) {\n            .parallax-section {\n                min-height: 400px;\n                padding: 80px 20px;\n            }\n\n            .parallax-content h2 {\n                font-size: 48px;\n                margin-bottom: 20px;\n            }\n\n            .parallax-content p {\n                font-size: 17px;\n            }\n        }\n\n        @media screen and (max-width: 480px) {\n            .parallax-section {\n                min-height: 350px;\n                padding: 60px 15px;\n            }\n\n            .parallax-content h2 {\n                font-size: 32px;\n                margin-bottom: 16px;\n            }\n\n            .parallax-content p {\n                font-size: 15px;\n                line-height: 1.6;\n            }\n        }\n\n        @media screen and (max-width: 360px) {\n            .parallax-section {\n                min-height: 300px;\n                padding: 40px 15px;\n            }\n\n            .parallax-content h2 {\n                font-size: 28px;\n            }\n\n            .parallax-content p {\n                font-size: 14px;\n            }\n        }\n    </style>\n</head>\n<body>\n    <section class=\"hero-section\">\n        <div class=\"hero-content\">\n            <h1>The History of Silver</h1>\n        </div>\n    </section>\n\n    <section class=\"content-section\">\n        <div class=\"container\">\n            <div class=\"natural-wonder\">\n                <h2>A Natural Wonder</h2>\n                <p>Silver is a natural element that can be found in whole grains, edible and medicinal mushrooms, mammalian milk, spring water, sea water and tap water. Used medicinally for more than 2,000 years, silver has played an integral role in safeguarding human health.</p>\n            </div>\n\n            <div class=\"ancients-section\">\n                <div class=\"image-container\">\n                    <img src=\"https://cdn.shopify.com/s/files/1/0777/9293/6182/files/History-of-Silver_1_720x_e19725c2-088f-4b08-9621-8bbe659245e9.webp?v=1762256054\" alt=\"Ancient ruins at sunset\">\n                </div>\n                <div class=\"text-container\">\n                    <h2>The Ancients</h2>\n                    <p>Ancient Greece, Egypt, Macedonia, Phoenicia and Rome used silver to keep the immune function strong. Ancient civilizations learned that silver possessed powerful anti-microbial effects. Phoenicians stored water, wine and vinegar in silver bottles to prevent spoiling.</p>\n                </div>\n            </div>\n\n            <div class=\"hippocrates-section\">\n                <div class=\"text-container\">\n                    <h2>Hippocrates</h2>\n                    <p>Hippocrates, the \"father of medicine,\" wrote in his medical texts that silver had beneficial healing and anti-disease properties, and he praised silver for its tissue repair and wound healing abilities.</p>\n                </div>\n                <div class=\"image-container\">\n                    <img src=\"https://cdn.shopify.com/s/files/1/0777/9293/6182/files/Hippocrates_720x_92e399ef-d251-4859-ae5f-09f6d8dbb56b.webp?v=1762256054\" alt=\"Hippocrates statue\">\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"parallax-section parallax-bg\" style=\"background-image: url('https://cdn.shopify.com/s/files/1/0777/9293/6182/files/Untitled_design_1.jpg?v=1762256054');\">\n        <div class=\"parallax-content\">\n            <h2>Silver Spoon</h2>\n            <p>In the Middle Ages, silver spoons were given by wealthy godparents to babies as christening presents. Those \"born with a silver spoon in their mouths\" benefited from silver's purifying and antibiotic properties.</p>\n        </div>\n    </section>\n\n <section class=\"content-section\">\n        <div class=\"container\">\n         \n\n            <div class=\"ancients-section\">\n                <div class=\"image-container\">\n                    <img src=\"https://cdn.shopify.com/s/files/1/0777/9293/6182/files/early-modern-era_720x_ced49673-c4eb-4736-a8be-5f366112d24b.webp?v=1762256054\" alt=\"Ancient ruins at sunset\">\n                </div>\n                <div class=\"text-container\">\n                    <h2>Early Modern</h2>\n                    <p>Silver was one of the few antimicrobial treatments available before the discovery of antibiotic drugs. By the 1800s, silver nitrate was used to treat wounds and skin ulcers. In 1852, it was discovered that using fine silver wires for sutures helped heal repaired flesh.</p>\n                </div>\n            </div>\n\n            <div class=\"hippocrates-section\">\n                <div class=\"now-section\">\n                    <h2>Old West</h2>\n                    <p>In America’s Old West, silver coins were dropped into drinking water barrels for protection against water-borne illness, and during the Civil War, silver was used to treat syphilis.</p>\n                    <p>In the 1880s, the use of silver nitrate in the eyes of newborn infants to prevent post-delivery infections was introduced. Colloidal Silver was first discovered in the 1890’s.</p>\n                    <p>By the 1930s, Colloidal silver was the preferred choice of physicians for empowering the immune system and supporting the body’s innate healing process.</p>\n                    <p>Silver was used to treat infections on the World War I battlefields, but medicinal usage of silver declined with the advent of antibiotics shortly thereafter.</p>\n                </div>\n                <div class=\"image-container\">\n                    <img src=\"https://cdn.shopify.com/s/files/1/0777/9293/6182/files/old-west_720x_6d3d205f-5410-432c-8b0d-1169b57f789c.webp?v=1762256054\" alt=\"Old West\">\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"parallax-section parallax-bg\" style=\"background-image: url('https://cdn.shopify.com/s/files/1/0777/9293/6182/files/Untitled_design.jpg?v=1762256055');\">\n        <div class=\"parallax-content\">\n            <h2>NASA</h2>\n            <p>In the mid-1960s, Johnson Space Center developed a lightweight generator to dispense silver ions into the drinking water aboard Apollo spacecraft to kill bacteria, and in 2015, NASA approved the use of a silver-based water purification system aboard the International Space Station.</p>\n        </div>\n    </section>\n\n    <section class=\"content-section\">\n        <div class=\"container\">\n            <div class=\"now-section\">\n                <h2>Now</h2>\n                <p>Silver based Sulfadiazine has been the standard of care in burn centers worldwide since 1968.</p>\n                <p>Today, silver is experiencing a resurgence as consumers seek out more natural ways to support their health and well-being.</p>\n                <p>Sovereign Silver and Argentyn 23 are leading the way with unparalleled products for both internal and external use for the consumer and professional markets, respectively.</p>\n                <p>In 2017, after years of consumers asking for it, we launched Sovereign Silver Kids and Sovereign Silver Pets, meaning that every member of the family can now benefit from the power of silver – because family is everything.</p>\n            </div>\n        </div>\n    </section>\n</body>\n</html>"
+      }
+    },
+    "blog_posts_JKLEim": {
+      "type": "blog-posts",
+      "disabled": true,
+      "name": "t:sections.blog-posts.presets.name",
+      "settings": {
+        "heading": "Related Articles",
+        "swipe_on_mobile": false,
+        "full-width-enabled": false,
+        "blog": "silver",
+        "post_limit": 3,
+        "show_date": true,
+        "show_author": false,
+        "show_view_all": true,
+        "view_all_button_select": "link",
+        "show_image": true,
+        "image_ratio": "adapt",
+        "column_alignment": "left",
+        "button_select": "primary",
+        "size_heading": 100,
+        "size_heading_mobile": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "newsletter_HVKieW": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_97aFBk": {
+          "type": "heading",
+          "settings": {
+            "heading": "Get 20% off your first order",
+            "heading_disable_on_mobile": false,
+            "size_heading": 200,
+            "size_heading_mobile": 180
+          }
+        },
+        "paragraph_qY3ix8": {
+          "type": "paragraph",
+          "settings": {
+            "paragraph": "<p>Get early access to new products, exclusive offers, and smarter ways to RULE YOUR HEALTH.</p>",
+            "text_disable_on_mobile": false
+          }
+        },
+        "email_form_cJrxrF": {
+          "type": "email_form",
+          "settings": {
+            "button_select": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_97aFBk",
+        "paragraph_qY3ix8",
+        "email_form_cJrxrF"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 100,
+        "margin-bottom": 100
+      }
+    }
+  },
+  "order": [
+    "image_banner_A7Pzj3",
+    "rich_text_TrjXbw",
+    "main",
+    "custom_liquid_rFNFMb",
+    "blog_posts_JKLEim",
+    "newsletter_HVKieW"
+  ]
+}

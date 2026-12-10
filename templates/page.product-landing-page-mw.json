@@ -1,0 +1,258 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "compact-size-enabled": true,
+        "size_heading": 140,
+        "size_heading_mobile": 100,
+        "color-body-text": "#151515",
+        "color-bg-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "margin-top": 60,
+        "margin-bottom": 60
+      }
+    },
+    "image_with_text_mDtfLV": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_riWFA4": {
+          "type": "heading",
+          "settings": {
+            "heading": "Immune Support",
+            "disable_on_mobile": false,
+            "size_heading": 270,
+            "size_heading_mobile": 190
+          }
+        },
+        "text_aqND9j": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Fight sickness before it starts with our line of immune support products. </p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_riWFA4",
+        "text_aqND9j"
+      ],
+      "custom_css": [
+        ".hero__text p {font-size: 20px;}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "text_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": true,
+        "slide_height": "fixed_height",
+        "desktop_fixed_height": 280,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "#d5d8db",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "#d5d8db",
+        "color-overlay-opacity": 100,
+        "desktop_image": "shopify://shop_images/Category_Banner.jpg",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "grid_view_7gbf49": {
+      "type": "grid-view",
+      "blocks": {
+        "image_Xc363J": {
+          "type": "image",
+          "settings": {
+            "heading": "Bio-Active Silver Hydrosol",
+            "heading_disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100,
+            "text": "Tasteless, safe*, pure and effective* ",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "Learn More",
+            "button_disable_on_mobile": false,
+            "button_link": "shopify://products/bio-active-silver-hydrosol-dropper-top",
+            "button_link_in_new_window": false,
+            "color-body-text": "rgba(0,0,0,0)",
+            "color-overlay": "rgba(0,0,0,0)",
+            "color-overlay-opacity": 0,
+            "desktop_image": "shopify://shop_images/Silver_Hydrosol_f54bd5fd-08ce-47da-b4fd-f46a18652e09.jpg",
+            "desktop_text_vertical_position": "bottom",
+            "desktop_text_horizontal_position": "center",
+            "mobile_text_vertical_position": "center",
+            "mobile_text_horizontal_position": "center"
+          }
+        },
+        "image_JJHDx7": {
+          "type": "image",
+          "settings": {
+            "heading": "Natural Nasal Spray",
+            "heading_disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100,
+            "text": "Feel better when you breathe better. ",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "Learn More",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "button_link_in_new_window": false,
+            "color-body-text": "rgba(0,0,0,0)",
+            "color-overlay": "rgba(0,0,0,0)",
+            "color-overlay-opacity": 0,
+            "desktop_image": "shopify://shop_images/Silver_Nasal_Spray_c0ca340b-9551-4f93-bbc3-22f5435e30e7.jpg",
+            "desktop_text_vertical_position": "bottom",
+            "desktop_text_horizontal_position": "center",
+            "mobile_text_vertical_position": "center",
+            "mobile_text_horizontal_position": "center"
+          }
+        },
+        "image_VrD6k6": {
+          "type": "image",
+          "settings": {
+            "heading": "",
+            "heading_disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100,
+            "text": "",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "button_link_in_new_window": false,
+            "color-body-text": "rgba(0,0,0,0)",
+            "color-overlay": "rgba(0,0,0,0)",
+            "color-overlay-opacity": 100,
+            "desktop_image": "shopify://shop_images/JoinTheMovement_59047614-b2b7-41ca-969f-5468f67fd9ed.jpg",
+            "desktop_text_vertical_position": "bottom",
+            "desktop_text_horizontal_position": "right",
+            "mobile_text_vertical_position": "center",
+            "mobile_text_horizontal_position": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_Xc363J",
+        "image_JJHDx7",
+        "image_VrD6k6"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".hero__button--gap {padding-top: 20px; padding-bottom: 10px;}",
+        "h2 {margin-bottom: 0px;}"
+      ],
+      "name": "t:sections.grid-view.settings.presets.name",
+      "settings": {
+        "title": "",
+        "swipe_on_mobile": false,
+        "full-width-enabled": false,
+        "image_ratio": "adapt",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 60,
+        "margin-bottom": 60
+      }
+    },
+    "featured_collection_q6QA3A": {
+      "type": "featured-collection",
+      "custom_css": [],
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "title": "",
+        "disable_on_mobile": false,
+        "hide_empty_section": true,
+        "collection": "",
+        "product_list": [
+          "bio-active-silver-hydrosol-dropper-top",
+          "bio-active-silver-hydrosol-natural-nasal-spray"
+        ],
+        "products_to_show": 3,
+        "enable_stack_products": false,
+        "show_view_all": true,
+        "button_select": "primary",
+        "number_of_column_desktop": 3,
+        "spacing_desktop": "16",
+        "make_products_full_width": false,
+        "number_of_column_mobile": 2.1,
+        "spacing_mobile": "16",
+        "text_alignment": "center",
+        "image_ratio": "adapt",
+        "show_video": false,
+        "show_secondary_image": false,
+        "show_vendor": true,
+        "show_product_rating": true,
+        "enable_quick_add_button": false,
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "newsletter_JaJJU4": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_VjU4BE": {
+          "type": "heading",
+          "settings": {
+            "heading": "JOIN THE MOVEMENT. Get 20% Off.",
+            "heading_disable_on_mobile": false,
+            "size_heading": 200,
+            "size_heading_mobile": 180
+          }
+        },
+        "paragraph_QfCkg4": {
+          "type": "paragraph",
+          "settings": {
+            "paragraph": "<p>Sign up to get early access to new products, exclusive offers, and smarter ways to Rule Your Health.</p>",
+            "text_disable_on_mobile": false
+          }
+        },
+        "email_form_QiA7qN": {
+          "type": "email_form",
+          "settings": {
+            "button_select": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_VjU4BE",
+        "paragraph_QfCkg4",
+        "email_form_QiA7qN"
+      ],
+      "settings": {
+        "color-body-text": "#151515",
+        "background_color": "#ffffff",
+        "margin-top": 100,
+        "margin-bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_mDtfLV",
+    "grid_view_7gbf49",
+    "featured_collection_q6QA3A",
+    "newsletter_JaJJU4"
+  ]
+}

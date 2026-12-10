@@ -1,0 +1,495 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "compact-size-enabled": true,
+        "size_heading": 140,
+        "size_heading_mobile": 100,
+        "color-body-text": "#151515",
+        "color-bg-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "margin-top": 60,
+        "margin-bottom": 60
+      }
+    },
+    "rich_text_3geVHb": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_XFfRjN": {
+          "type": "heading",
+          "settings": {
+            "heading": "Unlock Exclusive Reseller Opportunities",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_N7ENWM": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We’re excited that you’re interested in partnering with us. To begin, please choose from the reseller opportunities listed below.</p>",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_XFfRjN",
+        "text_N7ENWM"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 20
+      }
+    },
+    "image_with_text_4zYgQE": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_wPn7dj": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "PDF DOWNLOAD",
+            "subheading_disable_on_mobile": false
+          }
+        },
+        "heading_kkXfTf": {
+          "type": "heading",
+          "settings": {
+            "heading": "Authorized Retailer Application",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_WJPfpi": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Download our Authorized Retailer Application for consideration into Sovereign's Silver's wholesale program. Please complete this form and submit to <a href=\"mailto:orders@sovereignsilver.com\" target=\"_blank\" title=\"mailto:orders@sovereignsilver.com\">orders@sovereignsilver.com</a> when complete. </p><p>Our Customer Care team will review your application and get back to you as soon as possible. Thank you for your interest in becoming a Sovereign Silver Retailer! </p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_47ijnU": {
+          "type": "button",
+          "settings": {
+            "button_select": "primary",
+            "button_label": "Retailer Application",
+            "button_link": "https://cdn.shopify.com/s/files/1/0601/9966/5749/files/ARA_MAPP_b342665a-4cba-4992-9785-404af8c047a8.pdf?v=1765785349",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "subheading_wPn7dj",
+        "heading_kkXfTf",
+        "text_WJPfpi",
+        "button_47ijnU"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "image_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": false,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_image": "shopify://shop_images/Authorized-Retailer-Application_9a8af3d7-16b7-4df8-a25a-5d87dfa77a11.webp",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "rich_text_ydAaTQ": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_XPkjrP": {
+          "type": "heading",
+          "settings": {
+            "heading": "Apply for Bulk Product",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_bG8DWB": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We're so happy you've expressed interest in working with us. To get the process started, please follow the instructions below.</p>",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_XPkjrP",
+        "text_bG8DWB"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 20
+      }
+    },
+    "image_with_text_aUtwkU": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_bpLydz": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "PDF DOWNLOAD",
+            "subheading_disable_on_mobile": false
+          }
+        },
+        "heading_aRrV4z": {
+          "type": "heading",
+          "settings": {
+            "heading": "Authorized Bulk Application",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_dk4H78": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Download our Authorized Bulk Application for consideration into Sovereign's Silver's bulk product program. Please complete this form and submit to <a href=\"mailto:orders@sovereignsilver.com\" target=\"_blank\" title=\"mailto:orders@sovereignsilver.com\">orders@sovereignsilver.com</a> when complete.</p><p>Our Customer Care team will review your application and get back to you as soon as possible. Thank you for your interest in bulk product.</p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_bHPHAr": {
+          "type": "button",
+          "settings": {
+            "button_select": "primary",
+            "button_label": "Bulk Application",
+            "button_link": "https://cdn.shopify.com/s/files/1/0601/9966/5749/files/Bulk_Application.pdf?v=1765785347",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "subheading_bpLydz",
+        "heading_aRrV4z",
+        "text_dk4H78",
+        "button_bHPHAr"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "text_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": false,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_image": "shopify://shop_images/Authorized-Bulk-Application_e1f535d6-cedc-4d71-82ab-24e996e6b4f0.webp",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "rich_text_d4QEGJ": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_6AEyA3": {
+          "type": "heading",
+          "settings": {
+            "heading": "Become a Sovereign Silver Distributor",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_KwQ7TJ": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We're so happy you've expressed interest in working with us. To get the process started, please follow the instructions below.</p>",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_6AEyA3",
+        "text_KwQ7TJ"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 20
+      }
+    },
+    "image_with_text_PkAcVq": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_VUtePt": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "PDF DOWNLOAD",
+            "subheading_disable_on_mobile": false
+          }
+        },
+        "heading_J6azfh": {
+          "type": "heading",
+          "settings": {
+            "heading": "Authorized Distributor Application",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_pAH4rn": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Download our Authorized Distributor Application for consideration into Sovereign's Silver's distributor program. Please complete this form and submit to <a href=\"mailto:orders@sovereignsilver.com\" target=\"_blank\" title=\"mailto:orders@sovereignsilver.com\">orders@sovereignsilver.com</a> when complete.</p><p>Our Customer Care team will review your application and get back to you as soon as possible. Thank you for your interest in becoming a Sovereign Silver Distributor!</p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_8EqpN6": {
+          "type": "button",
+          "settings": {
+            "button_select": "primary",
+            "button_label": "Distributor Application",
+            "button_link": "https://cdn.shopify.com/s/files/1/0601/9966/5749/files/ADA_MAPP_f1f685d8-bab9-43e2-a12e-26d64bef02f0.pdf?v=1765785351",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "subheading_VUtePt",
+        "heading_J6azfh",
+        "text_pAH4rn",
+        "button_8EqpN6"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "image_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": false,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_image": "shopify://shop_images/Authorized-Distributor-Application_12b23410-405c-48f7-baba-122961f86c87.webp",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "rich_text_BCedmw": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_VbYUiE": {
+          "type": "heading",
+          "settings": {
+            "heading": "Become an Argentyn 23 Practitioner",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_89KWy7": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We're so happy you've expressed interest in working with us. To get the process started, fill out the form below and click Submit when finished. If you would prefer to download the application and fill it out at a later time, the PDF version is at the bottom of this page.</p>",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_VbYUiE",
+        "text_89KWy7"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 20
+      }
+    },
+    "image_with_text_6mEaBR": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_fC9XFN": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "PDF DOWNLOAD",
+            "subheading_disable_on_mobile": false
+          }
+        },
+        "heading_wBbkDU": {
+          "type": "heading",
+          "settings": {
+            "heading": "Authorized Practitioner Application",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_MNK7pn": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Download our Authorized Practitioner Application for consideration into the Argentyn 23 wholesale program. Please complete this form and submit to <a href=\"mailto:orders@sovereignsilver.com\" target=\"_blank\" title=\"mailto:orders@sovereignsilver.com\">orders@sovereignsilver.com</a> when complete.</p><p>Our Customer Care team will review your application and get back to you as soon as possible. Thank you for your interest in becoming an Argentyn 23 Practitioner.</p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_hkWzED": {
+          "type": "button",
+          "settings": {
+            "button_select": "primary",
+            "button_label": "Practitioner Application",
+            "button_link": "https://cdn.shopify.com/s/files/1/0601/9966/5749/files/APA_MAPP_e95c4bd1-c2f0-4f08-9811-4db09fa50b4d.pdf?v=1765785349",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "subheading_fC9XFN",
+        "heading_wBbkDU",
+        "text_MNK7pn",
+        "button_hkWzED"
+      ],
+      "custom_css": [
+        "span {overflow-wrap: break-word;}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "text_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": false,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_image": "shopify://shop_images/authorized-practitioner-application_b7ad63c8-f67e-4428-8145-fb34836126b7.webp",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "custom_liquid_G3cLnr": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div\n  class=\"hubspot-form-wrapper\"\n  style=\"padding-left: 30px; padding-right: 30px;\"\n>\n  <script charset=\"utf-8\" type=\"text/javascript\" src=\"//js.hsforms.net/forms/embed/v2.js\"></script>\n<script>\n  hbspt.forms.create({\n    portalId: \"44152720\",\n    formId: \"37377347-de7b-4930-bbf0-606ed56caf2d\"\n  });\n</script>\n  \n</div>"
+      }
+    },
+    "newsletter_EPGFCw": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_CCYFP4": {
+          "type": "heading",
+          "settings": {
+            "heading": "Get 20% off your first order",
+            "heading_disable_on_mobile": false,
+            "size_heading": 200,
+            "size_heading_mobile": 180
+          }
+        },
+        "paragraph_VH8nTw": {
+          "type": "paragraph",
+          "settings": {
+            "paragraph": "<p>Get early access to new products, exclusive offers, and smarter ways to RULE YOUR HEALTH.</p>",
+            "text_disable_on_mobile": false
+          }
+        },
+        "email_form_WCPHFA": {
+          "type": "email_form",
+          "settings": {
+            "button_select": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_CCYFP4",
+        "paragraph_VH8nTw",
+        "email_form_WCPHFA"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color-body-text": "#151515",
+        "background_color": "#ffffff",
+        "margin-top": 100,
+        "margin-bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_3geVHb",
+    "image_with_text_4zYgQE",
+    "rich_text_ydAaTQ",
+    "image_with_text_aUtwkU",
+    "rich_text_d4QEGJ",
+    "image_with_text_PkAcVq",
+    "rich_text_BCedmw",
+    "image_with_text_6mEaBR",
+    "custom_liquid_G3cLnr",
+    "newsletter_EPGFCw"
+  ]
+}

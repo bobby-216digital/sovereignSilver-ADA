@@ -1,0 +1,1154 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumbs": {
+      "type": "main-breadcrumbs",
+      "settings": {
+        "full-width-enabled": true,
+        "text_color": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 12,
+        "margin-bottom": 12
+      }
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "brand": "{{ product.vendor }}",
+            "size_text": 180,
+            "size_text_mobile": 160
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "settings": {}
+        },
+        "feature_tags_44iTGm": {
+          "type": "feature_tags",
+          "settings": {
+            "metafield": "custom.feature_tags",
+            "limit": 4,
+            "text_color": "rgba(0,0,0,0)",
+            "border_color": "rgba(0,0,0,0)"
+          }
+        },
+        "separator_Qt7zAY": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": false,
+            "color-background": "#000000",
+            "margin-top": 8,
+            "margin-bottom": 8
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_tax_included": true,
+            "show_shipping_policy": true,
+            "size_text": 160,
+            "size_text_mobile": 140
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "color_swatch_names": "",
+            "variant_picture_swatch_names": "",
+            "thumb_size": 60,
+            "radius": "default",
+            "border_radius": 0,
+            "dropdown_swatch_names": "",
+            "margin-top": 28,
+            "margin-bottom": 16
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true,
+            "show_qty_selector": true,
+            "text_color": "rgba(0,0,0,0)",
+            "background_color": "rgba(0,0,0,0)"
+          }
+        },
+        "promo_67ttgj": {
+          "type": "promo",
+          "settings": {
+            "content": "<p> Use code \"SILVER\" for 10% OFF!</p>",
+            "text_alignment": "center",
+            "color-body-text": "#23272a",
+            "background_color": "#f6f2ea"
+          }
+        },
+        "payments_badge_EFynmG": {
+          "type": "payments_badge",
+          "settings": {
+            "content": "",
+            "desktop_text_horizontal_position": "center",
+            "badge_type": "payment_icons",
+            "color-body-text": "rgba(0,0,0,0)",
+            "background_color": "rgba(0,0,0,0)"
+          }
+        },
+        "separator_DwMham": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": false,
+            "color-background": "#000000",
+            "margin-top": 8,
+            "margin-bottom": 8
+          }
+        },
+        "e23830b4-3ca6-452f-a7d1-cb245a3e9282": {
+          "type": "bulletpoints",
+          "settings": {
+            "metafield": "custom.features",
+            "default_text": ""
+          }
+        },
+        "00841757-ace4-48f5-8edb-08c8c579a24f": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": true,
+            "color-background": "#e0dedb",
+            "margin-top": 0,
+            "margin-bottom": 0
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "is_open": true,
+            "icon": "none"
+          }
+        },
+        "separator_Xzi46M": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": true,
+            "color-background": "#e0dedb",
+            "margin-top": 0,
+            "margin-bottom": 0
+          }
+        },
+        "collapsible_tab_UkQeBH": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "HOW IT WORKS",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>",
+            "metafield_variables": "",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "separator_fyEbVc": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": true,
+            "color-background": "#e0dedb",
+            "margin-top": 0,
+            "margin-bottom": 0
+          }
+        },
+        "collapsible_tab_3PUWCt": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "HOW TO USE",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>",
+            "metafield_variables": "",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "a8e9c281-a34c-4fe4-94a1-ea9a3880dc33": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": true,
+            "color-background": "#e0dedb",
+            "margin-top": 0,
+            "margin-bottom": 0
+          }
+        },
+        "2ce0b4b1-3440-40cd-92c2-15d46e61dfca": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": true,
+            "color-background": "#e0dedb",
+            "margin-top": 0,
+            "margin-bottom": 0
+          }
+        },
+        "78809992-2318-4893-9402-6cfd49f50b6a": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": true,
+            "color-background": "#e0dedb",
+            "margin-top": 0,
+            "margin-bottom": 0
+          }
+        },
+        "d162f900-ee92-4311-b27d-d5f312fa73f2": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping & Delivery",
+            "content": "<p>Our team will ship your order within 5 business days. The time it takes to receive your order depends on the shipping method chosen at checkout.</p>",
+            "metafield_variables": "",
+            "page": "",
+            "icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "rating",
+        "feature_tags_44iTGm",
+        "separator_Qt7zAY",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "promo_67ttgj",
+        "payments_badge_EFynmG",
+        "separator_DwMham",
+        "e23830b4-3ca6-452f-a7d1-cb245a3e9282",
+        "00841757-ace4-48f5-8edb-08c8c579a24f",
+        "description",
+        "separator_Xzi46M",
+        "collapsible_tab_UkQeBH",
+        "separator_fyEbVc",
+        "collapsible_tab_3PUWCt",
+        "a8e9c281-a34c-4fe4-94a1-ea9a3880dc33",
+        "2ce0b4b1-3440-40cd-92c2-15d46e61dfca",
+        "78809992-2318-4893-9402-6cfd49f50b6a",
+        "d162f900-ee92-4311-b27d-d5f312fa73f2"
+      ],
+      "custom_css": [
+        ".wt-collapse__trigger__title {font-size: 25px;}"
+      ],
+      "settings": {
+        "enable_sticky_buy_button": true,
+        "full-width-enabled": false,
+        "desktop-media-size": "normal",
+        "desktop-layout": "carousel-vertical",
+        "desktop-image-ratio": "original",
+        "enable_video_looping": false,
+        "enable-preselected-variant": true,
+        "enable-image-zoom": true,
+        "mobile-image": "small",
+        "text_color": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 4,
+        "margin-bottom": 28
+      }
+    },
+    "rich_text_RzLNRr": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_qaigxW": {
+          "type": "heading",
+          "settings": {
+            "heading": "Powerful Immune Support Your Body Deserves",
+            "disable_on_mobile": false,
+            "size_heading": 180,
+            "size_heading_mobile": 180
+          }
+        }
+      },
+      "block_order": [
+        "heading_qaigxW"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#e9edf0",
+        "margin-top": 20,
+        "margin-bottom": 0
+      }
+    },
+    "benefits_product_WCP8AT": {
+      "type": "benefits-product",
+      "blocks": {
+        "benefit_KnCceg": {
+          "type": "benefit",
+          "settings": {
+            "image": "shopify://shop_images/SS_Icon_FPO.svg",
+            "item_heading": "Description Icon 1",
+            "text": ""
+          }
+        },
+        "benefit_DAgi3V": {
+          "type": "benefit",
+          "settings": {
+            "image": "shopify://shop_images/SS_Icon_FPO.svg",
+            "item_heading": "Description Icon 4",
+            "text": ""
+          }
+        },
+        "benefit_kxJtMP": {
+          "type": "benefit",
+          "settings": {
+            "image": "shopify://shop_images/SS_Icon_FPO.svg",
+            "item_heading": "Description Icon 2",
+            "text": ""
+          }
+        },
+        "benefit_GBckNn": {
+          "type": "benefit",
+          "settings": {
+            "image": "shopify://shop_images/SS_Icon_FPO.svg",
+            "item_heading": "Description Icon 5",
+            "text": ""
+          }
+        },
+        "benefit_Y4tGGR": {
+          "type": "benefit",
+          "settings": {
+            "image": "shopify://shop_images/SS_Icon_FPO.svg",
+            "item_heading": "Description Icon 3",
+            "text": ""
+          }
+        },
+        "benefit_rDqidq": {
+          "type": "benefit",
+          "settings": {
+            "image": "shopify://shop_images/SS_Icon_FPO.svg",
+            "item_heading": "Description Icon 6",
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "benefit_KnCceg",
+        "benefit_DAgi3V",
+        "benefit_kxJtMP",
+        "benefit_GBckNn",
+        "benefit_Y4tGGR",
+        "benefit_rDqidq"
+      ],
+      "custom_css": [
+        "h3 {line-height: 100%;}"
+      ],
+      "name": "t:sections.benefits_product.name",
+      "settings": {
+        "heading": "",
+        "full-width-enabled": false,
+        "desktop_image": "shopify://shop_images/PIP-Product_Size_A_1_5cfc82ad-df6c-4833-b6bc-1149a61545d6.jpg",
+        "desktop_width": 45,
+        "desktop_max_width": 920,
+        "button_label": "",
+        "button_link": "",
+        "quick_buy_product": "",
+        "button_select": "primary",
+        "size_heading": 160,
+        "size_heading_mobile": 140,
+        "color-body-heading": "rgba(0,0,0,0)",
+        "color-overlay": "#e9edf0",
+        "color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "margin-top": 28,
+        "margin-bottom": 88
+      }
+    },
+    "image_with_text_UWXFBn": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_ai7CXj": {
+          "type": "heading",
+          "settings": {
+            "heading": "WHY IT WORKS",
+            "disable_on_mobile": false,
+            "size_heading": 190,
+            "size_heading_mobile": 200
+          }
+        },
+        "text_j4pqH6": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong><br/>REASON 1</strong><br/>Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi.<br/><br/></p><p><strong>REASON 2</strong><br/>Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi.<br/><br/></p><p><strong>REASON 3</strong><br/>Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi.<br/><br/></p><p><strong>REASON 4</strong><br/>Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi.</p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_ai7CXj",
+        "text_j4pqH6"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "image_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": false,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 500,
+        "mobile_fixed_height": 500,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_image": "shopify://shop_images/PIP-Product_Size_A_2-Desktop.jpg",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_image": "shopify://shop_images/PIP-Product_Size_A_2-Mobile.jpg",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 60,
+        "margin-bottom": 60
+      }
+    },
+    "image_banner_aWdJzc": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_wLeDJq": {
+          "type": "heading",
+          "settings": {
+            "heading": "[ FPO ]",
+            "disable_on_mobile": false,
+            "size_heading": 140,
+            "size_heading_mobile": 120
+          }
+        }
+      },
+      "block_order": [
+        "heading_wLeDJq"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "heading": "",
+        "full-width-enabled": true,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "desktop_image": "shopify://shop_images/Screenshot_2025-09-18_at_11.39.09_AM.png",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_vertical_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "color-heading": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "text-container-color": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "margin-top": 20,
+        "margin-bottom": 60
+      }
+    },
+    "grid_view_xFWEcH": {
+      "type": "grid-view",
+      "blocks": {
+        "image_YGt6dM": {
+          "type": "image",
+          "settings": {
+            "heading": "",
+            "heading_disable_on_mobile": false,
+            "size_heading": 150,
+            "size_heading_mobile": 100,
+            "text": "",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "button_link_in_new_window": false,
+            "color-body-text": "#ffffff",
+            "color-overlay": "#151515",
+            "color-overlay-opacity": 0,
+            "desktop_image": "shopify://shop_images/PIP-Product_Size_A_4a.jpg",
+            "desktop_text_vertical_position": "center",
+            "desktop_text_horizontal_position": "center",
+            "mobile_text_vertical_position": "center",
+            "mobile_text_horizontal_position": "center"
+          }
+        },
+        "image_jb94HV": {
+          "type": "image",
+          "settings": {
+            "heading": "",
+            "heading_disable_on_mobile": false,
+            "size_heading": 150,
+            "size_heading_mobile": 100,
+            "text": "",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "button_link_in_new_window": false,
+            "color-body-text": "#ffffff",
+            "color-overlay": "#151515",
+            "color-overlay-opacity": 4,
+            "desktop_image": "shopify://shop_images/PIP-Product_Size_A_4b.jpg",
+            "desktop_text_vertical_position": "center",
+            "desktop_text_horizontal_position": "center",
+            "mobile_text_vertical_position": "center",
+            "mobile_text_horizontal_position": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_YGt6dM",
+        "image_jb94HV"
+      ],
+      "name": "t:sections.grid-view.settings.presets.name",
+      "settings": {
+        "title": "Just Two Ingredients. No B.S.",
+        "swipe_on_mobile": false,
+        "full-width-enabled": false,
+        "image_ratio": "adapt",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 40,
+        "margin-bottom": 60
+      }
+    },
+    "featured_collection_jTk9jw": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "title": "FREQUENTLY BOUGHT WITH",
+        "disable_on_mobile": false,
+        "hide_empty_section": false,
+        "collection": "best-sellers-1",
+        "product_list": [],
+        "products_to_show": 4,
+        "enable_stack_products": false,
+        "show_view_all": true,
+        "button_select": "primary",
+        "number_of_column_desktop": 4,
+        "spacing_desktop": "24",
+        "make_products_full_width": false,
+        "number_of_column_mobile": 2.1,
+        "spacing_mobile": "16",
+        "text_alignment": "left",
+        "image_ratio": "square",
+        "show_video": false,
+        "show_secondary_image": false,
+        "show_vendor": true,
+        "show_product_rating": true,
+        "enable_quick_add_button": false,
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 40
+      }
+    },
+    "rich_text_YNTiwp": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_YBFJTc": {
+          "type": "heading",
+          "settings": {
+            "heading": "Sovereign Silver Versus The Rest",
+            "disable_on_mobile": false,
+            "size_heading": 180,
+            "size_heading_mobile": 200
+          }
+        },
+        "text_zhcg9r": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_YBFJTc",
+        "text_zhcg9r"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 0
+      }
+    },
+    "pagefly_section_YPn4Fe": {
+      "type": "pagefly-section",
+      "name": "PageFly Section",
+      "settings": {
+        "section_id": "pf-951b4642"
+      }
+    },
+    "multicolumn_kWhP9d": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_bJ3tEr": {
+          "type": "column",
+          "settings": {
+            "heading": "",
+            "heading_disable_on_mobile": false,
+            "text": "<p>Ultra-fine and equally spaced particles that stay active and suspended, giving your body maximum absorption and your immune system reliable support.</p>",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "button_link_in_new_window": false,
+            "desktop_image": "shopify://shop_images/Comparison_SS_ce97e2af-50a1-4f84-b044-057f7f4164b4.png"
+          }
+        },
+        "column_CfEaQ9": {
+          "type": "column",
+          "settings": {
+            "heading": "",
+            "heading_disable_on_mobile": false,
+            "text": "<p>Silver products without a positive charge clump together, leaving your body with little active silver to use.</p>",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "button_link_in_new_window": false,
+            "desktop_image": "shopify://shop_images/Comparison_Brand_A.png"
+          }
+        },
+        "column_gJGp6W": {
+          "type": "column",
+          "settings": {
+            "heading": "",
+            "heading_disable_on_mobile": false,
+            "text": "<p>Unrefined silver particles have far less surface area for your body to use. Without a positive charge, they also fall out of suspension faster, offering little benefit to your body.</p>",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "button_link_in_new_window": false,
+            "desktop_image": "shopify://shop_images/Comparison_Brand_B.png"
+          }
+        }
+      },
+      "block_order": [
+        "column_bJ3tEr",
+        "column_CfEaQ9",
+        "column_gJGp6W"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".hero__overlay__content {background-color: #23272a; padding: 20px 15px; justify-content: center; min-height: 160px; border-radius: 15px;}",
+        ".hero__overlay__content p {font-size: 15px;}",
+        ".hero__overlay__content h2 {font-size: 24px;}"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "heading": "",
+        "swipe_on_mobile": false,
+        "full-width-enabled": false,
+        "image_ratio": "adapt",
+        "column_alignment": "center",
+        "size_heading": 120,
+        "size_heading_mobile": 100,
+        "color-body-text": "#fbfbfb",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 20
+      }
+    },
+    "slideshow_4cWCkV": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_QA6tC7": {
+          "type": "slide",
+          "settings": {
+            "subheading": "",
+            "subheading_disable_on_mobile": false,
+            "heading": "Sovereign Silver",
+            "heading_disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100,
+            "text": "<p>Ultra-fine and equally spaced particles that stay active and suspended, giving your body maximum absorption and your immune system reliable support.</p>",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "second_button_select": "primary",
+            "second_button_label": "",
+            "button_disable_on_mobile_second": false,
+            "second_button_link": "",
+            "color-body-text": "rgba(0,0,0,0)",
+            "color-overlay": "rgba(0,0,0,0)",
+            "color-overlay-opacity": 0,
+            "desktop_image": "shopify://shop_images/Comparison_Desktop_-_SS.png",
+            "desktop_text_vertical_position": "center",
+            "desktop_text_horizontal_position": "right",
+            "mobile_image": "shopify://shop_images/Comparison_Mobile_-_SS.png",
+            "mobile_text_vertical_position": "bottom",
+            "mobile_text_horizontal_position": "center",
+            "out-background-color": "rgba(0,0,0,0)",
+            "out-text-color": "rgba(0,0,0,0)"
+          }
+        },
+        "slide_gT74tb": {
+          "type": "slide",
+          "settings": {
+            "subheading": "",
+            "subheading_disable_on_mobile": false,
+            "heading": "Brand A",
+            "heading_disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100,
+            "text": "<p>Ultra-fine and equally spaced particles that stay active and suspended, giving your body maximum absorption and your immune system reliable support.</p>",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "second_button_select": "primary",
+            "second_button_label": "",
+            "button_disable_on_mobile_second": false,
+            "second_button_link": "",
+            "color-body-text": "rgba(0,0,0,0)",
+            "color-overlay": "rgba(0,0,0,0)",
+            "color-overlay-opacity": 0,
+            "desktop_image": "shopify://shop_images/Comparison_Desktop_-_Activation_Products.jpg",
+            "desktop_text_vertical_position": "center",
+            "desktop_text_horizontal_position": "right",
+            "mobile_image": "shopify://shop_images/Comparison_Mobile_-_Activation_Products.jpg",
+            "mobile_text_vertical_position": "bottom",
+            "mobile_text_horizontal_position": "center",
+            "out-background-color": "rgba(0,0,0,0)",
+            "out-text-color": "rgba(0,0,0,0)"
+          }
+        },
+        "slide_JngMpX": {
+          "type": "slide",
+          "settings": {
+            "subheading": "",
+            "subheading_disable_on_mobile": false,
+            "heading": "Brand B",
+            "heading_disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100,
+            "text": "<p>Unrefined silver particles have far less surface area for your body to use. Without a positive charge, they also fall out of suspension faster, offering little benefit to your body.</p>",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "second_button_select": "primary",
+            "second_button_label": "",
+            "button_disable_on_mobile_second": false,
+            "second_button_link": "",
+            "color-body-text": "rgba(0,0,0,0)",
+            "color-overlay": "rgba(0,0,0,0)",
+            "color-overlay-opacity": 0,
+            "desktop_image": "shopify://shop_images/Comparison_Desktop_-_ASAP.jpg",
+            "desktop_text_vertical_position": "center",
+            "desktop_text_horizontal_position": "right",
+            "mobile_image": "shopify://shop_images/Comparison_Mobile_-_ASAP.jpg",
+            "mobile_text_vertical_position": "bottom",
+            "mobile_text_horizontal_position": "center",
+            "out-background-color": "rgba(0,0,0,0)",
+            "out-text-color": "rgba(0,0,0,0)"
+          }
+        },
+        "slide_QGJkfk": {
+          "type": "slide",
+          "settings": {
+            "subheading": "",
+            "subheading_disable_on_mobile": false,
+            "heading": "Brand C",
+            "heading_disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100,
+            "text": "<p>Unrefined silver particles have far less surface area for your body to use. Without a positive charge, they also fall out of suspension faster, offering little benefit to your body.</p>",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "second_button_select": "primary",
+            "second_button_label": "",
+            "button_disable_on_mobile_second": false,
+            "second_button_link": "",
+            "color-body-text": "rgba(0,0,0,0)",
+            "color-overlay": "rgba(0,0,0,0)",
+            "color-overlay-opacity": 0,
+            "desktop_image": "shopify://shop_images/Comparison_Desktop_-_Naturally_Sourced.jpg",
+            "desktop_text_vertical_position": "center",
+            "desktop_text_horizontal_position": "right",
+            "mobile_image": "shopify://shop_images/Comparison_Mobile_-_Naturally_Sourced.jpg",
+            "mobile_text_vertical_position": "bottom",
+            "mobile_text_horizontal_position": "center",
+            "out-background-color": "rgba(0,0,0,0)",
+            "out-text-color": "rgba(0,0,0,0)"
+          }
+        },
+        "slide_9cEDNa": {
+          "type": "slide",
+          "settings": {
+            "subheading": "",
+            "subheading_disable_on_mobile": false,
+            "heading": "Brand D",
+            "heading_disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100,
+            "text": "<p>Unrefined silver particles have far less surface area for your body to use. Without a positive charge, they also fall out of suspension faster, offering little benefit to your body.</p>",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "second_button_select": "primary",
+            "second_button_label": "",
+            "button_disable_on_mobile_second": false,
+            "second_button_link": "",
+            "color-body-text": "rgba(0,0,0,0)",
+            "color-overlay": "rgba(0,0,0,0)",
+            "color-overlay-opacity": 0,
+            "desktop_image": "shopify://shop_images/Comparison_Desktop_-_Silver_Wings.jpg",
+            "desktop_text_vertical_position": "center",
+            "desktop_text_horizontal_position": "right",
+            "mobile_image": "shopify://shop_images/Comparison_Mobile_-_Silver_Wings.jpg",
+            "mobile_text_vertical_position": "bottom",
+            "mobile_text_horizontal_position": "center",
+            "out-background-color": "rgba(0,0,0,0)",
+            "out-text-color": "rgba(0,0,0,0)"
+          }
+        }
+      },
+      "block_order": [
+        "slide_QA6tC7",
+        "slide_gT74tb",
+        "slide_JngMpX",
+        "slide_QGJkfk",
+        "slide_9cEDNa"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".hero__overlay__content {background-color: #23272a; padding: 35px 35px; min-height: 160px; border-radius: 15px; text-align: left;}",
+        ".hero__title {width: 100%; text-align: left;}",
+        "@media screen and (min-width: 1024px) and (max-width: 1540px) {.hero__overlay__content {padding: 20px 20px; width: 550px; }}"
+      ],
+      "name": "t:sections.slideshow.settings.presets.name",
+      "settings": {
+        "heading": "",
+        "full-width-enabled": true,
+        "auto-rotate": true,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "heading_color": "rgba(0,0,0,0)",
+        "text_color": "#fbfbfb",
+        "background_color": "rgba(0,0,0,0)",
+        "out_hero_mobile": false,
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "rich_text_feQ9rh": {
+      "type": "rich-text",
+      "blocks": {
+        "button_6pGDd4": {
+          "type": "button",
+          "settings": {
+            "button_select": "primary",
+            "button_label": "Download Guide",
+            "button_link": "https://cdn.shopify.com/s/files/1/0601/9966/5749/files/SS_Comparison_Tool.pdf?v=1759770697",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "button_6pGDd4"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 16
+      }
+    },
+    "rich_text_nmXYG7": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_GBWfcR": {
+          "type": "heading",
+          "settings": {
+            "heading": "HAVE A QUESTION?",
+            "disable_on_mobile": false,
+            "size_heading": 250,
+            "size_heading_mobile": 200
+          }
+        }
+      },
+      "block_order": [
+        "heading_GBWfcR"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "#ffffff",
+        "background_color": "#151515",
+        "margin-top": 8,
+        "margin-bottom": 0
+      }
+    },
+    "collapsible_menu_iP8MAX": {
+      "type": "collapsible_menu",
+      "blocks": {
+        "collapsible_tab_GRAiLC": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Question 1",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. </p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_8jVYX4": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Question 2",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. </p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_thJTg6": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Question 3",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. </p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_JGiNyq": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Question 4",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. </p>",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "collapsible_tab_RfnQwP": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Question 5",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. </p>",
+            "page": "",
+            "icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_tab_GRAiLC",
+        "collapsible_tab_8jVYX4",
+        "collapsible_tab_thJTg6",
+        "collapsible_tab_JGiNyq",
+        "collapsible_tab_RfnQwP"
+      ],
+      "custom_css": [
+        ".wt-collapse__trigger__title {font-size: 22px; color: #eaedf0; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: bold;}",
+        "@media only screen and (max-width: 500px) {.wt-collapse__trigger__title {font-size: 18px; }}"
+      ],
+      "name": "t:sections.collapsible_menu.presets.name",
+      "settings": {
+        "color-body-text": "#ffffff",
+        "background_color": "#151515",
+        "compact-size-enabled": true,
+        "margin-top": 20,
+        "margin-bottom": 56
+      }
+    },
+    "newsletter_7EnP7X": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_aVNgK6": {
+          "type": "heading",
+          "settings": {
+            "heading": "JOIN THE MOVEMENT",
+            "heading_disable_on_mobile": false,
+            "size_heading": 200,
+            "size_heading_mobile": 180
+          }
+        },
+        "paragraph_j9hGie": {
+          "type": "paragraph",
+          "settings": {
+            "paragraph": "<p>Get early access to new products, exclusive offers and 20% off your first order when you sign up.</p>",
+            "text_disable_on_mobile": false
+          }
+        },
+        "email_form_97bUKf": {
+          "type": "email_form",
+          "settings": {
+            "button_select": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_aVNgK6",
+        "paragraph_j9hGie",
+        "email_form_97bUKf"
+      ],
+      "settings": {
+        "color-body-text": "#151515",
+        "background_color": "#ffffff",
+        "margin-top": 100,
+        "margin-bottom": 100
+      }
+    },
+    "grid_view_mjTWTz": {
+      "type": "grid-view",
+      "blocks": {
+        "image_bxqxGj": {
+          "type": "image",
+          "settings": {
+            "heading": "",
+            "heading_disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100,
+            "text": "",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "button_link_in_new_window": false,
+            "color-body-text": "rgba(0,0,0,0)",
+            "color-overlay": "rgba(0,0,0,0)",
+            "color-overlay-opacity": 0,
+            "desktop_image": "shopify://shop_images/Logo_Left.png",
+            "desktop_text_vertical_position": "center",
+            "desktop_text_horizontal_position": "center",
+            "mobile_image": "shopify://shop_images/Logo_Right_v2.png",
+            "mobile_text_vertical_position": "center",
+            "mobile_text_horizontal_position": "center"
+          }
+        },
+        "image_4FFCNw": {
+          "type": "image",
+          "settings": {
+            "heading": "",
+            "heading_disable_on_mobile": true,
+            "size_heading": 100,
+            "size_heading_mobile": 100,
+            "text": "",
+            "text_disable_on_mobile": true,
+            "button_select": "primary",
+            "button_label": "",
+            "button_disable_on_mobile": true,
+            "button_link": "",
+            "button_link_in_new_window": false,
+            "color-body-text": "rgba(0,0,0,0)",
+            "color-overlay": "rgba(0,0,0,0)",
+            "color-overlay-opacity": 100,
+            "desktop_image": "shopify://shop_images/Solid_BG_7864c57e-555d-4596-a2a7-645d4c10ee05.png",
+            "desktop_text_vertical_position": "center",
+            "desktop_text_horizontal_position": "center",
+            "mobile_image": "shopify://shop_images/Solid_BG_Mobile_b6dbdb3b-91b1-4e31-9315-6e7aaf4bc8ab.png",
+            "mobile_text_vertical_position": "center",
+            "mobile_text_horizontal_position": "center"
+          }
+        },
+        "image_RUYFPJ": {
+          "type": "image",
+          "settings": {
+            "heading": "",
+            "heading_disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100,
+            "text": "",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "button_link_in_new_window": false,
+            "color-body-text": "rgba(0,0,0,0)",
+            "color-overlay": "rgba(0,0,0,0)",
+            "color-overlay-opacity": 0,
+            "desktop_image": "shopify://shop_images/Ultimate_Refinement_acccaa56-4d5e-42f2-9ce2-0085707b94f7.png",
+            "desktop_text_vertical_position": "center",
+            "desktop_text_horizontal_position": "center",
+            "mobile_text_vertical_position": "center",
+            "mobile_text_horizontal_position": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_bxqxGj",
+        "image_4FFCNw",
+        "image_RUYFPJ"
+      ],
+      "disabled": true,
+      "name": "t:sections.grid-view.settings.presets.name",
+      "settings": {
+        "title": "",
+        "swipe_on_mobile": false,
+        "full-width-enabled": false,
+        "image_ratio": "adapt",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#f7f7f7",
+        "margin-top": 16,
+        "margin-bottom": 0
+      }
+    },
+    "separator_TaPBbw": {
+      "type": "separator",
+      "disabled": true,
+      "custom_css": [
+        ".wt-separator {background-color: #f7f7f7;}"
+      ],
+      "name": "t:sections.separator.presets.name",
+      "settings": {
+        "heading": "",
+        "show-separator-line": true,
+        "full-width-line": true,
+        "color-background": "#717171",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    }
+  },
+  "order": [
+    "breadcrumbs",
+    "main",
+    "rich_text_RzLNRr",
+    "benefits_product_WCP8AT",
+    "image_with_text_UWXFBn",
+    "image_banner_aWdJzc",
+    "grid_view_xFWEcH",
+    "featured_collection_jTk9jw",
+    "rich_text_YNTiwp",
+    "pagefly_section_YPn4Fe",
+    "multicolumn_kWhP9d",
+    "slideshow_4cWCkV",
+    "rich_text_feQ9rh",
+    "rich_text_nmXYG7",
+    "collapsible_menu_iP8MAX",
+    "newsletter_7EnP7X",
+    "grid_view_mjTWTz",
+    "separator_TaPBbw"
+  ]
+}

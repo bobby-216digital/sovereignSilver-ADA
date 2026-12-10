@@ -1,0 +1,141 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "header",
+  "name": "Header Group",
+  "sections": {
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement_pHd987": {
+          "type": "announcement",
+          "settings": {
+            "text": "Get 20% off when you buy two or more bottles (all sizes 32 oz and under). Plus save 10% on 64 oz bottles with purchase of any additional item.​​",
+            "link": ""
+          }
+        },
+        "announcement_YnK6g6": {
+          "type": "announcement",
+          "disabled": true,
+          "settings": {
+            "text": "Free Shipping Over $50! Returns are always on us.",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement_pHd987",
+        "announcement_YnK6g6"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "#wt-announcement__container {font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif; text-transform: uppercase; letter-spacing: 4px;}"
+      ],
+      "settings": {
+        "marquee": true,
+        "animation_speed": "150",
+        "checkbox_close_announcement": false,
+        "color-body-text": "#fbfbfb",
+        "background_color": "#262626"
+      }
+    },
+    "header": {
+      "type": "page-header",
+      "blocks": {
+        "column_mPqUgw": {
+          "type": "column",
+          "settings": {
+            "title": "Test",
+            "promo_section_width": 4,
+            "heading_1": "",
+            "text_1": "",
+            "link_1": "shopify://collections/all",
+            "heading_2": "",
+            "text_2": "",
+            "link_2": "shopify://blogs/copper",
+            "heading_3": "",
+            "text_3": "",
+            "link_3": "",
+            "heading_4": "",
+            "text_4": "",
+            "link_4": "",
+            "heading_5": "",
+            "text_5": "",
+            "link_5": "",
+            "heading_6": "",
+            "text_6": "",
+            "link_6": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_mPqUgw"
+      ],
+      "custom_css": [
+        "span {font-size: 20px;}",
+        ".wt-page-nav-mega__decorated {}"
+      ],
+      "settings": {
+        "layout": "option_4",
+        "sticky_header": true,
+        "sticky_header_always": true,
+        "header_bg_opacity": 100,
+        "header_bg_blur": 15,
+        "header_always_blurred": false,
+        "show_line_separator": false,
+        "show_shadow": false,
+        "logo": "shopify://shop_images/Sovereign_Silver.svg",
+        "large_screen_logo_width": 120,
+        "mobile_screen_logo_width": 90,
+        "menu": "mw-main-menu",
+        "teaser_menu": "mw-teasermenu",
+        "mobile_footer_menu": "mw-footer-menu",
+        "transparent_logo": "shopify://shop_images/SS_Logo.png",
+        "transparent_header_color": "#fbfbfb",
+        "show_country_selector": false,
+        "show_country_selector_label": false,
+        "show_country_selector_flag": false,
+        "show_language_selector": false,
+        "drawer_title": "",
+        "typing_search": "Find a product...",
+        "suggestions_title": "",
+        "suggestions_menu": ""
+      }
+    },
+    "page_header_logo_banner_EA93Y3": {
+      "type": "page-header-logo-banner",
+      "custom_css": [
+        "p {letter-spacing: 5px;}",
+        "@media only screen and (max-width: 500px) {img {width: 130%; } p {letter-spacing: 1px; }}"
+      ],
+      "name": "Logo banner for transparent header",
+      "settings": {
+        "logo_image": "shopify://shop_images/SS_Logo_Padding_63a06a29-662f-4e4a-b928-75dacade8e15.png",
+        "video_hosted": "shopify://files/videos/Sovereign Silver header video - 1920 x 1080.mp4",
+        "video_hosted_mobile": "shopify://files/videos/Sovereign Silver Header_720x1280.mp4",
+        "show_play_pause_button": true,
+        "additional_text": "START YOUR JOURNEY",
+        "button_style": "link",
+        "button_label": "",
+        "button_disable_on_mobile": false,
+        "button_link": "",
+        "button_link_in_new_window": false,
+        "color-body-text": "#ffffff",
+        "color-overlay": "#151515",
+        "color-overlay-opacity": 0
+      }
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "header",
+    "page_header_logo_banner_EA93Y3"
+  ]
+}

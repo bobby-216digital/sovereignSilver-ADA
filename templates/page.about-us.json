@@ -1,0 +1,765 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "compact-size-enabled": true,
+        "size_heading": 140,
+        "size_heading_mobile": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-bg-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "margin-top": 40,
+        "margin-bottom": 0
+      }
+    },
+    "b0118af0-7eaf-42de-8ebe-2bacbdcdac45": {
+      "type": "background-video",
+      "blocks": {
+        "template--16408320606408__b0118af0-7eaf-42de-8ebe-2bacbdcdac45-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "About Us",
+            "disable_on_mobile": false,
+            "size_heading": 360,
+            "size_heading_mobile": 180
+          }
+        }
+      },
+      "block_order": [
+        "template--16408320606408__b0118af0-7eaf-42de-8ebe-2bacbdcdac45-heading-1"
+      ],
+      "custom_css": [
+        "h2 {text-shadow: -3px 3px 4px black;}"
+      ],
+      "settings": {
+        "heading": "",
+        "full-width-enabled": true,
+        "video_hosted": "shopify://files/videos/silver loop.mp4",
+        "autoplay": true,
+        "video_controls": false,
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "original_ratio": "fixed_height",
+        "desktop_fixed_height": 400,
+        "mobile_fixed_height": 200,
+        "color-body-heading": "rgba(0,0,0,0)",
+        "color-overlay": "#23272a",
+        "color-overlay-opacity": 50,
+        "color-body-text": "#ffffff",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "1778038b-a0c4-48d6-9085-3312ff830b43": {
+      "type": "rich-text",
+      "blocks": {
+        "template--16408320606408__1778038b-a0c4-48d6-9085-3312ff830b43-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>our purpose</p>",
+            "disable_on_mobile": false
+          }
+        },
+        "template--16408320606408__1778038b-a0c4-48d6-9085-3312ff830b43-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "WE SUPERCHARGE YOUR JOURNEY TO HEALTH SOVEREIGNTY",
+            "disable_on_mobile": false,
+            "size_heading": 180,
+            "size_heading_mobile": 100
+          }
+        },
+        "template--16408320606408__1778038b-a0c4-48d6-9085-3312ff830b43-button-1": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_select": "primary",
+            "button_label": "Button label",
+            "button_link": "/",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "template--16408320606408__1778038b-a0c4-48d6-9085-3312ff830b43-text-1",
+        "template--16408320606408__1778038b-a0c4-48d6-9085-3312ff830b43-heading-1",
+        "template--16408320606408__1778038b-a0c4-48d6-9085-3312ff830b43-button-1"
+      ],
+      "custom_css": [
+        ".hero__text {font-size: 18px; color: #262626;}"
+      ],
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 40,
+        "margin-bottom": 36
+      }
+    },
+    "image_with_text_NLYtFD": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_VeYUca": {
+          "type": "heading",
+          "settings": {
+            "heading": "our story",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "subheading_L8zRT3": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "A story too important to keep to ourselves",
+            "subheading_disable_on_mobile": false
+          }
+        },
+        "text_HfVwGx": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our family’s mission has always been simple but relentless: to empower people to take control of their own health.<br/><br/>In 1999, Stephen Quinto took a breakthrough to market. Through persistence, curiosity, and conviction in over the 3 years prior, he unlocked the true potential of one of nature’s oldest healing elements — silver — essentially cracking the code on a century-old technology. What began as a pursuit of its true essence became a movement for Health Sovereignty.<br/><br/>Today, his sons carry that mission forward through Sovereign Silver® and the Sovereign Naturals® family, creating nature-based remedies, perfected by science, to help people everywhere live freely, fully, and on their own terms.<br/><br/>We believe health freedom isn’t a privilege — it’s a birthright.<br/><br/></p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_Yma3C4": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_select": "primary",
+            "button_label": "EXPLORE THE SCIENCE",
+            "button_link": "shopify://pages/about-us-2",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_VeYUca",
+        "subheading_L8zRT3",
+        "text_HfVwGx",
+        "button_Yma3C4"
+      ],
+      "custom_css": [
+        ".hero__subheading {font-size: 40px; margin: 0px 0px 20px 0;}",
+        ".hero__title {color: #262626; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: var(--font-base-weight); font-size: 20px;}",
+        "p {font-size: 18px;}",
+        "@media only screen and (max-width: 500px) {h2 {font-size: 1.5em; } p {font-size: 1em; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "image_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": true,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_image": "shopify://shop_images/Our_Story_c723a607-c705-426d-8f29-d724cd013fa0.jpg",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "image_with_text_Tqq4ND": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_xfkiYh": {
+          "type": "heading",
+          "settings": {
+            "heading": "our rise",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "subheading_iXgJUb": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "Built on belief. proven by results.",
+            "subheading_disable_on_mobile": false
+          }
+        },
+        "text_YftzVk": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We built this company the hard way — by earning every believer, every shelf, every bottle. From small, mom-and-pop health shops to becoming the #1-selling silver supplement on Amazon, our success wasn’t inherited. It was fought for.<br/><br/>But we didn’t stop with silver. The same drive that made Sovereign Silver® a trusted name inspired the creation of Sovereign Copper® — supporting energy, recovery, and performance at the cellular level. And soon, Sovereign Gold® will continue that journey, expanding elemental wellness into a new era of vitality.<br/><br/>Each product is proof that when passion meets purpose, innovation follows — and purity always prevails.<br/><br/></p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_Nz84y9": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_select": "primary",
+            "button_label": "EXPLORE THE SCIENCE",
+            "button_link": "shopify://pages/about-us-2",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_xfkiYh",
+        "subheading_iXgJUb",
+        "text_YftzVk",
+        "button_Nz84y9"
+      ],
+      "custom_css": [
+        ".hero__subheading {font-size: 40px; margin: 0px 0px 20px 0;}",
+        ".hero__title {color: #262626; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: var(--font-base-weight); font-size: 20px;}",
+        "p {font-size: 18px;}",
+        "@media only screen and (max-width: 500px) {h2 {font-size: 1.5em; } p {font-size: 1em; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "text_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": true,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 480,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_image": "shopify://shop_images/Our_History_38619213-c0fe-415d-94f8-fe45f0975207.jpg",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "image_with_text_iki64V": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_BYBAht": {
+          "type": "heading",
+          "settings": {
+            "heading": "our legacy",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "subheading_aFNk86": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "Family made. Purpose-built.",
+            "subheading_disable_on_mobile": false
+          }
+        },
+        "text_edRew4": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We’re the next generation — the Quinto brothers — raised on grit, guided by purpose, and driven by a belief that health belongs to everyone. Inspired by our father’s determination and our mother’s faith in nature, we lead with that same relentless spirit.<br/><br/>This isn’t just a business. It’s a calling. Every day, we stand for those who refuse to compromise. Every product we make is an act of defiance against the ordinary — a promise to protect what’s pure and to keep pushing the boundaries of what’s possible.</p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_gmMVKa": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_select": "primary",
+            "button_label": "EXPLORE THE SCIENCE",
+            "button_link": "shopify://pages/about-us-2",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_BYBAht",
+        "subheading_aFNk86",
+        "text_edRew4",
+        "button_gmMVKa"
+      ],
+      "custom_css": [
+        ".hero__subheading {font-size: 40px; margin: 0px 0px 20px 0;}",
+        ".hero__title {color: #262626; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: var(--font-base-weight); font-size: 20px;}",
+        "p {font-size: 18px;}",
+        "@media only screen and (max-width: 500px) {h2 {font-size: 1.5em; } p {font-size: 1em; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "image_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": true,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_image": "shopify://shop_images/Our_Founders_9479d3a8-891b-404e-8b92-67268edfac63.jpg",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "pagefly_section_PUXxpF": {
+      "type": "pagefly-section",
+      "disabled": true,
+      "name": "PageFly Section",
+      "settings": {
+        "section_id": "pf-dfd7f0d3"
+      }
+    },
+    "pagefly_section_FNthTL": {
+      "type": "pagefly-section",
+      "disabled": true,
+      "name": "PageFly Section",
+      "settings": {
+        "section_id": "pf-47af16ed"
+      }
+    },
+    "pagefly_section_4imbdw": {
+      "type": "pagefly-section",
+      "disabled": true,
+      "name": "PageFly Section",
+      "settings": {
+        "section_id": "pf-7efabe03"
+      }
+    },
+    "image_banner_rP4kb4": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_9tAVgn": {
+          "type": "heading",
+          "settings": {
+            "heading": "certifications",
+            "disable_on_mobile": false,
+            "size_heading": 180,
+            "size_heading_mobile": 190
+          }
+        },
+        "text_i46Xjn": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Sovereign Silver is committed to purity, safety, and quality you can trust. These respected seals of approval reassure consumers that every product is made with integrity and backed by the highest industry standards.</p>",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_9tAVgn",
+        "text_i46Xjn"
+      ],
+      "custom_css": [],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "heading": "",
+        "full-width-enabled": true,
+        "slide_height": "fixed_height",
+        "desktop_fixed_height": 600,
+        "mobile_fixed_height": 400,
+        "desktop_image": "shopify://shop_images/Certifcations_Desktop.jpg",
+        "desktop_text_vertical_position": "top",
+        "desktop_text_horizontal_position": "center",
+        "mobile_image": "shopify://shop_images/Certifcations_Mobile.jpg",
+        "mobile_text_vertical_position": "top",
+        "mobile_text_horizontal_position": "center",
+        "color-heading": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "#ffffff",
+        "text-container-color": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "pagefly_section_7jMGn3": {
+      "type": "pagefly-section",
+      "disabled": true,
+      "name": "PageFly Section",
+      "settings": {
+        "section_id": "pf-7602c569"
+      }
+    },
+    "image_with_text_jbzJzw": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_Cmxf9w": {
+          "type": "heading",
+          "settings": {
+            "heading": "our future",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "subheading_ddPDDA": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "Science that serves sovereignty.",
+            "subheading_disable_on_mobile": false
+          }
+        },
+        "text_maJ3Li": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Silver has always been more than a supplement: It’s a force of nature. It purifies water, powers technology, and protects life even in space. We’ve taken that same element and harnessed its intelligence for human wellness.<br/><br/>Now, we’re building on that legacy, advancing BIO-ACTIVE SILVER HYDROSOL™, expanding research into copper and gold, and developing elemental innovations that serve one purpose: to help people reclaim control of their health.<br/><br/>Because this is bigger than products. It’s a movement for Health Sovereignty — where nature and science stand together, and people everywhere rise to rule their own health.<br/><br/>We’re not just part of the change. We’re leading it.</p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_RbBj4L": {
+          "type": "button",
+          "settings": {
+            "button_select": "primary",
+            "button_label": "Learn More",
+            "button_link": "shopify://pages/technology",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_Cmxf9w",
+        "subheading_ddPDDA",
+        "text_maJ3Li",
+        "button_RbBj4L"
+      ],
+      "custom_css": [
+        ".hero__subheading {font-size: 40px; margin: 0px 0px 20px 0;}",
+        ".hero__title {color: #262626; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: var(--font-base-weight); font-size: 20px;}",
+        "p {font-size: 18px; margin-bottom: 20px;}",
+        "@media only screen and (max-width: 500px) {h2 {font-size: 1.5em; } p {font-size: 1em; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "text_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": true,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_image": "shopify://shop_images/Our_Science_818ff11b-fe43-40e4-a42e-7d5c9dd63b50.jpg",
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "multicolumn_fyN88U": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_eigxKK": {
+          "type": "column",
+          "settings": {
+            "heading": "Our History",
+            "heading_disable_on_mobile": false,
+            "text": "<p>Sovereign Silver was born from a simple belief: nature knows best. What started in 1966 a family man’s passion to create purer, more effective silver has grown into a movement to help people take charge of their health. For over 25 years, we’ve stayed true to our purpose: crafting silver you can trust, backed by science, powered by nature, and made with heart.  </p>",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "Learn More",
+            "button_disable_on_mobile": false,
+            "button_link": "shopify://pages/our-history",
+            "button_link_in_new_window": false
+          }
+        },
+        "column_GH3UTh": {
+          "type": "column",
+          "settings": {
+            "heading": "Our Founders",
+            "heading_disable_on_mobile": false,
+            "text": "<p>The Quinto brothers carry forward a legacy built on curiosity and conviction. Guided by their father’s pioneering spirit and their mother’s grounding wisdom, they’ve transformed a family vision into a mission to empower health sovereignty for all. Together, they lead Sovereign Silver with passion, purpose, and an unshakable belief that nature gives us the power to take control of our health. </p>",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "Learn More",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "button_link_in_new_window": false
+          }
+        }
+      },
+      "block_order": [
+        "column_eigxKK",
+        "column_GH3UTh"
+      ],
+      "disabled": true,
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "heading": "",
+        "swipe_on_mobile": false,
+        "full-width-enabled": false,
+        "image_ratio": "adapt",
+        "column_alignment": "center",
+        "size_heading": 100,
+        "size_heading_mobile": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "image_with_text_bTC7J4": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_EVEHMF": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our Labs",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_VY8YVk": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Inside our 56,000 sq custom-designed, GMP-certified facility, our scientists use advanced technology—from electron microscopes to pharmaceutical-grade water systems—to ensure every product meets the highest standards of quality.</p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_H3c498": {
+          "type": "button",
+          "settings": {
+            "button_select": "primary",
+            "button_label": "EXPLORE OUR LABS",
+            "button_link": "shopify://pages/about-us-2",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_EVEHMF",
+        "text_VY8YVk",
+        "button_H3c498"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "h2 {color: #737c16; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: var(--font-base-weight); font-size: 15px;}",
+        "p {font-size: 22px;}",
+        "@media only screen and (max-width: 500px) {h2 {font-size: 1.5em; } p {font-size: 1em; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "text_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": true,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "image_with_text_WEwCYL": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_jwTgdz": {
+          "type": "heading",
+          "settings": {
+            "heading": "Sovereign Naturals Careers",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_8jmgkq": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Build your career with a company that stands for health sovereignty. At Sovereign Naturals®, we combine nature and science to empower better health for all. Join our team and help shape a movement of natural healing and personal health choice. </p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_aiCjff": {
+          "type": "button",
+          "settings": {
+            "button_select": "primary",
+            "button_label": "EXPLORE CAREERS",
+            "button_link": "https://j.brt.mv/ax.do?refresh=true&portalGK=42441",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_jwTgdz",
+        "text_8jmgkq",
+        "button_aiCjff"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "h2 {color: #737c16; font-family: var(--font-base); font-style: var(--font-base-style); font-weight: var(--font-base-weight); font-size: 15px;}",
+        "p {font-size: 22px;}",
+        "@media only screen and (max-width: 500px) {h2 {font-size: 1.5em; } p {font-size: 1em; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "text_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": true,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "features_banner_Fd7fQ8": {
+      "type": "features-banner",
+      "blocks": {
+        "image_wKw7eQ": {
+          "type": "image",
+          "settings": {
+            "select_icon": "user",
+            "heading": "Reseller Opportunities",
+            "text": "<p>Natural Immunogenics’ team has grown to include experienced scientists, engineers, medical doctors, and regulatory and legal counsel, among other specialties. Our research and development remains focused in the colloidal chemistry arena since we pioneered an unprecedented form of colloidal silver in 1999.</p>",
+            "link": ""
+          }
+        },
+        "image_DTVe78": {
+          "type": "image",
+          "settings": {
+            "select_icon": "search",
+            "heading": "Sovereign Naturals Careers",
+            "text": "<p>Natural Immunogenics’ team has grown to include experienced scientists, engineers, medical doctors, and regulatory and legal counsel, among other specialties. Our research and development remains focused in the colloidal chemistry arena since we pioneered an unprecedented form of colloidal silver in 1999.</p>",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_wKw7eQ",
+        "image_DTVe78"
+      ],
+      "disabled": true,
+      "name": "t:sections.features-banner.settings.presets.name",
+      "settings": {
+        "heading": "",
+        "size_heading_mobile": 80,
+        "size_heading": 110,
+        "icon_width_mobile": 36,
+        "icon_width_desktop": 96,
+        "icon_layout": "center",
+        "columns_desktop": "2",
+        "icon_layout_mobile": "grid",
+        "color_body_icon": "rgba(0,0,0,0)",
+        "color_background_icon": "rgba(0,0,0,0)",
+        "color_body_text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 92,
+        "margin-bottom": 96
+      }
+    },
+    "newsletter_E3VEMQ": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_y9KJXQ": {
+          "type": "heading",
+          "settings": {
+            "heading": "Get 20% off your first order",
+            "heading_disable_on_mobile": false,
+            "size_heading": 200,
+            "size_heading_mobile": 180
+          }
+        },
+        "paragraph_3c8Jmq": {
+          "type": "paragraph",
+          "settings": {
+            "paragraph": "<p>Get early access to new products, exclusive offers, and smarter ways to RULE YOUR HEALTH.</p>",
+            "text_disable_on_mobile": false
+          }
+        },
+        "email_form_6gARHW": {
+          "type": "email_form",
+          "settings": {
+            "button_select": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_y9KJXQ",
+        "paragraph_3c8Jmq",
+        "email_form_6gARHW"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color-body-text": "#151515",
+        "background_color": "#ffffff",
+        "margin-top": 100,
+        "margin-bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "b0118af0-7eaf-42de-8ebe-2bacbdcdac45",
+    "1778038b-a0c4-48d6-9085-3312ff830b43",
+    "image_with_text_NLYtFD",
+    "image_with_text_Tqq4ND",
+    "image_with_text_iki64V",
+    "pagefly_section_PUXxpF",
+    "pagefly_section_FNthTL",
+    "pagefly_section_4imbdw",
+    "image_banner_rP4kb4",
+    "pagefly_section_7jMGn3",
+    "image_with_text_jbzJzw",
+    "multicolumn_fyN88U",
+    "image_with_text_bTC7J4",
+    "image_with_text_WEwCYL",
+    "features_banner_Fd7fQ8",
+    "newsletter_E3VEMQ"
+  ]
+}
