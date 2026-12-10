@@ -54,7 +54,6 @@
 
 <div data-section-id="{{ section.id }}" class="{{ section_variant }}">
   <header
-    role="banner"
     class="collection__header collection__header--search {% if settings.animations %} scroll-trigger animate--slide-in {% endif %} {% if settings.disabled_animations_on_mobile %} disabled-on-mobile {% endif %}"
   >
     {%- if search.performed -%}
@@ -218,7 +217,7 @@
     {% endif %}
 
     <section id="ProductGridContainer" class="collection__body">
-      <div role="banner" class="collection__header"></div>
+      <div class="collection__header"></div>
 
       {% if settings.sticky_header %}
         <sticky-filters></sticky-filters>
@@ -254,6 +253,7 @@
                   type="checkbox"
                   id="grid-layout"
                   class="collection__mobile-layout-checkbox"
+                  aria-label="Grid Layout"
                   {% if section.settings.columns_mobile == '2' %}
                     checked
                   {% endif %}

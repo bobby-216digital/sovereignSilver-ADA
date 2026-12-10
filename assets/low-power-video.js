@@ -43,6 +43,8 @@ if (!customElements.get("low-power-video")) {
       }
 
       handlePlayPauseClick(e) {
+        // Another controller on this button already handled the click.
+        if (e.defaultPrevented) return;
         e.preventDefault();
         e.stopPropagation();
         if (!this.videos || !this.videos.length) return;

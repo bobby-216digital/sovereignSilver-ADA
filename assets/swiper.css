@@ -1180,3 +1180,8 @@ main .swiper-horizontal > .swiper-pagination-bullets {
   opacity: 0;
   width: 0;
 }
+
+.wt-slider__nav-btn::before,
+.wt-slider__nav-btn::after {
+  content: none !important;
+}

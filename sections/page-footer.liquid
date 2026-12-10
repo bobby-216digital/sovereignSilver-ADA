@@ -14,7 +14,7 @@
   {%- endfor -%}
 </style>
 
-<footer class="wt-footer">
+<footer class="wt-footer" role="contentinfo">
   <div class="wt-footer__body">
     {% for block in section.blocks %}
       <div class="wt-footer__block wt-footer__block--{{ block.type }}">
@@ -110,6 +110,7 @@
 
                 <div class="wt-newsletter__fieldset">
                   <input
+                    aria-label="{{ 'newsletter.label' | t }}"
                     title="Newsletter Input Field"
                     id="NewsletterForm--{{ section.id }}"
                     type="email"

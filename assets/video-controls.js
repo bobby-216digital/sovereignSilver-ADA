@@ -55,6 +55,8 @@ if (!customElements.get("video-controls")) {
         }
 
         togglePlayPause(e) {
+          // Another controller on this button already handled the click.
+          if (e.defaultPrevented) return;
           e.preventDefault();
           const videoElement = this.video;      
           

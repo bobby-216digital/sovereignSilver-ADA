@@ -40,7 +40,6 @@
 </script>
 
 <page-header
-  role="banner"
   id="header"
   class="
     wt-header
@@ -132,7 +131,7 @@
     {% if section.settings.layout == 'option_5' %}
       <div class="wt-header__nav-teaser wt-header__nav-teaser--full-menu">
         <mega-menu-section class="mega-menu">
-          <nav class="wt-page-nav-mega {% if section.settings.show_shadow %} wt-page-nav-mega--shadow{% endif %}">
+          <nav class="wt-page-nav-mega {% if section.settings.show_shadow %} wt-page-nav-mega--shadow{% endif %}" aria-label="Primary">
             {%- if section.settings.menu != blank -%}
               {% render 'mega-menu', menu: section.settings.menu, blocks: section.blocks %}
             {%- endif -%}
@@ -455,7 +454,7 @@
     </div>
 
     <mega-menu-section class="mega-menu">
-      <nav class="wt-page-nav-mega {% if section.settings.show_shadow %} wt-page-nav-mega--shadow{% endif %}">
+      <nav class="wt-page-nav-mega {% if section.settings.show_shadow %} wt-page-nav-mega--shadow{% endif %}" aria-label="Menu">
         {%- if section.settings.menu != blank -%}
           {% render 'mega-menu', menu: section.settings.menu, blocks: section.blocks %}
         {%- endif -%}

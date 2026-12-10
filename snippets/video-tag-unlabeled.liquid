@@ -1,0 +1,16 @@
+{%- comment -%}
+  Outputs video markup without the aria-label that video_tag adds from the
+  file's alt text. A <video> without controls has no role that accepts a name.
+
+  Accepts:
+  - html: {String} markup returned by video_tag
+{%- endcomment -%}
+{%- liquid
+  assign output = html
+  if html contains ' aria-label="'
+    assign label_value = html | split: ' aria-label="' | last | split: '"' | first
+    assign label_attr = ' aria-label="' | append: label_value | append: '"'
+    assign output = html | remove_first: label_attr
+  endif
+  echo output
+-%}

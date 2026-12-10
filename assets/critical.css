@@ -1207,13 +1207,13 @@ details[open] > .share-button__fallback {
   display: none;
 }
 
-input:focus {
+input:focus:not(:focus-visible) {
   outline: none;
 }
 
-button:focus,
-a:focus,
-input:focus {
+button:focus:not(:focus-visible),
+a:focus:not(:focus-visible),
+input:focus:not(:focus-visible) {
   outline: none;
 }
 

@@ -118,10 +118,13 @@
           <div class="wt-video__movie__video-hosted-wrapper">
             {% if section.settings.video_hosted %}
               <div class="wt-video-hosted wt-video-hosted--desktop">
+                {%- capture video_markup -%}
                 {{
                   section.settings.video_hosted
                   | video_tag: autoplay: true, loop: true, muted: true, controls: false, image_size: '600x'
                 }}
+                {%- endcapture -%}
+                {% render 'video-tag-unlabeled', html: video_markup %}
               </div>
             {% else %}
               <div class="wt-video-hosted wt-video-hosted--desktop wt-video-hosted--placeholder">
@@ -131,10 +134,13 @@
 
             {% if section.settings.video_hosted_mobile %}
               <div class="wt-video-hosted wt-video-hosted--mobile">
+                {%- capture video_markup -%}
                 {{
                   section.settings.video_hosted_mobile
                   | video_tag: autoplay: true, loop: true, muted: true, controls: false, image_size: '600x'
                 }}
+                {%- endcapture -%}
+                {% render 'video-tag-unlabeled', html: video_markup %}
               </div>
             {% else %}
               <div class="wt-video-hosted wt-video-hosted--mobile wt-video-hosted--placeholder">

@@ -42,6 +42,7 @@
               {% render 'play-pause-button', classname: mobile_video_class %}
           {% endif %}
 
+          {%- capture video_markup -%}
           {{
             mobile_video
             | video_tag:
@@ -52,6 +53,8 @@
               image_size: '600x',
               class: mobile_video_class
           }}
+          {%- endcapture -%}
+          {% render 'video-tag-unlabeled', html: video_markup %}
 
           {% if play_pause_button %}
             </video-controls>
@@ -65,6 +68,7 @@
             {% render 'play-pause-button', classname: video_class %}
         {% endif %}
 
+        {%- capture video_markup -%}
         {{
           video
           | video_tag:
@@ -75,6 +79,8 @@
             image_size: '600x',
             class: video_class
         }}
+        {%- endcapture -%}
+        {% render 'video-tag-unlabeled', html: video_markup %}
 
         {% if play_pause_button %}
           </video-controls>

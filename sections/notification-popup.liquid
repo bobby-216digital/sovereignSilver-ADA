@@ -123,6 +123,7 @@
 
                 <div class="{% if settings.animations %} scroll-trigger animate--slide-in {% endif %} {% if settings.disabled_animations_on_mobile %} disabled-on-mobile {% endif %} wt-newsletter__fieldset {% if form.posted_successfully? %} hidden {% endif %}">
                   <input
+                    aria-label="{{ 'newsletter.label' | t }}"
                     title="Newsletter Input Field"
                     id="NewsletterForm--{{ section.id }}"
                     type="email"

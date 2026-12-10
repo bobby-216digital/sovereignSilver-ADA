@@ -119,10 +119,13 @@
             {%- if section.settings.show_play_pause_button -%}
               {% render 'play-pause-button' %}
             {%- endif -%}
+            {%- capture video_markup -%}
             {{
               section.settings.video_hosted_mobile
               | video_tag: autoplay: true, loop: true, muted: true, controls: false, image_size: '2400x'
             }}
+            {%- endcapture -%}
+            {% render 'video-tag-unlabeled', html: video_markup %}
           </video-controls >
         {%- endif -%}
 
@@ -131,10 +134,13 @@
             {%- if section.settings.show_play_pause_button -%}
               {% render 'play-pause-button' %}
             {%- endif -%}
+            {%- capture video_markup -%}
             {{
               section.settings.video_hosted
               | video_tag: autoplay: true, loop: true, muted: true, controls: false, image_size: '2400x'
             }}
+            {%- endcapture -%}
+            {% render 'video-tag-unlabeled', html: video_markup %}
           </video-controls>
         {%- endif -%}
 
